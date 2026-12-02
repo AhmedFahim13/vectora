@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # Vectora
 
-Latest run: [[Journal/2026-11-30|2026-11-30]] | 1 signal(s)
+Latest run: [[Journal/2026-12-01|2026-12-01]] | 3 signal(s)
 
-Lifetime: 54094 predictions, 42622 resolved
+Lifetime: 54654 predictions, 43209 resolved
 
 ## Start here
 
