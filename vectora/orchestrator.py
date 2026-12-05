@@ -5,7 +5,7 @@ the real session, database, and calendar for the CLI and CI. A stage failure
 is recorded and the remaining stages still run — a broken news page must not
 cost us the day's prices. The quality score decides usability downstream.
 """
-from datetime import date, timedelta
+from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
 from vectora import calendar as cal
@@ -86,10 +86,25 @@ def _resume_watermark(con) -> str | None:
     return min(marks) if marks else None
 
 
+# the scheduled run's slot (15:30 Dhaka): the day-end archive exists by then
+EOD_READY = time(15, 30)
+
+
+def _default_target(now: datetime) -> date:
+    """Latest date whose session can have published at `now` (local time).
+
+    GitHub starts the 15:30 cron up to a day late (13:08 and 04:48 the next
+    day on 2026-12-02 and 2026-12-01). Gap-filling through today then
+    collected a session that had not published yet and failed the run.
+    """
+    return now.date() if now.time() >= EOD_READY else now.date() - timedelta(days=1)
+
+
 def run_eod_live(date_str: str | None) -> list[dict]:
     """Wire real dependencies and run pending EOD cycles (used by CLI/CI)."""
     holidays = cal.load_holidays()
-    target = date.fromisoformat(date_str) if date_str else date.today()
+    target = (date.fromisoformat(date_str) if date_str
+              else _default_target(datetime.now()))
     con = vdb.connect(DB_PATH)
     try:
         vdb.init_schema(con)

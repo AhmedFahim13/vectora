@@ -124,6 +124,23 @@ def test_resume_watermark_without_news_falls_back_to_eod(test_db):
     assert orchestrator._resume_watermark(test_db) == "2026-07-09"
 
 
+def test_default_target_is_today_once_the_session_has_published():
+    from datetime import datetime
+    assert orchestrator._default_target(
+        datetime(2026, 12, 3, 17, 53)) == date(2026, 12, 3)
+
+
+def test_default_target_is_yesterday_before_the_session_has_published():
+    """GitHub started the 15:30 cron at 13:08 and 04:48 the next day
+    (2026-12-02, 2026-12-01): gap-filling through today collected an empty
+    session and failed the run."""
+    from datetime import datetime
+    assert orchestrator._default_target(
+        datetime(2026, 12, 2, 13, 8)) == date(2026, 12, 1)
+    assert orchestrator._default_target(
+        datetime(2026, 12, 1, 4, 48)) == date(2026, 11, 30)
+
+
 def test_dates_to_run_nothing_new():
     assert orchestrator._dates_to_run(
         "2026-07-09", date(2026, 7, 9), holidays=set(), explicit=False) == []
