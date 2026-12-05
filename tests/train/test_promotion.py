@@ -13,11 +13,12 @@ from vectora import db as vdb
 from vectora.train import trainer
 
 
-def _register(con, model_id, brier, active=False, artifact_dir="models/none"):
+def _register(con, model_id, brier, active=False, artifact_dir="models/none",
+              train_end="2025-12-01"):
     vdb.upsert(con, "model_registry", [{
         "model_id": model_id, "family": "lgbm", "target": "g5_h10",
         "trained_at": f"2026-08-{10 + len(model_id) % 10}",
-        "train_end": "2026-08-01",
+        "train_end": train_end,
         "metrics": json.dumps({"brier": brier}),
         "artifact_dir": artifact_dir, "active": active}])
 
@@ -85,6 +86,41 @@ def test_significantly_worse_challenger_is_still_rejected(test_db,
         test_db, "g5_h10", "challenger", 0.20, holdout=ho,
         challenger_holdout_brier=0.6, challenger_probs=chal)
     assert promoted is False
+
+
+def test_incumbent_is_not_scored_on_rows_it_trained_on(test_db, monkeypatch):
+    """The incumbent is a production refit on everything through its
+    train_end. Scoring it on holdout dates inside that window grades it
+    in-sample: it 'won' every week and froze g10_h30 at 2026-07-09 data."""
+    _register(test_db, "incumbent", 0.20, active=True, train_end="2026-01-20")
+    _register(test_db, "challenger", 0.21)
+    ho = _holdout()                            # 2026-01-01 .. 2026-01-40
+    y = ho[1]
+    dates = np.asarray(ho[3])
+    seen = dates <= "2026-01-20"
+    # in-sample the incumbent is near perfect; out of sample it is a hair
+    # worse than the challenger
+    inc = np.where(seen, np.where(y == 1, 0.9, 0.1),
+                   np.where(y == 1, 0.55, 0.45))
+    chal = np.where(y == 1, 0.56, 0.44)
+    monkeypatch.setattr(trainer, "_score_incumbent", lambda *_a, **_k: inc)
+    assert trainer.promote_if_better(
+        test_db, "g5_h10", "challenger", 0.21, holdout=ho,
+        challenger_holdout_brier=0.22, challenger_probs=chal) is True
+
+
+def test_incumbent_trained_through_the_whole_holdout_cannot_veto(
+        test_db, monkeypatch):
+    _register(test_db, "incumbent", 0.20, active=True, train_end="2026-02-15")
+    _register(test_db, "challenger", 0.25)
+    ho = _holdout()
+    y = ho[1]
+    inc = np.where(y == 1, 0.9, 0.1)
+    monkeypatch.setattr(trainer, "_score_incumbent", lambda *_a, **_k: inc)
+    assert trainer.promote_if_better(
+        test_db, "g5_h10", "challenger", 0.25, holdout=ho,
+        challenger_holdout_brier=0.24,
+        challenger_probs=np.where(y == 1, 0.6, 0.4)) is True
 
 
 def test_unscorable_incumbent_falls_back_not_crashes(test_db):

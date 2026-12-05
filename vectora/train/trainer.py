@@ -277,7 +277,7 @@ def promote_if_better(con, target: str, model_id: str,
     """
     row = con.execute(
         """
-        SELECT model_id, metrics, artifact_dir FROM model_registry
+        SELECT model_id, metrics, artifact_dir, train_end FROM model_registry
         WHERE target = ? AND family = 'lgbm' AND active
         ORDER BY trained_at DESC LIMIT 1
         """, [target]).fetchone()
@@ -285,7 +285,8 @@ def promote_if_better(con, target: str, model_id: str,
         incumbent_brier = json.loads(row[1]).get("brier")
         decided = False
         if holdout is not None and challenger_probs is not None:
-            verdict = _paired_holdout_verdict(row[2], holdout, challenger_probs)
+            verdict = _paired_holdout_verdict(row[2], holdout, challenger_probs,
+                                              incumbent_train_end=row[3])
             if verdict is not None:
                 decided = True
                 if verdict["incumbent_significantly_better"]:
@@ -304,13 +305,19 @@ def promote_if_better(con, target: str, model_id: str,
 
 
 def _paired_holdout_verdict(artifact_dir: str, holdout,
-                            challenger_probs) -> dict | None:
+                            challenger_probs,
+                            incumbent_train_end=None) -> dict | None:
     """Per-date paired comparison of incumbent vs challenger.
 
     Returns None when the incumbent cannot be scored (missing artifact, or a
     changed feature set), which leaves the caller to fall back rather than
     guess. Otherwise reports whether the incumbent is significantly better
     across the holdout dates, one-sided at 95%.
+
+    Only dates after the incumbent's train_end count. The incumbent is a
+    production refit on everything through that date, so scoring it inside
+    that window grades it in-sample: it won every week and froze g10_h30 on
+    data ending 2026-07-09. No clean dates also returns None.
     """
     from scipy import stats
     probs = _score_incumbent(artifact_dir, holdout, return_probs=True)
@@ -321,6 +328,12 @@ def _paired_holdout_verdict(artifact_dir: str, holdout,
     challenger_probs = np.asarray(challenger_probs, dtype=float)
     if len(challenger_probs) != len(y):
         return None
+    if incumbent_train_end is not None:
+        clean = dates > str(incumbent_train_end)
+        if not clean.any():
+            return None
+        y, probs, dates = np.asarray(y)[clean], np.asarray(probs)[clean], dates[clean]
+        challenger_probs = challenger_probs[clean]
     deltas = []
     for d in sorted(set(dates.tolist())):
         m = dates == d
