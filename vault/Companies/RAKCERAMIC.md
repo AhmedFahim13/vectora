@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RAKCERAMIC
 
-#posture/strong-sell #sector/ceramics-sector #category/a
+#posture/hold #sector/ceramics-sector #category/a
 
-**Ceramics Sector** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Ceramics Sector** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Sell | 5 up / 7 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 28 | SuperTrend down
+RSI 50 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 25.00
-- Nearest resistance: 25.00 (+7.8% away)
-- Nearest support: 23.00 (0.9% away)
-- 52-week range: 17.80 to 32.80
+- Monthly pivot: 26.33
+- Nearest resistance: 28.80 (+8.3% away)
+- Nearest support: 26.33 (1.0% away)
+- 52-week range: 18.20 to 32.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 28 | SuperTrend down
 
 ## Track record
 
-4/96 resolved predictions reached their target
+27/142 resolved predictions reached their target
 <!-- vectora:end -->

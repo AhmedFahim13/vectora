@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # APOLOISPAT
 
-#posture/strong-sell #sector/engineering #category/z
+#posture/sell #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Sell | -2 |
 
-RSI 31 | SuperTrend down
+RSI 47 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 2.47
-- Nearest resistance: 2.47 (+12.1% away)
-- Nearest support: 2.13 (3.0% away)
+- Monthly pivot: 2.33
+- Nearest resistance: 2.33 (+1.4% away)
+- Nearest support: 2.20 (4.3% away)
 - 52-week range: 1.30 to 3.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 31 | SuperTrend down
 
 ## Track record
 
-5/96 resolved predictions reached their target
+5/116 resolved predictions reached their target
 <!-- vectora:end -->

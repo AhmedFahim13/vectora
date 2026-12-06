@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FARCHEM
 
-#posture/buy #sector/pharmaceuticals-chemicals #category/b
+#posture/hold #sector/pharmaceuticals-chemicals #category/b
 
-**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 5 down |
-| Oscillators | Buy | 2 up / 1 down |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Buy | 7 up / 5 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Hold | +1 |
 
-RSI 55 | SuperTrend down
+RSI 55 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 15.80
-- Nearest resistance: 17.00 (+2.4% away)
-- Nearest support: 15.80 (4.8% away)
+- Monthly pivot: 17.97
+- Nearest resistance: 17.97 (+0.4% away)
+- Nearest support: 16.63 (7.1% away)
 - 52-week range: 11.60 to 28.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 55 | SuperTrend down
 
 ## Track record
 
-28/96 resolved predictions reached their target
+59/142 resolved predictions reached their target
 <!-- vectora:end -->

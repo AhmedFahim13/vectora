@@ -3,17 +3,17 @@
 
 #sector-note #phase/lagging
 
-Phase: **Lagging** | as of [[Journal/2026-11-03|2026-11-03]]
+Phase: **Lagging** | as of [[Journal/2026-12-06|2026-12-06]]
 
 | measure | value |
 |---|---|
-| 21-day return | -8.39% |
-| vs market, 21 days | -1.45% |
-| momentum | -6.67% |
-| 63-day return | -7.55% |
+| 21-day return | -0.08% |
+| vs market, 21 days | -3.90% |
+| momentum | -3.85% |
+| 63-day return | -5.19% |
 | constituents | 57 |
 
 ## Members, strongest first
 
-[[AGRANINS]] · [[NITOLINS]] · [[DGIC]] · [[PROVATIINS]] · [[CITYGENINS]] · [[PURABIGEN]] · [[KARNAPHULI]] · [[JANATAINS]] · [[PEOPLESINS]] · [[PARAMOUNT]] · [[SONARBAINS]] · [[CLICL]] · [[PROGRESLIF]] · [[EASTLAND]] · [[RUPALIINS]] · [[ICICL]] · [[CONTININS]] · [[CENTRALINS]] · [[BGIC]] · [[ASIAINS]] · [[STANDARINS]] · [[SONALILIFE]] · [[UNIONINS]] · [[SICL]] · [[GLOBALINS]] · [[REPUBLIC]] · [[CRYSTALINS]] · [[POPULARLIF]] · [[SIPLC]] · [[NORTHRNINS]] · [[DELTALIFE]] · [[PHENIXINS]] · [[TAKAFULINS]] · [[NATLIFEINS]] · [[PRAGATIINS]] · [[PRAGATILIF]] · [[PRIMEINSUR]] · [[DHAKAINS]] · [[FAREASTLIF]] · [[MEGHNAINS]] · [[FEDERALINS]] · [[ISLAMIINS]] · [[SANDHANINS]] · [[SUNLIFEINS]] · [[RUPALILIFE]] · [[PADMALIFE]] · [[GREENDELT]] · [[PRIMELIFE]] · [[RELIANCINS]] · [[EIL]] · [[EASTERNINS]] · [[MEGHNALIFE]] · [[PIONEERINS]] · [[TILIL]] · [[ASIAPACINS]] · [[UNITEDINS]] · [[MERCINS]]
+[[PHENIXINS]] · [[SICL]] · [[PEOPLESINS]] · [[CONTININS]] · [[JANATAINS]] · [[CITYGENINS]] · [[CRYSTALINS]] · [[AGRANINS]] · [[SIPLC]] · [[REPUBLIC]] · [[PARAMOUNT]] · [[NITOLINS]] · [[KARNAPHULI]] · [[ASIAPACINS]] · [[PURABIGEN]] · [[RUPALIINS]] · [[EASTLAND]] · [[ICICL]] · [[UNITEDINS]] · [[PRAGATILIF]] · [[DGIC]] · [[MEGHNAINS]] · [[MERCINS]] · [[ASIAINS]] · [[EASTERNINS]] · [[DHAKAINS]] · [[RELIANCINS]] · [[PRAGATIINS]] · [[UNIONINS]] · [[TAKAFULINS]] · [[SONARBAINS]] · [[BGIC]] · [[SANDHANINS]] · [[PRIMEINSUR]] · [[FEDERALINS]] · [[PROVATIINS]] · [[GREENDELT]] · [[ISLAMIINS]] · [[SONALILIFE]] · [[CLICL]] · [[NORTHRNINS]] · [[CENTRALINS]] · [[PADMALIFE]] · [[SUNLIFEINS]] · [[GLOBALINS]] · [[STANDARINS]] · [[PRIMELIFE]] · [[PROGRESLIF]] · [[MEGHNALIFE]] · [[DELTALIFE]] · [[POPULARLIF]] · [[PIONEERINS]] · [[EIL]] · [[FAREASTLIF]] · [[NATLIFEINS]] · [[TILIL]] · [[RUPALILIFE]]
 <!-- vectora:end -->

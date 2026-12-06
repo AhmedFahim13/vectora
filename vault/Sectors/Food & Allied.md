@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Food & Allied
 
-#sector-note #phase/improving
+#sector-note #phase/leading
 
-Phase: **Improving** | as of [[Journal/2026-11-03|2026-11-03]]
+Phase: **Leading** | as of [[Journal/2026-12-06|2026-12-06]]
 
 | measure | value |
 |---|---|
-| 21-day return | -7.89% |
-| vs market, 21 days | -0.95% |
-| momentum | +2.36% |
-| 63-day return | -19.27% |
-| constituents | 21 |
+| 21-day return | +7.36% |
+| vs market, 21 days | +3.55% |
+| momentum | +5.24% |
+| 63-day return | -3.87% |
+| constituents | 20 |
 
 ## Members, strongest first
 
-[[MEGHNAPET]] · [[SHYAMPSUG]] · [[EMERALDOIL]] · [[RDFOOD]] · [[BATBC]] · [[BDTHAIFOOD]] · [[GEMINISEA]] · [[UNILEVERCL]] · [[APEXFOODS]] · [[BEACHHATCH]] · [[FINEFOODS]] · [[GHAIL]] · [[LOVELLO]] · [[RAHIMAFOOD]] · [[AMCL(PRAN)]] · [[BANGAS]] · [[FUWANGFOOD]] · [[OLYMPIC]] · [[NTC]] · [[ZEALBANGLA]] · [[MEGCONMILK]]
+[[MEGHNAPET]] · [[RDFOOD]] · [[BDTHAIFOOD]] · [[BANGAS]] · [[APEXFOODS]] · [[FINEFOODS]] · [[RAHIMAFOOD]] · [[MEGCONMILK]] · [[GHAIL]] · [[SHYAMPSUG]] · [[LOVELLO]] · [[NTC]] · [[OLYMPIC]] · [[AMCL(PRAN)]] · [[ZEALBANGLA]] · [[BATBC]] · [[UNILEVERCL]] · [[BEACHHATCH]] · [[FUWANGFOOD]] · [[EMERALDOIL]] · [[GEMINISEA]]
 <!-- vectora:end -->

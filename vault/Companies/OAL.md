@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # OAL
 
-#posture/strong-sell #sector/engineering #category/z
+#posture/sell #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 11 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Hold | +0 |
 
-RSI 35 | SuperTrend down
+RSI 45 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 5.30
-- Nearest resistance: 5.30 (+1.9% away)
-- Nearest support: 4.70 (9.6% away)
+- Monthly pivot: 5.87
+- Nearest resistance: 6.50 (+10.2% away)
+- Nearest support: 5.87 (0.6% away)
 - 52-week range: 3.80 to 8.20
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 35 | SuperTrend down
 
 ## Track record
 
-11/96 resolved predictions reached their target
+23/120 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FEDERALINS
 
-#posture/sell #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 4 down |
 | Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -4 |
+| Six-family score | Sell | -2 |
 
-RSI 42 | SuperTrend down
+RSI 51 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 26.63
-- Nearest resistance: 26.63 (+4.0% away)
-- Nearest support: 24.97 (2.5% away)
-- 52-week range: 16.10 to 32.60
+- Monthly pivot: 26.40
+- Nearest resistance: 26.40 (+0.8% away)
+- Nearest support: 25.30 (3.4% away)
+- 52-week range: 17.00 to 32.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 42 | SuperTrend down
 
 ## Track record
 
-29/96 resolved predictions reached their target
+33/142 resolved predictions reached their target
 <!-- vectora:end -->

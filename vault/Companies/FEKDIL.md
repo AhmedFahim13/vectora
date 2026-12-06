@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FEKDIL
 
-#posture/buy #sector/textile #category/a
+#posture/hold #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 5 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 51 | SuperTrend down
+RSI 47 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 19.83
-- Nearest resistance: 21.97 (+8.2% away)
-- Nearest support: 19.83 (2.3% away)
+- Monthly pivot: 23.97
+- Nearest resistance: 23.97 (+7.5% away)
+- Nearest support: 21.53 (3.4% away)
 - 52-week range: 13.10 to 27.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 51 | SuperTrend down
 
 ## Track record
 
-26/96 resolved predictions reached their target
+60/142 resolved predictions reached their target
 <!-- vectora:end -->

@@ -3,7 +3,7 @@
 
 #posture/sell #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -12,18 +12,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Sell | -3 |
 
-RSI 39 | SuperTrend down
+RSI 43 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 64.40
-- Nearest resistance: 64.40 (+5.7% away)
-- Nearest support: 60.10 (1.3% away)
-- 52-week range: 37.00 to 76.10
+- Monthly pivot: 58.87
+- Nearest resistance: 58.87 (+2.4% away)
+- Nearest support: 55.80 (3.0% away)
+- 52-week range: 38.40 to 76.10
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 39 | SuperTrend down
 
 ## Track record
 
-35/96 resolved predictions reached their target
+35/142 resolved predictions reached their target
 <!-- vectora:end -->

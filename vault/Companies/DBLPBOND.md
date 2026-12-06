@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DBLPBOND
 
-#posture/buy #sector/corporate-bond #category/a
+#posture/strong-sell #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 8 up / 0 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 12 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Sell | -5 |
 
-RSI 79 | SuperTrend up
+RSI 0 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 6225.00
-- Nearest resistance: -
-- Nearest support: 5100.00 (18.1% away)
+- Monthly pivot: 5798.33
+- Nearest resistance: 5798.33 (+3.8% away)
+- Nearest support: 5371.67 (3.8% away)
 - 52-week range: 5100.00 to 6225.00
 
 ## Fundamentals

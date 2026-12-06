@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ITC
 
-#posture/sell #sector/it-sector #category/a
+#posture/strong-buy #sector/it-sector #category/a
 
-**IT Sector** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**IT Sector** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 35 | SuperTrend down
+RSI 72 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 40.77
-- Nearest resistance: 40.77 (+4.0% away)
-- Nearest support: 38.30 (2.3% away)
-- 52-week range: 33.70 to 55.00
+- Monthly pivot: 43.60
+- Nearest resistance: 49.10 (+1.0% away)
+- Nearest support: 43.60 (10.3% away)
+- 52-week range: 33.90 to 55.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 35 | SuperTrend down
 
 ## Track record
 
-1/96 resolved predictions reached their target
+25/142 resolved predictions reached their target
 <!-- vectora:end -->

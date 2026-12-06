@@ -3,7 +3,7 @@
 
 #posture/strong-sell #sector/insurance #category/z
 
-**Insurance** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -13,16 +13,16 @@ Sector view: [[Sectors/Insurance|Insurance]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Sell | -5 |
 
-RSI 33 | SuperTrend down
+RSI 42 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 15.37
-- Nearest resistance: 15.37 (+7.5% away)
-- Nearest support: 13.93 (2.6% away)
+- Monthly pivot: 14.53
+- Nearest resistance: 14.53 (+3.1% away)
+- Nearest support: 13.90 (1.4% away)
 - 52-week range: 13.80 to 26.00
 
 ## Fundamentals

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RDFOOD
 
-#posture/sell #sector/food-allied #category/b
+#posture/strong-buy #sector/food-allied #category/b
 
-**Food & Allied** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Food & Allied** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 3 up / 10 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 46 | SuperTrend down
+RSI 56 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 21.40
-- Nearest resistance: 21.40 (+1.4% away)
-- Nearest support: 19.90 (5.7% away)
+- Monthly pivot: 23.30
+- Nearest resistance: 25.10 (+5.5% away)
+- Nearest support: 23.30 (2.1% away)
 - 52-week range: 15.00 to 30.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend down
 
 ## Track record
 
-14/96 resolved predictions reached their target
+35/142 resolved predictions reached their target
 <!-- vectora:end -->

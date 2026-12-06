@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # KPCL
 
-#posture/buy #sector/fuel-power #category/z
+#posture/strong-sell #sector/fuel-power #category/z
 
-**Fuel & Power** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Fuel & Power** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 9 up / 4 down |
-| Oscillators | Buy | 3 up / 1 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 1 up / 4 down |
+| Six-family score | Sell | -5 |
 
-RSI 54 | SuperTrend up
+RSI 35 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 10.73
-- Nearest resistance: 10.73 (+1.3% away)
-- Nearest support: 9.97 (6.0% away)
+- Monthly pivot: 10.77
+- Nearest resistance: 10.77 (+8.8% away)
+- Nearest support: 9.83 (0.7% away)
 - 52-week range: 9.00 to 12.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 54 | SuperTrend up
 
 ## Track record
 
-29/96 resolved predictions reached their target
+55/142 resolved predictions reached their target
 <!-- vectora:end -->

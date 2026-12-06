@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # 1JANATAMF
 
-#posture/sell #sector/mutual-funds #category/a
+#posture/buy #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 44 | SuperTrend down
+RSI 54 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 3.40
+- Monthly pivot: 3.27
 - Nearest resistance: 3.40 (+3.0% away)
-- Nearest support: 3.20 (3.0% away)
+- Nearest support: 3.27 (1.0% away)
 - 52-week range: 2.10 to 4.30
 
 ## Fundamentals

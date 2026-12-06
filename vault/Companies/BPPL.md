@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BPPL
 
-#posture/sell #sector/fuel-power #category/b
+#posture/hold #sector/fuel-power #category/b
 
-**Fuel & Power** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Fuel & Power** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 9 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Sell | -3 |
 
-RSI 47 | SuperTrend up
+RSI 47 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 19.37
-- Nearest resistance: 19.37 (+1.9% away)
-- Nearest support: 17.23 (9.3% away)
-- 52-week range: 11.60 to 22.40
+- Monthly pivot: 22.60
+- Nearest resistance: 22.60 (+3.7% away)
+- Nearest support: 19.20 (11.9% away)
+- 52-week range: 11.60 to 26.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 47 | SuperTrend up
 
 ## Track record
 
-20/96 resolved predictions reached their target
+55/142 resolved predictions reached their target
 <!-- vectora:end -->

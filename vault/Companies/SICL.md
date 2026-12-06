@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SICL
 
-#posture/sell #sector/insurance #category/b
+#posture/strong-buy #sector/insurance #category/b
 
-**Insurance** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 43 | SuperTrend down
+RSI 69 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 32.43
-- Nearest resistance: 32.43 (+3.3% away)
-- Nearest support: 27.80 (11.5% away)
+- Monthly pivot: 37.27
+- Nearest resistance: 42.40 (+2.2% away)
+- Nearest support: 37.27 (10.2% away)
 - 52-week range: 16.10 to 43.30
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 43 | SuperTrend down
 
 ## Track record
 
-31/96 resolved predictions reached their target
+58/142 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # LEGACYFOOT
 
-#posture/strong-sell #sector/tannery-industries #category/b
+#posture/sell #sector/tannery-industries #category/b
 
-**Tannery Industries** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Tannery Industries** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 33 | SuperTrend down
+RSI 47 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 65.73
-- Nearest resistance: 65.73 (+7.1% away)
-- Nearest support: 61.00 (0.7% away)
-- 52-week range: 42.80 to 79.90
+- Monthly pivot: 66.60
+- Nearest resistance: 66.60 (+2.5% away)
+- Nearest support: 62.70 (3.5% away)
+- 52-week range: 46.20 to 79.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 33 | SuperTrend down
 
 ## Track record
 
-7/96 resolved predictions reached their target
+22/142 resolved predictions reached their target
 <!-- vectora:end -->

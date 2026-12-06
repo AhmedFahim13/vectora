@@ -3,7 +3,7 @@
 
 #posture/sell #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -12,7 +12,7 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 2 up / 7 down |
+| Moving averages | Sell | 2 up / 8 down |
 | Oscillators | Sell | 1 up / 2 down |
 | Six-family score | Hold | -1 |
 

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ECABLES
 
-#posture/strong-sell #sector/engineering #category/b
+#posture/sell #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
+| Summary (26 indicators) | **Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Sell | -5 |
 
-RSI 34 | SuperTrend down
+RSI 35 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 121.47
-- Nearest resistance: 121.47 (+10.3% away)
-- Nearest support: 110.00 (0.1% away)
+- Monthly pivot: 109.23
+- Nearest resistance: 109.23 (+3.8% away)
+- Nearest support: 105.10 (0.1% away)
 - 52-week range: 99.00 to 157.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 34 | SuperTrend down
 
 ## Track record
 
-18/96 resolved predictions reached their target
+27/130 resolved predictions reached their target
 <!-- vectora:end -->

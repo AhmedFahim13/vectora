@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # HEIDELBCEM
 
-#posture/strong-sell #sector/cement #category/a
+#posture/sell #sector/cement #category/a
 
-**Cement** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Cement** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Cement|Cement]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Cement|Cement]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +2 |
 
-RSI 33 | SuperTrend down
+RSI 47 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 201.33
-- Nearest resistance: 201.33 (+5.9% away)
-- Nearest support: 188.00 (1.1% away)
-- 52-week range: 183.00 to 282.00
+- Monthly pivot: 199.00
+- Nearest resistance: 199.00 (+1.4% away)
+- Nearest support: 188.20 (4.1% away)
+- 52-week range: 188.00 to 282.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 33 | SuperTrend down
 
 ## Track record
 
-0/96 resolved predictions reached their target
+0/128 resolved predictions reached their target
 <!-- vectora:end -->

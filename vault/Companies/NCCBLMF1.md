@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NCCBLMF1
 
-#posture/sell #sector/mutual-funds #category/a
+#posture/strong-buy #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 39 | SuperTrend down
+RSI 68 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 6.03
-- Nearest resistance: 6.03 (+9.7% away)
-- Nearest support: 5.40 (1.8% away)
+- Monthly pivot: 5.77
+- Nearest resistance: 6.63 (+0.5% away)
+- Nearest support: 5.77 (12.6% away)
 - 52-week range: 3.10 to 8.00
 
 ## Fundamentals

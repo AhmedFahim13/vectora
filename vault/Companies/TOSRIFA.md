@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # TOSRIFA
 
-#posture/hold #sector/textile #category/b
+#posture/sell #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Hold | 2 up / 2 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 10 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 52 | SuperTrend up
+RSI 47 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 18.00
-- Nearest resistance: 19.70 (+5.9% away)
-- Nearest support: 18.00 (3.2% away)
+- Monthly pivot: 20.37
+- Nearest resistance: 20.37 (+5.0% away)
+- Nearest support: 18.23 (6.0% away)
 - 52-week range: 13.90 to 26.30
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend up
 
 ## Track record
 
-21/96 resolved predictions reached their target
+52/142 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BENGALWTL
 
-#posture/buy #sector/engineering #category/b
+#posture/strong-buy #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 5 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 12 up / 0 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 52 | SuperTrend down
+RSI 62 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 20.77
-- Nearest resistance: 22.30 (+6.2% away)
-- Nearest support: 20.77 (1.1% away)
-- 52-week range: 15.60 to 27.50
+- Monthly pivot: 21.80
+- Nearest resistance: 23.20 (+0.9% away)
+- Nearest support: 21.80 (5.2% away)
+- 52-week range: 16.40 to 27.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend down
 
 ## Track record
 
-31/96 resolved predictions reached their target
+53/142 resolved predictions reached their target
 <!-- vectora:end -->

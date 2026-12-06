@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RENATA
 
-#posture/strong-sell #sector/pharmaceuticals-chemicals #category/a
+#posture/hold #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 2 up / 4 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Sell | 4 up / 9 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Hold | +0 |
 
-RSI 21 | SuperTrend down
+RSI 51 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 436.13
-- Nearest resistance: 436.13 (+3.9% away)
-- Nearest support: 414.27 (1.3% away)
+- Monthly pivot: 429.30
+- Nearest resistance: 440.00 (+1.7% away)
+- Nearest support: 429.30 (0.8% away)
 - 52-week range: 372.00 to 548.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 21 | SuperTrend down
 
 ## Track record
 
-0/96 resolved predictions reached their target
+0/142 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Travel & Leisure
 
-#sector-note #phase/lagging
+#sector-note #phase/leading
 
-Phase: **Lagging** | as of [[Journal/2026-11-03|2026-11-03]]
+Phase: **Leading** | as of [[Journal/2026-12-06|2026-12-06]]
 
 | measure | value |
 |---|---|
-| 21-day return | -13.20% |
-| vs market, 21 days | -6.26% |
-| momentum | -7.47% |
-| 63-day return | -20.89% |
-| constituents | 4 |
+| 21-day return | +5.35% |
+| vs market, 21 days | +1.53% |
+| momentum | +4.20% |
+| 63-day return | -5.48% |
+| constituents | 3 |
 
 ## Members, strongest first
 
-[[BDSERVICE]] · [[PENINSULA]] · [[BESTHLDNG]] · [[SEAPEARL]] · [[UNIQUEHRL]]
+[[BESTHLDNG]] · [[BDSERVICE]] · [[PENINSULA]] · [[SEAPEARL]] · [[UNIQUEHRL]]
 <!-- vectora:end -->

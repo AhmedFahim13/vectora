@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RUNNERAUTO
 
-#posture/buy #sector/engineering #category/a
+#posture/strong-buy #sector/engineering #category/a
 
-**Engineering** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 9 up / 4 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Hold | +0 |
 
-RSI 51 | SuperTrend up
+RSI 61 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 44.70
-- Nearest resistance: 46.90 (+4.7% away)
-- Nearest support: 44.70 (0.2% away)
-- 52-week range: 23.70 to 54.20
+- Monthly pivot: 50.00
+- Nearest resistance: 55.80 (+3.5% away)
+- Nearest support: 50.00 (7.2% away)
+- 52-week range: 24.00 to 56.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 51 | SuperTrend up
 
 ## Track record
 
-43/96 resolved predictions reached their target
+83/142 resolved predictions reached their target
 <!-- vectora:end -->

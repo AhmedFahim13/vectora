@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Paper & Printing
 
-#sector-note #phase/lagging
+#sector-note #phase/improving
 
-Phase: **Lagging** | as of [[Journal/2026-11-03|2026-11-03]]
+Phase: **Improving** | as of [[Journal/2026-12-06|2026-12-06]]
 
 | measure | value |
 |---|---|
-| 21-day return | -10.70% |
-| vs market, 21 days | -3.76% |
-| momentum | -2.89% |
-| 63-day return | -19.83% |
+| 21-day return | +1.24% |
+| vs market, 21 days | -2.57% |
+| momentum | +0.40% |
+| 63-day return | -8.32% |
 | constituents | 6 |
 
 ## Members, strongest first
 
-[[HAKKANIPUL]] · [[MONOSPOOL]] · [[SONALIPAPR]] · [[MAGURAPLEX]] · [[BPML]] · [[KPPL]]
+[[KPPL]] · [[HAKKANIPUL]] · [[MAGURAPLEX]] · [[MONOSPOOL]] · [[SONALIPAPR]] · [[BPML]]
 <!-- vectora:end -->

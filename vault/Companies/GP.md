@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GP
 
-#posture/strong-sell #sector/telecommunication #category/a #risk/thin-float
+#posture/buy #sector/telecommunication #category/a #risk/thin-float
 
-**Telecommunication** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Telecommunication** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Telecommunication|Telecommunication]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Telecommunication|Telecommunication]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 2 up / 3 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +4 |
 
-RSI 19 | SuperTrend down
+RSI 58 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 239.40
-- Nearest resistance: 239.40 (+4.5% away)
-- Nearest support: 225.00 (1.7% away)
-- 52-week range: 229.00 to 328.00
+- Monthly pivot: 230.70
+- Nearest resistance: 236.20 (+1.4% away)
+- Nearest support: 230.70 (1.0% away)
+- 52-week range: 221.90 to 328.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 19 | SuperTrend down
 
 ## Track record
 
-0/96 resolved predictions reached their target
+0/142 resolved predictions reached their target
 <!-- vectora:end -->

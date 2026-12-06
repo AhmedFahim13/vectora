@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SHAHJABANK
 
-#posture/strong-sell #sector/bank #category/a
+#posture/buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 4 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 46 | SuperTrend up
+RSI 57 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 17.30
-- Nearest resistance: 17.30 (+0.6% away)
-- Nearest support: 17.10 (0.6% away)
+- Monthly pivot: 18.00
+- Nearest resistance: 18.90 (+4.4% away)
+- Nearest support: 18.00 (0.6% away)
 - 52-week range: 15.90 to 19.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend up
 
 ## Track record
 
-0/96 resolved predictions reached their target
+5/142 resolved predictions reached their target
 <!-- vectora:end -->

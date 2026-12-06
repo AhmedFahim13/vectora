@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RUPALIINS
 
-#posture/sell #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 5 up / 8 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 3 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Hold | +1 |
 
-RSI 48 | SuperTrend down
+RSI 51 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 26.67
-- Nearest resistance: 28.60 (+6.7% away)
-- Nearest support: 26.67 (0.5% away)
-- 52-week range: 17.70 to 33.60
+- Monthly pivot: 27.97
+- Nearest resistance: 27.97 (+1.0% away)
+- Nearest support: 26.70 (3.6% away)
+- 52-week range: 17.80 to 33.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 48 | SuperTrend down
 
 ## Track record
 
-24/96 resolved predictions reached their target
+39/142 resolved predictions reached their target
 <!-- vectora:end -->

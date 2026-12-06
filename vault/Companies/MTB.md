@@ -3,7 +3,7 @@
 
 #posture/strong-sell #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -13,17 +13,17 @@ Sector view: [[Sectors/Bank|Bank]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
+| Oscillators | Hold | 2 up / 2 down |
 | Six-family score | Sell | -5 |
 
-RSI 30 | SuperTrend down
+RSI 34 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 12.97
-- Nearest resistance: 12.97 (+5.4% away)
-- Nearest support: 11.97 (2.7% away)
-- 52-week range: 9.70 to 14.50
+- Monthly pivot: 12.80
+- Nearest resistance: 12.80 (+5.8% away)
+- Nearest support: 11.80 (2.5% away)
+- 52-week range: 10.70 to 14.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 30 | SuperTrend down
 
 ## Track record
 
-8/96 resolved predictions reached their target
+8/142 resolved predictions reached their target
 <!-- vectora:end -->

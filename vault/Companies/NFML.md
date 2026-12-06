@@ -3,7 +3,7 @@
 
 #posture/sell #sector/miscellaneous #category/b
 
-**Miscellaneous** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Miscellaneous** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -12,17 +12,17 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 5 up / 8 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -2 |
+| Moving averages | Sell | 3 up / 9 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 46 | SuperTrend down
+RSI 48 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 13.47
-- Nearest resistance: 15.03 (+11.4% away)
-- Nearest support: 13.47 (0.2% away)
+- Monthly pivot: 14.73
+- Nearest resistance: 14.73 (+1.6% away)
+- Nearest support: 13.47 (7.1% away)
 - 52-week range: 9.00 to 22.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend down
 
 ## Track record
 
-15/96 resolved predictions reached their target
+47/142 resolved predictions reached their target
 <!-- vectora:end -->

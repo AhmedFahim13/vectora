@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ORIONINFU
 
-#posture/strong-sell #sector/pharmaceuticals-chemicals #category/a
+#posture/sell #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
+| Summary (26 indicators) | **Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Sell | -3 |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Sell | -4 |
 
-RSI 35 | SuperTrend down
+RSI 41 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 241.87
-- Nearest resistance: 241.87 (+17.9% away)
-- Nearest support: 193.67 (5.6% away)
+- Monthly pivot: 216.43
+- Nearest resistance: 216.43 (+7.7% away)
+- Nearest support: 191.00 (5.0% away)
 - 52-week range: 159.00 to 587.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 35 | SuperTrend down
 
 ## Track record
 
-39/96 resolved predictions reached their target
+52/142 resolved predictions reached their target
 <!-- vectora:end -->

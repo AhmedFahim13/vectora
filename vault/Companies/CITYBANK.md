@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # CITYBANK
 
-#posture/sell #sector/bank #category/a
+#posture/buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 4 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 27 | SuperTrend down
+RSI 53 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 29.83
-- Nearest resistance: 29.83 (+6.2% away)
-- Nearest support: 17.90 (36.3% away)
-- 52-week range: 17.90 to 32.20
+- Monthly pivot: 29.73
+- Nearest resistance: 31.20 (+3.7% away)
+- Nearest support: 29.73 (1.2% away)
+- 52-week range: 19.20 to 32.20
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 27 | SuperTrend down
 
 ## Track record
 
-0/96 resolved predictions reached their target
+6/142 resolved predictions reached their target
 <!-- vectora:end -->

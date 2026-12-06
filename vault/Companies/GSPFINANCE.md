@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GSPFINANCE
 
-#posture/buy #sector/financial-institutions #category/z
+#posture/strong-sell #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 60 | SuperTrend down
+RSI 36 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 3.30
-- Nearest resistance: 3.70 (+2.8% away)
-- Nearest support: 3.30 (8.3% away)
+- Monthly pivot: 3.27
+- Nearest resistance: 3.27 (+8.9% away)
+- Nearest support: 2.90 (3.3% away)
 - 52-week range: 1.10 to 5.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 60 | SuperTrend down
 
 ## Track record
 
-15/74 resolved predictions reached their target
+15/76 resolved predictions reached their target
 <!-- vectora:end -->

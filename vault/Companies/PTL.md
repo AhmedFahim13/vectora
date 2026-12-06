@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PTL
 
-#posture/buy #sector/textile #category/a
+#posture/sell #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 12 up / 1 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 4 up / 9 down |
 | Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Sell | -3 |
+| Six-family score | Strong Sell | -6 |
 
-RSI 55 | SuperTrend down
+RSI 40 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 77.93
-- Nearest resistance: 84.97 (+8.4% away)
-- Nearest support: 77.93 (0.6% away)
-- 52-week range: 37.80 to 87.00
+- Monthly pivot: 78.13
+- Nearest resistance: 78.13 (+5.6% away)
+- Nearest support: 73.77 (0.3% away)
+- 52-week range: 37.80 to 89.10
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 55 | SuperTrend down
 
 ## Track record
 
-67/96 resolved predictions reached their target
+78/142 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ZAHINTEX
 
-#posture/sell #sector/textile #category/z
+#posture/hold #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 6 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 43 | SuperTrend down
+RSI 51 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 7.50
-- Nearest resistance: 7.50 (+2.7% away)
-- Nearest support: 7.00 (4.1% away)
+- Monthly pivot: 8.03
+- Nearest resistance: 9.30 (+13.4% away)
+- Nearest support: 8.03 (2.0% away)
 - 52-week range: 3.80 to 10.10
 
 ## Fundamentals

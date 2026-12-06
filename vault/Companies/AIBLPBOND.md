@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AIBLPBOND
 
-#posture/sell #sector/corporate-bond #category/a
+#posture/strong-buy #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 3 up / 8 down |
-| Oscillators | Sell | 2 up / 4 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 11 up / 0 down |
+| Oscillators | Buy | 4 up / 1 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 24 | SuperTrend down
+RSI 62 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 4287.50
-- Nearest resistance: 4287.50 (+4.6% away)
-- Nearest support: 4075.00 (0.6% away)
+- Monthly pivot: 4113.33
+- Nearest resistance: 4236.67 (+0.9% away)
+- Nearest support: 4113.33 (2.1% away)
 - 52-week range: 3900.00 to 4350.00
 
 ## Fundamentals

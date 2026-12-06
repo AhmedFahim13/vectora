@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # IDLC
 
-#posture/strong-sell #sector/financial-institutions #category/a
+#posture/buy #sector/financial-institutions #category/a
 
-**Financial Institutions** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 7 up / 5 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 38 | SuperTrend down
+RSI 53 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 41.73
-- Nearest resistance: 41.73 (+3.8% away)
-- Nearest support: 39.97 (0.6% away)
-- 52-week range: 25.90 to 48.30
+- Monthly pivot: 42.43
+- Nearest resistance: 44.80 (+4.7% away)
+- Nearest support: 42.43 (0.9% away)
+- 52-week range: 26.90 to 48.30
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 38 | SuperTrend down
 
 ## Track record
 
-3/96 resolved predictions reached their target
+14/142 resolved predictions reached their target
 <!-- vectora:end -->

@@ -3,7 +3,7 @@
 
 #posture/hold #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -21,9 +21,9 @@ RSI 66 | SuperTrend up
 ## Levels
 
 - Monthly pivot: 2.10
-- Nearest resistance: 2.70 (+28.6% away)
+- Nearest resistance: 3.30 (+57.1% away)
 - Nearest support: 0.32 (84.8% away)
-- 52-week range: 0.32 to 3.80
+- 52-week range: 0.32 to 3.30
 
 ## Fundamentals
 

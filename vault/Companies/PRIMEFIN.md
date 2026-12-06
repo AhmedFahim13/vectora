@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PRIMEFIN
 
-#posture/buy #sector/financial-institutions #category/z
+#posture/strong-sell #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 3 down |
-| Oscillators | Buy | 3 up / 1 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Strong Sell | -8 |
 
-RSI 54 | SuperTrend down
+RSI 34 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 2.67
-- Nearest resistance: 3.00 (+7.1% away)
-- Nearest support: 2.67 (4.8% away)
+- Monthly pivot: 2.63
+- Nearest resistance: 2.63 (+9.7% away)
+- Nearest support: 2.30 (4.2% away)
 - 52-week range: 0.73 to 5.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 54 | SuperTrend down
 
 ## Track record
 
-17/96 resolved predictions reached their target
+29/118 resolved predictions reached their target
 <!-- vectora:end -->

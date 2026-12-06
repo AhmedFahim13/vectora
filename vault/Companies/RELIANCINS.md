@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RELIANCINS
 
-#posture/strong-sell #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Hold | -1 |
 
-RSI 33 | SuperTrend down
+RSI 54 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 95.87
-- Nearest resistance: 95.87 (+11.7% away)
-- Nearest support: 85.50 (0.3% away)
-- 52-week range: 47.70 to 128.20
+- Monthly pivot: 90.80
+- Nearest resistance: 95.50 (+3.0% away)
+- Nearest support: 90.80 (2.0% away)
+- 52-week range: 47.80 to 128.20
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 33 | SuperTrend down
 
 ## Track record
 
-15/96 resolved predictions reached their target
+22/142 resolved predictions reached their target
 <!-- vectora:end -->

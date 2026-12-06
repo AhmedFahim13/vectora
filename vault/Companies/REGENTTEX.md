@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # REGENTTEX
 
-#posture/hold #sector/textile #category/z
+#posture/strong-buy #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 45 | SuperTrend down
+RSI 76 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 5.03
-- Nearest resistance: 5.03 (+0.7% away)
-- Nearest support: 4.30 (14.0% away)
+- Monthly pivot: 5.93
+- Nearest resistance: 7.17 (+2.4% away)
+- Nearest support: 5.93 (15.2% away)
 - 52-week range: 1.30 to 7.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 45 | SuperTrend down
 
 ## Track record
 
-12/96 resolved predictions reached their target
+19/118 resolved predictions reached their target
 <!-- vectora:end -->

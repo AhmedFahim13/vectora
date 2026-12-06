@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SHURWID
 
-#posture/strong-sell #sector/engineering #category/z
+#posture/sell #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Sell | -2 |
 
-RSI 33 | SuperTrend down
+RSI 47 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 5.03
-- Nearest resistance: 5.03 (+7.1% away)
-- Nearest support: 4.60 (2.1% away)
+- Monthly pivot: 4.77
+- Nearest resistance: 4.77 (+1.4% away)
+- Nearest support: 4.50 (4.3% away)
 - 52-week range: 3.20 to 7.80
 
 ## Fundamentals

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BIFC
 
-#posture/buy #sector/financial-institutions #category/z
+#posture/sell #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 3 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Hold | 6 up / 6 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Hold | +1 |
 
-RSI 55 | SuperTrend down
+RSI 50 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 3.37
-- Nearest resistance: 3.80 (+5.6% away)
-- Nearest support: 3.37 (6.5% away)
+- Monthly pivot: 3.53
+- Nearest resistance: 3.53 (+1.0% away)
+- Nearest support: 3.40 (2.9% away)
 - 52-week range: 0.90 to 6.90
 
 ## Fundamentals

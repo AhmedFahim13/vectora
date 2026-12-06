@@ -3,7 +3,7 @@
 
 #posture/sell #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 

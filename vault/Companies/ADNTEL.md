@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ADNTEL
 
-#posture/strong-sell #sector/it-sector #category/a
+#posture/strong-buy #sector/it-sector #category/a
 
-**IT Sector** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**IT Sector** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +4 |
 
-RSI 31 | SuperTrend down
+RSI 72 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 55.43
-- Nearest resistance: 55.43 (+7.2% away)
-- Nearest support: 50.40 (2.5% away)
+- Monthly pivot: 54.37
+- Nearest resistance: 64.53 (+5.1% away)
+- Nearest support: 54.37 (11.5% away)
 - 52-week range: 50.40 to 89.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 31 | SuperTrend down
 
 ## Track record
 
-2/96 resolved predictions reached their target
+10/142 resolved predictions reached their target
 <!-- vectora:end -->

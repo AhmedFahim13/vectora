@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # APSCLBOND
 
-#posture/sell #sector/corporate-bond #category/a
+#posture/buy #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 9 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
+| Oscillators | Hold | 3 up / 3 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 31 | SuperTrend down
+RSI 76 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 1060.00
-- Nearest resistance: 1169.00 (+10.3% away)
-- Nearest support: 1040.00 (1.9% away)
+- Monthly pivot: 1053.33
+- Nearest resistance: 1500.00 (+14.6% away)
+- Nearest support: 1053.33 (19.5% away)
 - 52-week range: 1040.00 to 5700.00
 
 ## Fundamentals

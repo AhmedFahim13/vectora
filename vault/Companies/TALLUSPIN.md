@@ -3,7 +3,7 @@
 
 #posture/sell #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -12,17 +12,17 @@ Sector view: [[Sectors/Textile|Textile]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -3 |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Strong Sell | -6 |
 
-RSI 32 | SuperTrend down
+RSI 46 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 6.10
-- Nearest resistance: 6.10 (+7.0% away)
-- Nearest support: 5.60 (1.8% away)
+- Monthly pivot: 6.07
+- Nearest resistance: 6.07 (+2.8% away)
+- Nearest support: 5.73 (2.8% away)
 - 52-week range: 4.30 to 8.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 32 | SuperTrend down
 
 ## Track record
 
-5/92 resolved predictions reached their target
+5/108 resolved predictions reached their target
 <!-- vectora:end -->

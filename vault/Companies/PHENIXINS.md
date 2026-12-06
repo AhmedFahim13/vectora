@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PHENIXINS
 
-#posture/sell #sector/insurance #category/a
+#posture/strong-buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 12 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +8 |
 
-RSI 39 | SuperTrend down
+RSI 59 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 44.57
-- Nearest resistance: 44.57 (+6.4% away)
-- Nearest support: 40.50 (3.3% away)
-- 52-week range: 21.00 to 57.20
+- Monthly pivot: 45.80
+- Nearest resistance: 48.30 (+1.9% away)
+- Nearest support: 45.80 (3.4% away)
+- 52-week range: 21.70 to 57.20
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 39 | SuperTrend down
 
 ## Track record
 
-28/96 resolved predictions reached their target
+40/142 resolved predictions reached their target
 <!-- vectora:end -->

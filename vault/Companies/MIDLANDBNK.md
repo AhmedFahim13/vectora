@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MIDLANDBNK
 
-#posture/sell #sector/bank #category/b #risk/thin-float
+#posture/buy #sector/bank #category/b #risk/thin-float
 
-**Bank** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 48 | SuperTrend up
+RSI 55 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 16.90
-- Nearest resistance: 16.90 (+1.2% away)
-- Nearest support: 16.20 (3.0% away)
+- Monthly pivot: 18.37
+- Nearest resistance: 19.70 (+7.1% away)
+- Nearest support: 18.37 (0.2% away)
 - 52-week range: 15.30 to 29.40
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 48 | SuperTrend up
 
 ## Track record
 
-15/96 resolved predictions reached their target
+40/142 resolved predictions reached their target
 <!-- vectora:end -->

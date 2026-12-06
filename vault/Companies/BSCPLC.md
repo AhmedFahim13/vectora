@@ -3,7 +3,7 @@
 
 #posture/strong-sell #sector/telecommunication #category/a
 
-**Telecommunication** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Telecommunication** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Telecommunication|Telecommunication]]
 
@@ -13,17 +13,17 @@ Sector view: [[Sectors/Telecommunication|Telecommunication]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
+| Oscillators | Sell | 0 up / 1 down |
 | Six-family score | Strong Sell | -7 |
 
 RSI 36 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 146.33
-- Nearest resistance: 146.33 (+4.7% away)
-- Nearest support: 139.00 (0.5% away)
-- 52-week range: 110.10 to 169.10
+- Monthly pivot: 142.33
+- Nearest resistance: 142.33 (+4.3% away)
+- Nearest support: 132.20 (3.2% away)
+- 52-week range: 114.00 to 169.10
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 36 | SuperTrend down
 
 ## Track record
 
-5/96 resolved predictions reached their target
+5/142 resolved predictions reached their target
 <!-- vectora:end -->

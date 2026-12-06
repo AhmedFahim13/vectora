@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # LANKABAFIN
 
-#posture/strong-sell #sector/financial-institutions #category/a
+#posture/buy #sector/financial-institutions #category/a
 
-**Financial Institutions** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 7 up / 5 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +2 |
 
-RSI 25 | SuperTrend down
+RSI 52 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 13.53
-- Nearest resistance: 13.53 (+10.0% away)
-- Nearest support: 12.20 (0.8% away)
-- 52-week range: 11.60 to 19.50
+- Monthly pivot: 13.30
+- Nearest resistance: 15.00 (+10.3% away)
+- Nearest support: 13.30 (2.2% away)
+- 52-week range: 11.50 to 19.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 25 | SuperTrend down
 
 ## Track record
 
-3/96 resolved predictions reached their target
+18/142 resolved predictions reached their target
 <!-- vectora:end -->

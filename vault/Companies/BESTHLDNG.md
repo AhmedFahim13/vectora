@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BESTHLDNG
 
-#posture/strong-sell #sector/travel-leisure #category/z #risk/thin-float
+#posture/strong-buy #sector/travel-leisure #category/z #risk/thin-float
 
-**Travel & Leisure** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Travel & Leisure** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +8 |
 
-RSI 28 | SuperTrend down
+RSI 64 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 13.80
-- Nearest resistance: 13.80 (+7.8% away)
-- Nearest support: 12.60 (1.6% away)
+- Monthly pivot: 14.80
+- Nearest resistance: 16.10 (+2.5% away)
+- Nearest support: 14.80 (5.7% away)
 - 52-week range: 10.90 to 20.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 28 | SuperTrend down
 
 ## Track record
 
-7/96 resolved predictions reached their target
+27/142 resolved predictions reached their target
 <!-- vectora:end -->

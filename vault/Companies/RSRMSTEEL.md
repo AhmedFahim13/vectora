@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RSRMSTEEL
 
-#posture/strong-sell #sector/engineering #category/z
+#posture/sell #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 11 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Buy | +2 |
 
-RSI 42 | SuperTrend up
+RSI 48 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 6.57
-- Nearest resistance: 6.57 (+5.9% away)
-- Nearest support: 5.80 (6.5% away)
+- Monthly pivot: 6.47
+- Nearest resistance: 6.47 (+1.0% away)
+- Nearest support: 6.30 (1.6% away)
 - 52-week range: 4.30 to 12.20
 
 ## Fundamentals

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # VAMLBDMF1
 
-#posture/sell #sector/mutual-funds #category/a
+#posture/hold #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,9 +11,9 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Hold | 4 up / 5 down |
-| Oscillators | Sell | 1 up / 2 down |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 5 up / 5 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Hold | +0 |
 
 RSI 46 | SuperTrend down

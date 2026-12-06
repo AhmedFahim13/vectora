@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PREBPBOND
 
-#posture/strong-sell #sector/corporate-bond #category/a
+#posture/sell #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 11 down |
-| Oscillators | Sell | 1 up / 4 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 2 up / 8 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Sell | -2 |
 
 RSI 0 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 4355.00
-- Nearest resistance: 4355.00 (+1.3% away)
-- Nearest support: 4245.00 (1.3% away)
+- Monthly pivot: 4300.00
+- Nearest resistance: 4465.00 (+3.8% away)
+- Nearest support: none below price
 - 52-week range: 4300.00 to 4700.00
 
 ## Fundamentals

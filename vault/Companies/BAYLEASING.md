@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BAYLEASING
 
-#posture/buy #sector/financial-institutions #category/z
+#posture/strong-sell #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 2 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Sell | -5 |
 
-RSI 58 | SuperTrend down
+RSI 35 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 4.17
-- Nearest resistance: 4.50 (+2.3% away)
-- Nearest support: 4.17 (5.3% away)
-- 52-week range: 2.50 to 6.00
+- Monthly pivot: 4.47
+- Nearest resistance: 4.47 (+14.5% away)
+- Nearest support: 3.80 (2.6% away)
+- 52-week range: 2.50 to 5.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 58 | SuperTrend down
 
 ## Track record
 
-9/90 resolved predictions reached their target
+14/104 resolved predictions reached their target
 <!-- vectora:end -->

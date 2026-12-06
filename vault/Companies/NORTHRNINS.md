@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NORTHRNINS
 
-#posture/strong-sell #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 3 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Sell | -5 |
 
-RSI 39 | SuperTrend down
+RSI 51 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 33.90
-- Nearest resistance: 33.90 (+5.3% away)
-- Nearest support: 31.10 (3.4% away)
-- 52-week range: 23.80 to 45.30
+- Monthly pivot: 34.07
+- Nearest resistance: 36.13 (+5.3% away)
+- Nearest support: 34.07 (0.7% away)
+- 52-week range: 24.20 to 45.30
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 39 | SuperTrend down
 
 ## Track record
 
-23/96 resolved predictions reached their target
+30/142 resolved predictions reached their target
 <!-- vectora:end -->

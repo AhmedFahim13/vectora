@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ICBEPMF1S1
 
-#posture/sell #sector/mutual-funds #category/a
+#posture/strong-buy #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 3 up / 10 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -8 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 43 | SuperTrend down
+RSI 59 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 6.00
-- Nearest resistance: 6.00 (+5.3% away)
-- Nearest support: 5.50 (3.5% away)
+- Monthly pivot: 5.97
+- Nearest resistance: 6.63 (+5.3% away)
+- Nearest support: 5.97 (5.3% away)
 - 52-week range: 3.20 to 7.60
 
 ## Fundamentals

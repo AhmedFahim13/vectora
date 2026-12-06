@@ -3,7 +3,7 @@
 
 #posture/sell #sector/bank #category/z
 
-**Bank** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -12,7 +12,7 @@ Sector view: [[Sectors/Bank|Bank]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 2 up / 7 down |
+| Moving averages | Sell | 3 up / 6 down |
 | Oscillators | Sell | 1 up / 2 down |
 | Six-family score | Hold | -1 |
 
@@ -21,9 +21,9 @@ RSI 33 | SuperTrend down
 ## Levels
 
 - Monthly pivot: 1.90
-- Nearest resistance: 5.40 (+184.2% away)
+- Nearest resistance: 5.00 (+163.2% away)
 - Nearest support: 1.90 (0.0% away)
-- 52-week range: 1.80 to 5.40
+- 52-week range: 1.80 to 5.00
 
 ## Fundamentals
 

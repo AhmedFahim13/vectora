@@ -3,7 +3,7 @@
 
 #posture/hold #sector/debenture #category/a
 
-**Debenture** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Debenture** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Debenture|Debenture]]
 

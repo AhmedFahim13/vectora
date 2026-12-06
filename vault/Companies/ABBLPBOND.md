@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ABBLPBOND
 
-#posture/strong-sell #sector/corporate-bond #category/a
+#posture/buy #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 12 down |
-| Oscillators | Sell | 1 up / 4 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 4 down |
+| Oscillators | Hold | 3 up / 3 down |
+| Six-family score | Hold | +0 |
 
-RSI 1 | SuperTrend down
+RSI 73 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 1006.67
-- Nearest resistance: 1006.67 (+2.7% away)
-- Nearest support: 953.33 (2.7% away)
+- Monthly pivot: 976.67
+- Nearest resistance: 1030.00 (+1.1% away)
+- Nearest support: 976.67 (4.2% away)
 - 52-week range: 797.50 to 1060.00
 
 ## Fundamentals

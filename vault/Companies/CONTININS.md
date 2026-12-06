@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # CONTININS
 
-#posture/sell #sector/insurance #category/b
+#posture/strong-buy #sector/insurance #category/b
 
-**Insurance** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 45 | SuperTrend down
+RSI 65 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 31.33
-- Nearest resistance: 31.33 (+2.4% away)
-- Nearest support: 28.60 (6.5% away)
+- Monthly pivot: 32.00
+- Nearest resistance: 34.70 (+2.1% away)
+- Nearest support: 32.00 (5.9% away)
 - 52-week range: 19.40 to 39.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 45 | SuperTrend down
 
 ## Track record
 
-24/96 resolved predictions reached their target
+31/142 resolved predictions reached their target
 <!-- vectora:end -->

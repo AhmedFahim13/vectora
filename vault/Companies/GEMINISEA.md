@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GEMINISEA
 
-#posture/sell #sector/food-allied #category/z
+#posture/strong-sell #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
+| Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 4 up / 3 down |
-| Six-family score | Sell | -3 |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Strong Sell | -8 |
 
-RSI 21 | SuperTrend down
+RSI 35 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 103.73
-- Nearest resistance: 103.73 (+11.7% away)
-- Nearest support: 92.00 (1.0% away)
-- 52-week range: 92.00 to 209.80
+- Monthly pivot: 95.17
+- Nearest resistance: 95.17 (+5.2% away)
+- Nearest support: 90.30 (0.2% away)
+- 52-week range: 90.00 to 209.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 21 | SuperTrend down
 
 ## Track record
 
-1/96 resolved predictions reached their target
+2/127 resolved predictions reached their target
 <!-- vectora:end -->

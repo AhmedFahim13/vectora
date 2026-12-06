@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SSSTEEL
 
-#posture/strong-sell #sector/engineering #category/z
+#posture/sell #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
+| Summary (26 indicators) | **Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
-| Six-family score | Sell | -5 |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Hold | -1 |
 
-RSI 24 | SuperTrend down
+RSI 47 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 5.27
-- Nearest resistance: 5.27 (+9.7% away)
-- Nearest support: 4.63 (3.5% away)
+- Monthly pivot: 5.20
+- Nearest resistance: 5.60 (+7.7% away)
+- Nearest support: 4.80 (7.7% away)
 - 52-week range: 3.10 to 7.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 24 | SuperTrend down
 
 ## Track record
 
-5/96 resolved predictions reached their target
+19/142 resolved predictions reached their target
 <!-- vectora:end -->

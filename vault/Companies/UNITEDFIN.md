@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # UNITEDFIN
 
-#posture/sell #sector/financial-institutions #category/a
+#posture/hold #sector/financial-institutions #category/a
 
-**Financial Institutions** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Sell | 5 up / 7 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 42 | SuperTrend down
+RSI 49 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 15.83
-- Nearest resistance: 15.83 (+2.8% away)
-- Nearest support: 14.90 (3.2% away)
+- Monthly pivot: 16.30
+- Nearest resistance: 17.30 (+6.1% away)
+- Nearest support: 16.30 (0.0% away)
 - 52-week range: 10.40 to 19.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 42 | SuperTrend down
 
 ## Track record
 
-17/96 resolved predictions reached their target
+29/142 resolved predictions reached their target
 <!-- vectora:end -->

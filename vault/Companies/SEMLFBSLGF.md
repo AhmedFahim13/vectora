@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SEMLFBSLGF
 
-#posture/buy #sector/mutual-funds #category/a
+#posture/strong-buy #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 5 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 48 | SuperTrend down
+RSI 69 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 6.70
-- Nearest resistance: 6.70 (+1.5% away)
-- Nearest support: 6.20 (6.1% away)
+- Monthly pivot: 6.90
+- Nearest resistance: 7.80 (+1.3% away)
+- Nearest support: 6.90 (10.4% away)
 - 52-week range: 3.90 to 8.40
 
 ## Fundamentals

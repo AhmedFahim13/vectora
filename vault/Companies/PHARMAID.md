@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PHARMAID
 
-#posture/sell #sector/pharmaceuticals-chemicals #category/a
+#posture/strong-sell #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Sell | -4 |
 
-RSI 44 | SuperTrend up
+RSI 33 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 553.60
-- Nearest resistance: 553.60 (+2.0% away)
-- Nearest support: 531.20 (2.1% away)
+- Monthly pivot: 498.00
+- Nearest resistance: 498.00 (+5.4% away)
+- Nearest support: 469.70 (0.6% away)
 - 52-week range: 452.70 to 680.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 44 | SuperTrend up
 
 ## Track record
 
-4/96 resolved predictions reached their target
+4/142 resolved predictions reached their target
 <!-- vectora:end -->

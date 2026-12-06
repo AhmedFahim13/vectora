@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GQBALLPEN
 
-#posture/hold #sector/miscellaneous #category/a
+#posture/strong-buy #sector/miscellaneous #category/a
 
-**Miscellaneous** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Miscellaneous** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +4 |
 
-RSI 49 | SuperTrend up
+RSI 59 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 595.17
-- Nearest resistance: 595.17 (+0.6% away)
-- Nearest support: 560.10 (5.3% away)
-- 52-week range: 150.40 to 646.00
+- Monthly pivot: 611.97
+- Nearest resistance: 638.83 (+2.2% away)
+- Nearest support: 611.97 (2.1% away)
+- 52-week range: 156.20 to 646.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 49 | SuperTrend up
 
 ## Track record
 
-39/96 resolved predictions reached their target
+45/142 resolved predictions reached their target
 <!-- vectora:end -->

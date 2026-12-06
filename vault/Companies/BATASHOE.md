@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BATASHOE
 
-#posture/sell #sector/tannery-industries #category/a
+#posture/strong-buy #sector/tannery-industries #category/a
 
-**Tannery Industries** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Tannery Industries** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 9 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 41 | SuperTrend down
+RSI 61 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 888.67
-- Nearest resistance: 888.67 (+1.0% away)
-- Nearest support: 870.00 (1.1% away)
-- 52-week range: 725.00 to 936.00
+- Monthly pivot: 897.37
+- Nearest resistance: 924.73 (+2.4% away)
+- Nearest support: 897.37 (0.7% away)
+- 52-week range: 780.10 to 933.00
 
 ## Fundamentals
 

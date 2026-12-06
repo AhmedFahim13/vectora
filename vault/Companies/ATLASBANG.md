@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ATLASBANG
 
-#posture/hold #sector/engineering #category/z
+#posture/strong-sell #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 49 | SuperTrend down
+RSI 34 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 79.80
-- Nearest resistance: 79.80 (+0.5% away)
-- Nearest support: 75.70 (4.7% away)
+- Monthly pivot: 77.90
+- Nearest resistance: 77.90 (+10.7% away)
+- Nearest support: 66.60 (5.4% away)
 - 52-week range: 44.20 to 102.00
 
 ## Fundamentals

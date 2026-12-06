@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FINEFOODS
 
-#posture/sell #sector/food-allied #category/a
+#posture/buy #sector/food-allied #category/a
 
-**Food & Allied** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Food & Allied** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 3 up / 10 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +3 |
 
-RSI 42 | SuperTrend up
+RSI 58 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 453.30
-- Nearest resistance: 453.30 (+3.9% away)
-- Nearest support: 432.00 (1.0% away)
-- 52-week range: 196.60 to 517.70
+- Monthly pivot: 457.00
+- Nearest resistance: 486.40 (+4.1% away)
+- Nearest support: 457.00 (2.2% away)
+- 52-week range: 220.00 to 517.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 42 | SuperTrend up
 
 ## Track record
 
-23/96 resolved predictions reached their target
+35/142 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NPOLYMER
 
-#posture/strong-sell #sector/engineering #category/b
+#posture/hold #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Sell | 5 up / 7 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 33 | SuperTrend down
+RSI 52 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 28.87
-- Nearest resistance: 28.87 (+12.3% away)
-- Nearest support: 25.30 (1.6% away)
+- Monthly pivot: 28.10
+- Nearest resistance: 30.60 (+5.9% away)
+- Nearest support: 28.10 (2.8% away)
 - 52-week range: 23.50 to 38.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 33 | SuperTrend down
 
 ## Track record
 
-17/96 resolved predictions reached their target
+36/142 resolved predictions reached their target
 <!-- vectora:end -->

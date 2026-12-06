@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BDFINANCE
 
-#posture/sell #sector/financial-institutions #category/z
+#posture/strong-sell #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 9 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 48 | SuperTrend up
+RSI 31 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 10.67
-- Nearest resistance: 11.50 (+4.5% away)
-- Nearest support: 10.67 (3.0% away)
+- Monthly pivot: 10.50
+- Nearest resistance: 10.50 (+5.0% away)
+- Nearest support: 9.80 (2.0% away)
 - 52-week range: 7.00 to 17.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 48 | SuperTrend up
 
 ## Track record
 
-13/96 resolved predictions reached their target
+24/142 resolved predictions reached their target
 <!-- vectora:end -->

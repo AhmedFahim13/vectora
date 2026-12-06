@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # INTRACO
 
-#posture/strong-sell #sector/fuel-power #category/z
+#posture/strong-buy #sector/fuel-power #category/z
 
-**Fuel & Power** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Fuel & Power** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +4 |
 
-RSI 41 | SuperTrend down
+RSI 58 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 23.10
-- Nearest resistance: 23.10 (+6.0% away)
-- Nearest support: 21.70 (0.5% away)
+- Monthly pivot: 25.40
+- Nearest resistance: 28.20 (+4.1% away)
+- Nearest support: 25.40 (6.3% away)
 - 52-week range: 18.60 to 29.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 41 | SuperTrend down
 
 ## Track record
 
-21/96 resolved predictions reached their target
+61/142 resolved predictions reached their target
 <!-- vectora:end -->

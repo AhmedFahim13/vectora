@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # TRUSTBANK
 
-#posture/strong-sell #sector/bank #category/a
+#posture/buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Hold | 6 up / 6 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 29 | SuperTrend down
+RSI 55 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 13.27
-- Nearest resistance: 13.27 (+3.6% away)
-- Nearest support: 12.57 (1.8% away)
-- 52-week range: 12.90 to 23.90
+- Monthly pivot: 13.67
+- Nearest resistance: 14.40 (+4.3% away)
+- Nearest support: 13.67 (1.0% away)
+- 52-week range: 12.70 to 23.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 29 | SuperTrend down
 
 ## Track record
 
-0/96 resolved predictions reached their target
+10/142 resolved predictions reached their target
 <!-- vectora:end -->

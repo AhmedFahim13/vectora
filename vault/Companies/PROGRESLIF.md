@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PROGRESLIF
 
-#posture/sell #sector/insurance #category/z
+#posture/strong-sell #sector/insurance #category/z
 
-**Insurance** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
+| Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Hold | -1 |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 46 | SuperTrend down
+RSI 37 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 36.43
-- Nearest resistance: 36.43 (+2.3% away)
-- Nearest support: 35.07 (1.5% away)
-- 52-week range: 34.00 to 65.40
+- Monthly pivot: 34.87
+- Nearest resistance: 34.87 (+5.7% away)
+- Nearest support: 32.70 (0.9% away)
+- 52-week range: 32.70 to 65.40
 
 ## Fundamentals
 

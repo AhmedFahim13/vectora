@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DOREENPWR
 
-#posture/strong-buy #sector/fuel-power #category/a
+#posture/hold #sector/fuel-power #category/a
 
-**Fuel & Power** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Fuel & Power** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 11 up / 1 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +6 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Sell | -3 |
 
-RSI 52 | SuperTrend up
+RSI 48 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 31.70
-- Nearest resistance: 33.10 (+4.4% away)
-- Nearest support: 31.70 (0.0% away)
-- 52-week range: 21.70 to 36.50
+- Monthly pivot: 38.77
+- Nearest resistance: 38.77 (+2.3% away)
+- Nearest support: 34.10 (10.0% away)
+- 52-week range: 21.70 to 45.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend up
 
 ## Track record
 
-19/96 resolved predictions reached their target
+58/142 resolved predictions reached their target
 <!-- vectora:end -->

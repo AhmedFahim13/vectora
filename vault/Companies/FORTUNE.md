@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FORTUNE
 
-#posture/sell #sector/tannery-industries #category/z
+#posture/strong-sell #sector/tannery-industries #category/z
 
-**Tannery Industries** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Tannery Industries** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Sell | -3 |
 
-RSI 36 | SuperTrend down
+RSI 41 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 13.83
-- Nearest resistance: 13.83 (+5.6% away)
-- Nearest support: 12.70 (3.1% away)
+- Monthly pivot: 13.63
+- Nearest resistance: 13.63 (+3.3% away)
+- Nearest support: 13.00 (1.5% away)
 - 52-week range: 10.00 to 21.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 36 | SuperTrend down
 
 ## Track record
 
-8/96 resolved predictions reached their target
+21/142 resolved predictions reached their target
 <!-- vectora:end -->

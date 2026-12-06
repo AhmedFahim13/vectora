@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BANGAS
 
-#posture/strong-sell #sector/food-allied #category/b
+#posture/strong-buy #sector/food-allied #category/b
 
-**Food & Allied** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Food & Allied** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 23 | SuperTrend down
+RSI 76 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 111.53
-- Nearest resistance: 111.53 (+8.8% away)
-- Nearest support: 100.57 (1.9% away)
-- 52-week range: 84.20 to 150.00
+- Monthly pivot: 123.00
+- Nearest resistance: 141.80 (+1.2% away)
+- Nearest support: 123.00 (12.2% away)
+- 52-week range: 84.90 to 150.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 23 | SuperTrend down
 
 ## Track record
 
-1/96 resolved predictions reached their target
+29/142 resolved predictions reached their target
 <!-- vectora:end -->

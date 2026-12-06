@@ -3,17 +3,17 @@
 
 #sector-note #phase/improving
 
-Phase: **Improving** | as of [[Journal/2026-11-03|2026-11-03]]
+Phase: **Improving** | as of [[Journal/2026-12-06|2026-12-06]]
 
 | measure | value |
 |---|---|
-| 21-day return | -9.60% |
-| vs market, 21 days | -2.66% |
-| momentum | +0.56% |
-| 63-day return | -19.78% |
+| 21-day return | +3.41% |
+| vs market, 21 days | -0.40% |
+| momentum | +3.63% |
+| 63-day return | -8.23% |
 | constituents | 6 |
 
 ## Members, strongest first
 
-[[SAMATALETH]] · [[FORTUNE]] · [[APEXFOOT]] · [[APEXTANRY]] · [[BATASHOE]] · [[LEGACYFOOT]]
+[[APEXTANRY]] · [[BATASHOE]] · [[LEGACYFOOT]] · [[SAMATALETH]] · [[FORTUNE]] · [[APEXFOOT]]
 <!-- vectora:end -->

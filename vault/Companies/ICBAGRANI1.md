@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ICBAGRANI1
 
-#posture/sell #sector/mutual-funds #category/a
+#posture/strong-buy #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 43 | SuperTrend up
+RSI 68 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 7.87
-- Nearest resistance: 7.87 (+4.9% away)
-- Nearest support: 7.40 (1.3% away)
+- Monthly pivot: 7.77
+- Nearest resistance: 8.67 (+0.8% away)
+- Nearest support: 7.77 (9.7% away)
 - 52-week range: 6.10 to 10.00
 
 ## Fundamentals

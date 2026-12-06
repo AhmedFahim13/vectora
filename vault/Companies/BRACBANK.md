@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BRACBANK
 
-#posture/sell #sector/bank #category/a
+#posture/strong-buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 3 up / 10 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 2 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 41 | SuperTrend down
+RSI 66 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 66.90
-- Nearest resistance: 66.90 (+3.4% away)
-- Nearest support: 64.30 (0.6% away)
-- 52-week range: 45.10 to 79.40
+- Monthly pivot: 65.67
+- Nearest resistance: 69.63 (+0.2% away)
+- Nearest support: 65.67 (5.5% away)
+- 52-week range: 49.00 to 79.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 41 | SuperTrend down
 
 ## Track record
 
-2/96 resolved predictions reached their target
+5/142 resolved predictions reached their target
 <!-- vectora:end -->

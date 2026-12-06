@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SIPLC
 
-#posture/sell #sector/insurance #category/a
+#posture/strong-buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 9 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Hold | 2 up / 2 down |
+| Six-family score | Buy | +3 |
 
-RSI 43 | SuperTrend up
+RSI 63 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 138.63
-- Nearest resistance: 138.63 (+7.4% away)
-- Nearest support: 124.00 (4.0% away)
-- 52-week range: 40.00 to 166.20
+- Monthly pivot: 135.60
+- Nearest resistance: 153.00 (+2.0% away)
+- Nearest support: 135.60 (9.6% away)
+- 52-week range: 41.60 to 166.20
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 43 | SuperTrend up
 
 ## Track record
 
-62/96 resolved predictions reached their target
+79/142 resolved predictions reached their target
 <!-- vectora:end -->

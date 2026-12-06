@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SAFKOSPINN
 
-#posture/sell #sector/textile #category/z
+#posture/buy #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 5 up / 8 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
 | Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Hold | +0 |
+| Six-family score | Buy | +2 |
 
-RSI 46 | SuperTrend up
+RSI 57 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 21.43
-- Nearest resistance: 21.43 (+3.5% away)
-- Nearest support: 20.50 (1.0% away)
-- 52-week range: 8.80 to 23.00
+- Monthly pivot: 24.70
+- Nearest resistance: 28.10 (+12.9% away)
+- Nearest support: 24.70 (0.8% away)
+- 52-week range: 8.80 to 28.10
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend up
 
 ## Track record
 
-25/96 resolved predictions reached their target
+61/142 resolved predictions reached their target
 <!-- vectora:end -->

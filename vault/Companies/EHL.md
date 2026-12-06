@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # EHL
 
-#posture/strong-sell #sector/services-real-estate #category/a
+#posture/sell #sector/services-real-estate #category/a
 
-**Services & Real Estate** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Services & Real Estate** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Services & Real Estate|Services & Real Estate]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Services & Real Estate|Services & Real Estate]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +2 |
 
-RSI 27 | SuperTrend down
+RSI 48 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 78.60
-- Nearest resistance: 78.60 (+11.5% away)
-- Nearest support: 67.50 (4.3% away)
+- Monthly pivot: 74.63
+- Nearest resistance: 78.60 (+4.7% away)
+- Nearest support: 74.63 (0.6% away)
 - 52-week range: 67.30 to 104.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 27 | SuperTrend down
 
 ## Track record
 
-3/96 resolved predictions reached their target
+10/142 resolved predictions reached their target
 <!-- vectora:end -->

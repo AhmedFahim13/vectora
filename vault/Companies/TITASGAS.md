@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # TITASGAS
 
-#posture/sell #sector/fuel-power #category/b
+#posture/buy #sector/fuel-power #category/b
 
-**Fuel & Power** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Fuel & Power** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 4 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +3 |
 
-RSI 40 | SuperTrend down
+RSI 57 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 17.03
-- Nearest resistance: 17.03 (+3.2% away)
-- Nearest support: 16.40 (0.6% away)
-- 52-week range: 14.50 to 24.10
+- Monthly pivot: 21.57
+- Nearest resistance: 24.90 (+13.2% away)
+- Nearest support: 21.57 (2.0% away)
+- 52-week range: 14.50 to 24.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 40 | SuperTrend down
 
 ## Track record
 
-3/96 resolved predictions reached their target
+36/142 resolved predictions reached their target
 <!-- vectora:end -->

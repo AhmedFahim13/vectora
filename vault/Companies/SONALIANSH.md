@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SONALIANSH
 
-#posture/strong-sell #sector/jute #category/a
+#posture/sell #sector/jute #category/a
 
-**Jute** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Jute** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Jute|Jute]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Jute|Jute]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
+| Summary (26 indicators) | **Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
+| Oscillators | Buy | 1 up / 0 down |
 | Six-family score | Sell | -4 |
 
-RSI 28 | SuperTrend down
+RSI 40 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 221.97
-- Nearest resistance: 221.97 (+21.4% away)
-- Nearest support: 164.97 (9.8% away)
-- 52-week range: 135.00 to 259.70
+- Monthly pivot: 194.03
+- Nearest resistance: 194.03 (+4.6% away)
+- Nearest support: 183.90 (0.9% away)
+- 52-week range: 149.30 to 259.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 28 | SuperTrend down
 
 ## Track record
 
-44/96 resolved predictions reached their target
+65/142 resolved predictions reached their target
 <!-- vectora:end -->

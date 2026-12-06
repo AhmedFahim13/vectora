@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MBPLCPBOND
 
-#posture/hold #sector/corporate-bond #category/a
+#posture/sell #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Buy | 2 up / 0 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 9 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Hold | -1 |
 
-RSI 0 | SuperTrend up
+RSI 0 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 4850.00
-- Nearest resistance: -
-- Nearest support: none below price
-- 52-week range: 4850.00 to 4850.00
+- Monthly pivot: 4750.00
+- Nearest resistance: 4750.00 (+1.1% away)
+- Nearest support: 4650.00 (1.1% away)
+- 52-week range: 4700.00 to 4850.00
 
 ## Fundamentals
 

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PRIMETEX
 
-#posture/strong-buy #sector/textile #category/z
+#posture/buy #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 1 up / 0 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Sell | 0 up / 2 down |
 | Six-family score | Buy | +2 |
 
-RSI 68 | SuperTrend up
+RSI 53 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 13.80
-- Nearest resistance: 16.80 (+5.0% away)
-- Nearest support: 13.80 (13.8% away)
+- Monthly pivot: 15.27
+- Nearest resistance: 17.20 (+8.2% away)
+- Nearest support: 15.27 (4.0% away)
 - 52-week range: 9.90 to 18.50
 
 ## Fundamentals

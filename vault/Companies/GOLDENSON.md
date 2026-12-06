@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GOLDENSON
 
-#posture/strong-sell #sector/engineering #category/b
+#posture/sell #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Sell | -3 |
 
-RSI 36 | SuperTrend down
+RSI 42 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 10.50
-- Nearest resistance: 10.50 (+7.1% away)
-- Nearest support: 9.30 (5.1% away)
+- Monthly pivot: 9.37
+- Nearest resistance: 9.37 (+1.8% away)
+- Nearest support: 8.80 (4.3% away)
 - 52-week range: 8.70 to 17.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 36 | SuperTrend down
 
 ## Track record
 
-9/96 resolved predictions reached their target
+12/142 resolved predictions reached their target
 <!-- vectora:end -->

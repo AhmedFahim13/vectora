@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RINGSHINE
 
-#posture/strong-sell #sector/textile #category/z
+#posture/sell #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,17 +11,17 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 0 up / 11 down |
 | Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -2 |
+| Six-family score | Sell | -4 |
 
-RSI 29 | SuperTrend down
+RSI 39 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 3.50
-- Nearest resistance: 3.50 (+6.1% away)
+- Monthly pivot: 3.37
+- Nearest resistance: 3.37 (+2.0% away)
 - Nearest support: 3.20 (3.0% away)
 - 52-week range: 1.90 to 5.30
 
@@ -34,5 +34,5 @@ RSI 29 | SuperTrend down
 
 ## Track record
 
-14/96 resolved predictions reached their target
+20/142 resolved predictions reached their target
 <!-- vectora:end -->

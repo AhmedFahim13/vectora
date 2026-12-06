@@ -1,7 +1,7 @@
 <!-- vectora:begin -->
 # Value
 
-72 companies | as of [[Journal/2026-11-03|2026-11-03]]
+72 companies | as of [[Journal/2026-12-06|2026-12-06]]
 
 Trailing P/E under 15 on genuinely positive earnings. A negative P/E is a loss, not a bargain, and is excluded.
 

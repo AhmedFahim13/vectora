@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # EXIM1STMF
 
-#posture/sell #sector/mutual-funds #category/a
+#posture/buy #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 12 up / 0 down |
+| Oscillators | Sell | 2 up / 3 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 41 | SuperTrend down
+RSI 61 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 5.57
-- Nearest resistance: 5.57 (+7.1% away)
-- Nearest support: 4.50 (13.5% away)
+- Monthly pivot: 5.53
+- Nearest resistance: 6.30 (+3.3% away)
+- Nearest support: 5.53 (9.3% away)
 - 52-week range: 2.30 to 8.00
 
 ## Fundamentals

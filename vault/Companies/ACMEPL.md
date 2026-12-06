@@ -3,7 +3,7 @@
 
 #posture/sell #sector/pharmaceuticals-chemicals #category/b
 
-**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -13,17 +13,17 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
 | Moving averages | Sell | 5 up / 8 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 44 | SuperTrend down
+RSI 45 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 23.60
-- Nearest resistance: 23.60 (+2.2% away)
-- Nearest support: 21.30 (7.8% away)
-- 52-week range: 11.00 to 26.80
+- Monthly pivot: 26.17
+- Nearest resistance: 26.17 (+6.4% away)
+- Nearest support: 23.03 (6.4% away)
+- 52-week range: 11.00 to 29.30
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 44 | SuperTrend down
 
 ## Track record
 
-32/96 resolved predictions reached their target
+58/142 resolved predictions reached their target
 <!-- vectora:end -->

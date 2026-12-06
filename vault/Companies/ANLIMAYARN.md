@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ANLIMAYARN
 
-#posture/sell #sector/textile #category/z
+#posture/hold #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 5 up / 8 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 49 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 28.33
-- Nearest resistance: 28.33 (+0.8% away)
-- Nearest support: 25.00 (11.0% away)
+- Monthly pivot: 32.97
+- Nearest resistance: 32.97 (+5.0% away)
+- Nearest support: 29.23 (6.9% away)
 - 52-week range: 15.10 to 37.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 49 | SuperTrend up
 
 ## Track record
 
-18/77 resolved predictions reached their target
+19/78 resolved predictions reached their target
 <!-- vectora:end -->

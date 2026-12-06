@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # IBBL2PBOND
 
-#posture/strong-sell #sector/corporate-bond #category/n
+#posture/sell #sector/corporate-bond #category/n
 
-**Corporate Bond** | category N | as of [[Journal/2026-11-03|2026-11-03]]
+**Corporate Bond** | category N | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 11 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 10 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Sell | -2 |
 
-RSI 34 | SuperTrend up
+RSI 14 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 3802.17
-- Nearest resistance: 3802.17 (+1.4% away)
-- Nearest support: 3657.50 (2.5% away)
-- 52-week range: 3657.50 to 4103.00
+- Monthly pivot: 3650.00
+- Nearest resistance: 3650.00 (+1.4% away)
+- Nearest support: 3550.00 (1.4% away)
+- 52-week range: 3600.00 to 4103.00
 
 ## Fundamentals
 

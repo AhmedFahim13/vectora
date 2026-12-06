@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NTC
 
-#posture/strong-sell #sector/food-allied #category/z
+#posture/sell #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 35 | SuperTrend down
+RSI 50 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 144.40
-- Nearest resistance: 144.40 (+3.6% away)
-- Nearest support: 135.10 (3.1% away)
-- 52-week range: 134.00 to 222.00
+- Monthly pivot: 144.67
+- Nearest resistance: 144.67 (+0.0% away)
+- Nearest support: 137.10 (5.2% away)
+- 52-week range: 135.10 to 222.00
 
 ## Fundamentals
 

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # UTTARABANK
 
-#posture/sell #sector/bank #category/a
+#posture/strong-buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 8 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Strong Buy | +6 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 52 | SuperTrend up
+RSI 68 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 21.07
-- Nearest resistance: 21.07 (+0.3% away)
-- Nearest support: 20.73 (1.3% away)
-- 52-week range: 18.60 to 24.90
+- Monthly pivot: 22.30
+- Nearest resistance: 23.70 (+3.5% away)
+- Nearest support: 22.30 (2.6% away)
+- 52-week range: 20.50 to 24.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend up
 
 ## Track record
 
-0/96 resolved predictions reached their target
+16/142 resolved predictions reached their target
 <!-- vectora:end -->

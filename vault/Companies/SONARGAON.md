@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SONARGAON
 
-#posture/hold #sector/textile #category/b
+#posture/buy #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 46 | SuperTrend up
+RSI 61 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 118.03
-- Nearest resistance: 118.03 (+7.5% away)
-- Nearest support: 107.40 (2.2% away)
-- 52-week range: 20.70 to 129.30
+- Monthly pivot: 152.47
+- Nearest resistance: 177.80 (+13.0% away)
+- Nearest support: 152.47 (3.1% away)
+- 52-week range: 20.70 to 177.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend up
 
 ## Track record
 
-67/96 resolved predictions reached their target
+110/142 resolved predictions reached their target
 <!-- vectora:end -->

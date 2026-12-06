@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PRIMEBANK
 
-#posture/strong-sell #sector/bank #category/a
+#posture/strong-buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 45 | SuperTrend down
+RSI 67 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 29.40
-- Nearest resistance: 29.40 (+2.8% away)
-- Nearest support: 27.90 (2.4% away)
-- 52-week range: 21.40 to 31.50
+- Monthly pivot: 32.80
+- Nearest resistance: 35.70 (+4.1% away)
+- Nearest support: 32.80 (4.4% away)
+- 52-week range: 21.50 to 35.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 45 | SuperTrend down
 
 ## Track record
 
-8/96 resolved predictions reached their target
+36/142 resolved predictions reached their target
 <!-- vectora:end -->

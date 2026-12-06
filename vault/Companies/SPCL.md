@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SPCL
 
-#posture/strong-buy #sector/fuel-power #category/a
+#posture/sell #sector/fuel-power #category/a
 
-**Fuel & Power** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Fuel & Power** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +9 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Sell | -2 |
 
-RSI 68 | SuperTrend up
+RSI 43 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 53.80
-- Nearest resistance: 58.90 (+2.4% away)
-- Nearest support: 53.80 (6.4% away)
-- 52-week range: 34.40 to 60.60
+- Monthly pivot: 63.97
+- Nearest resistance: 63.97 (+4.4% away)
+- Nearest support: 60.20 (1.8% away)
+- 52-week range: 34.40 to 72.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 68 | SuperTrend up
 
 ## Track record
 
-20/96 resolved predictions reached their target
+63/142 resolved predictions reached their target
 <!-- vectora:end -->

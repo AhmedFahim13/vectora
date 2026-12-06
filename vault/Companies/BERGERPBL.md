@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BERGERPBL
 
-#posture/strong-sell #sector/miscellaneous #category/a #risk/thin-float
+#posture/strong-buy #sector/miscellaneous #category/a #risk/thin-float
 
-**Miscellaneous** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Miscellaneous** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 2 up / 3 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Buy | +3 |
 
-RSI 35 | SuperTrend down
+RSI 75 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 1452.30
-- Nearest resistance: 1452.30 (+2.2% away)
-- Nearest support: 1420.00 (0.1% away)
+- Monthly pivot: 1462.00
+- Nearest resistance: 1535.50 (+1.4% away)
+- Nearest support: 1462.00 (3.5% away)
 - 52-week range: 1350.00 to 1810.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 35 | SuperTrend down
 
 ## Track record
 
-4/96 resolved predictions reached their target
+4/142 resolved predictions reached their target
 <!-- vectora:end -->

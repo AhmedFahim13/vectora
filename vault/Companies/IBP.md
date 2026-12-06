@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # IBP
 
-#posture/hold #sector/pharmaceuticals-chemicals #category/b
+#posture/strong-sell #sector/pharmaceuticals-chemicals #category/b
 
-**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 12 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 53 | SuperTrend up
+RSI 45 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 13.23
-- Nearest resistance: 15.17 (+9.1% away)
-- Nearest support: 13.23 (4.8% away)
-- 52-week range: 8.50 to 21.40
+- Monthly pivot: 13.90
+- Nearest resistance: 13.90 (+2.2% away)
+- Nearest support: 13.50 (0.7% away)
+- 52-week range: 8.70 to 21.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 53 | SuperTrend up
 
 ## Track record
 
-17/96 resolved predictions reached their target
+40/142 resolved predictions reached their target
 <!-- vectora:end -->

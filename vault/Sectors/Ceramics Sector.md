@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Ceramics Sector
 
-#sector-note #phase/lagging
+#sector-note #phase/leading
 
-Phase: **Lagging** | as of [[Journal/2026-11-03|2026-11-03]]
+Phase: **Leading** | as of [[Journal/2026-12-06|2026-12-06]]
 
 | measure | value |
 |---|---|
-| 21-day return | -12.01% |
-| vs market, 21 days | -5.07% |
-| momentum | -4.32% |
-| 63-day return | -22.68% |
+| 21-day return | +4.02% |
+| vs market, 21 days | +0.20% |
+| momentum | +2.19% |
+| 63-day return | -7.59% |
 | constituents | 5 |
 
 ## Members, strongest first
 
-[[RAKCERAMIC]] · [[FUWANGCER]] · [[SPCERAMICS]] · [[MONNOCERA]] · [[STANCERAM]]
+[[FUWANGCER]] · [[SPCERAMICS]] · [[RAKCERAMIC]] · [[MONNOCERA]] · [[STANCERAM]]
 <!-- vectora:end -->

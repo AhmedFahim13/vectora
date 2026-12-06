@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # EMERALDOIL
 
-#posture/buy #sector/food-allied #category/z
+#posture/sell #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Sell | 2 up / 3 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 50 | SuperTrend down
+RSI 42 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 26.70
-- Nearest resistance: 28.60 (+5.9% away)
-- Nearest support: 26.70 (1.1% away)
+- Monthly pivot: 27.07
+- Nearest resistance: 27.07 (+3.7% away)
+- Nearest support: 25.73 (1.4% away)
 - 52-week range: 10.20 to 31.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 50 | SuperTrend down
 
 ## Track record
 
-25/96 resolved predictions reached their target
+29/142 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GENEXIL
 
-#posture/strong-sell #sector/it-sector #category/b
+#posture/buy #sector/it-sector #category/b
 
-**IT Sector** | category B | as of [[Journal/2026-11-03|2026-11-03]]
+**IT Sector** | category B | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 2 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 33 | SuperTrend down
+RSI 57 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 29.90
-- Nearest resistance: 29.90 (+8.7% away)
-- Nearest support: 27.40 (0.4% away)
+- Monthly pivot: 31.73
+- Nearest resistance: 36.10 (+6.5% away)
+- Nearest support: 31.73 (6.4% away)
 - 52-week range: 19.70 to 44.20
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 33 | SuperTrend down
 
 ## Track record
 
-7/96 resolved predictions reached their target
+34/142 resolved predictions reached their target
 <!-- vectora:end -->

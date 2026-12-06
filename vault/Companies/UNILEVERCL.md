@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # UNILEVERCL
 
-#posture/strong-sell #sector/food-allied #category/a #risk/thin-float
+#posture/sell #sector/food-allied #category/a #risk/thin-float
 
-**Food & Allied** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Food & Allied** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 2 up / 4 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 5 up / 8 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Sell | -3 |
 
-RSI 10 | SuperTrend down
+RSI 32 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 1990.63
-- Nearest resistance: 1990.63 (+14.9% away)
-- Nearest support: none below price
-- 52-week range: 1780.00 to 2550.00
+- Monthly pivot: 1771.37
+- Nearest resistance: 1760.00 (+3.6% away)
+- Nearest support: 1662.00 (2.2% away)
+- 52-week range: 1662.00 to 2550.00
 
 ## Fundamentals
 

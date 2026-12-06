@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AFCAGRO
 
-#posture/strong-sell #sector/pharmaceuticals-chemicals #category/z
+#posture/buy #sector/pharmaceuticals-chemicals #category/z
 
-**Pharmaceuticals & Chemicals** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Pharmaceuticals & Chemicals** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +8 |
 
-RSI 30 | SuperTrend down
+RSI 61 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 5.13
-- Nearest resistance: 5.13 (+6.9% away)
-- Nearest support: 4.70 (2.1% away)
+- Monthly pivot: 5.63
+- Nearest resistance: 6.57 (+7.7% away)
+- Nearest support: 5.63 (7.7% away)
 - 52-week range: 4.00 to 9.00
 
 ## Fundamentals

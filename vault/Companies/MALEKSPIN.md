@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MALEKSPIN
 
-#posture/strong-sell #sector/textile #category/a
+#posture/strong-buy #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Hold | 3 up / 3 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 37 | SuperTrend down
+RSI 80 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 45.07
-- Nearest resistance: 45.07 (+6.5% away)
-- Nearest support: 40.00 (5.4% away)
-- 52-week range: 21.50 to 54.20
+- Monthly pivot: 56.17
+- Nearest resistance: 71.93 (+0.6% away)
+- Nearest support: 56.17 (21.4% away)
+- 52-week range: 22.30 to 74.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 37 | SuperTrend down
 
 ## Track record
 
-39/96 resolved predictions reached their target
+71/142 resolved predictions reached their target
 <!-- vectora:end -->

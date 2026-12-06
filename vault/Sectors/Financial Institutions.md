@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Financial Institutions
 
-#sector-note #phase/leading
+#sector-note #phase/lagging
 
-Phase: **Leading** | as of [[Journal/2026-11-03|2026-11-03]]
+Phase: **Lagging** | as of [[Journal/2026-12-06|2026-12-06]]
 
 | measure | value |
 |---|---|
-| 21-day return | -3.45% |
-| vs market, 21 days | +3.49% |
-| momentum | +9.73% |
-| 63-day return | -16.73% |
+| 21-day return | -3.71% |
+| vs market, 21 days | -7.52% |
+| momentum | -10.09% |
+| 63-day return | -13.20% |
 | constituents | 20 |
 
 ## Members, strongest first
 
-[[FAREASTFIN]] · [[BDFINANCE]] · [[ILFSL]] · [[PHOENIXFIN]] · [[GSPFINANCE]] · [[UNIONCAP]] · [[BIFC]] · [[PLFSL]] · [[PRIMEFIN]] · [[BAYLEASING]] · [[FASFIN]] · [[MIDASFIN]] · [[PREMIERLEA]] · [[DBH]] · [[ISLAMICFIN]] · [[NHFIL]] · [[UNITEDFIN]] · [[LANKABAFIN]] · [[UTTARAFIN]] · [[FIRSTFIN]] · [[ICB]] · [[IDLC]] · [[IPDC]]
+[[IDLC]] · [[FAREASTFIN]] · [[ILFSL]] · [[DBH]] · [[LANKABAFIN]] · [[PHOENIXFIN]] · [[UNITEDFIN]] · [[BIFC]] · [[NHFIL]] · [[UNIONCAP]] · [[FASFIN]] · [[IPDC]] · [[ISLAMICFIN]] · [[FIRSTFIN]] · [[ICB]] · [[BAYLEASING]] · [[MIDASFIN]] · [[BDFINANCE]] · [[GSPFINANCE]] · [[PLFSL]] · [[PREMIERLEA]] · [[UTTARAFIN]] · [[PRIMEFIN]]
 <!-- vectora:end -->

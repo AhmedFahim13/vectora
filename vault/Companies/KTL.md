@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # KTL
 
-#posture/sell #sector/textile #category/z
+#posture/strong-buy #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 5 up / 8 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Hold | +1 |
 
-RSI 43 | SuperTrend down
+RSI 75 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 13.53
-- Nearest resistance: 13.53 (+7.4% away)
-- Nearest support: 12.50 (0.8% away)
-- 52-week range: 8.50 to 14.80
+- Monthly pivot: 12.93
+- Nearest resistance: 15.67 (+2.4% away)
+- Nearest support: 12.93 (15.5% away)
+- 52-week range: 8.50 to 15.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 43 | SuperTrend down
 
 ## Track record
 
-66/96 resolved predictions reached their target
+82/142 resolved predictions reached their target
 <!-- vectora:end -->

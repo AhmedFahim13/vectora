@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # UNITEDINS
 
-#posture/sell #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 4 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Hold | +0 |
 
-RSI 35 | SuperTrend down
+RSI 51 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 57.17
-- Nearest resistance: 57.17 (+8.5% away)
-- Nearest support: 52.60 (0.2% away)
-- 52-week range: 33.20 to 72.70
+- Monthly pivot: 54.80
+- Nearest resistance: 57.60 (+5.1% away)
+- Nearest support: 54.80 (0.0% away)
+- 52-week range: 33.80 to 72.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 35 | SuperTrend down
 
 ## Track record
 
-27/96 resolved predictions reached their target
+29/142 resolved predictions reached their target
 <!-- vectora:end -->

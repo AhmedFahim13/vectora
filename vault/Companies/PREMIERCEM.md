@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PREMIERCEM
 
-#posture/strong-sell #sector/cement #category/a
+#posture/hold #sector/cement #category/a
 
-**Cement** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Cement** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Cement|Cement]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Cement|Cement]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 29 | SuperTrend down
+RSI 53 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 39.63
-- Nearest resistance: 39.63 (+10.1% away)
-- Nearest support: 34.83 (3.2% away)
-- 52-week range: 36.40 to 56.00
+- Monthly pivot: 37.13
+- Nearest resistance: 38.67 (+2.0% away)
+- Nearest support: 37.13 (2.0% away)
+- 52-week range: 35.60 to 56.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 29 | SuperTrend down
 
 ## Track record
 
-16/96 resolved predictions reached their target
+18/142 resolved predictions reached their target
 <!-- vectora:end -->

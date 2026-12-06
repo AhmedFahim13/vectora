@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ARAMITCEM
 
-#posture/strong-sell #sector/cement #category/z
+#posture/sell #sector/cement #category/z
 
-**Cement** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Cement** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Cement|Cement]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Cement|Cement]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Sell | -4 |
 
-RSI 41 | SuperTrend down
+RSI 42 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 10.80
-- Nearest resistance: 10.80 (+2.9% away)
-- Nearest support: 10.00 (4.8% away)
+- Monthly pivot: 10.33
+- Nearest resistance: 10.33 (+3.3% away)
+- Nearest support: 9.80 (2.0% away)
 - 52-week range: 7.60 to 14.70
 
 ## Fundamentals

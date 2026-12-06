@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DBH
 
-#posture/strong-sell #sector/financial-institutions #category/a
+#posture/buy #sector/financial-institutions #category/a
 
-**Financial Institutions** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Financial Institutions** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +2 |
 
-RSI 30 | SuperTrend down
+RSI 52 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 39.10
-- Nearest resistance: 39.10 (+4.5% away)
-- Nearest support: 37.10 (0.8% away)
-- 52-week range: 30.10 to 45.20
+- Monthly pivot: 38.70
+- Nearest resistance: 40.30 (+2.3% away)
+- Nearest support: 38.70 (1.8% away)
+- 52-week range: 31.50 to 45.20
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 30 | SuperTrend down
 
 ## Track record
 
-1/96 resolved predictions reached their target
+3/142 resolved predictions reached their target
 <!-- vectora:end -->

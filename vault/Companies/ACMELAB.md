@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ACMELAB
 
-#posture/strong-sell #sector/pharmaceuticals-chemicals #category/a
+#posture/strong-buy #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 11 up / 1 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Hold | +1 |
 
-RSI 44 | SuperTrend down
+RSI 57 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 77.63
-- Nearest resistance: 77.63 (+0.7% away)
-- Nearest support: 76.47 (0.8% away)
-- 52-week range: 67.90 to 87.80
+- Monthly pivot: 77.13
+- Nearest resistance: 79.17 (+0.8% away)
+- Nearest support: 77.13 (1.7% away)
+- 52-week range: 68.60 to 87.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 44 | SuperTrend down
 
 ## Track record
 
-0/96 resolved predictions reached their target
+0/142 resolved predictions reached their target
 <!-- vectora:end -->

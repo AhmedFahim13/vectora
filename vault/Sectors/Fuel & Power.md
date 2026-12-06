@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Fuel & Power
 
-#sector-note #phase/leading
+#sector-note #phase/lagging
 
-Phase: **Leading** | as of [[Journal/2026-11-03|2026-11-03]]
+Phase: **Lagging** | as of [[Journal/2026-12-06|2026-12-06]]
 
 | measure | value |
 |---|---|
-| 21-day return | -2.48% |
-| vs market, 21 days | +4.46% |
-| momentum | +5.86% |
-| 63-day return | -7.00% |
+| 21-day return | -0.32% |
+| vs market, 21 days | -4.14% |
+| momentum | -7.57% |
+| 63-day return | -3.60% |
 | constituents | 23 |
 
 ## Members, strongest first
 
-[[SPCL]] · [[DOREENPWR]] · [[MPETROLEUM]] · [[GBBPOWER]] · [[PADMAOIL]] · [[KPCL]] · [[POWERGRID]] · [[BDWELDING]] · [[BPPL]] · [[EASTRNLUB]] · [[SUMITPOWER]] · [[BARKAPOWER]] · [[MJLBD]] · [[DESCO]] · [[EPGL]] · [[LRBDL]] · [[TITASGAS]] · [[AOL]] · [[CVOPRL]] · [[INTRACO]] · [[JAMUNAOIL]] · [[LINDEBD]] · [[UPGDCL]]
+[[INTRACO]] · [[LINDEBD]] · [[TITASGAS]] · [[BDWELDING]] · [[BARKAPOWER]] · [[GBBPOWER]] · [[EPGL]] · [[LRBDL]] · [[EASTRNLUB]] · [[POWERGRID]] · [[SPCL]] · [[BPPL]] · [[DOREENPWR]] · [[JAMUNAOIL]] · [[MPETROLEUM]] · [[DESCO]] · [[KPCL]] · [[SUMITPOWER]] · [[UPGDCL]] · [[AOL]] · [[CVOPRL]] · [[MJLBD]] · [[PADMAOIL]]
 <!-- vectora:end -->

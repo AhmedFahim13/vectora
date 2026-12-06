@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RAHIMAFOOD
 
-#posture/strong-sell #sector/food-allied #category/z
+#posture/buy #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 4 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 34 | SuperTrend down
+RSI 59 | SuperTrend down
 
 ## Levels
 
-- Monthly pivot: 68.43
-- Nearest resistance: 68.43 (+7.1% away)
-- Nearest support: 61.87 (3.2% away)
-- 52-week range: 64.50 to 174.00
+- Monthly pivot: 71.87
+- Nearest resistance: 80.23 (+7.4% away)
+- Nearest support: 71.87 (3.8% away)
+- 52-week range: 63.50 to 174.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 34 | SuperTrend down
 
 ## Track record
 
-19/96 resolved predictions reached their target
+45/142 resolved predictions reached their target
 <!-- vectora:end -->

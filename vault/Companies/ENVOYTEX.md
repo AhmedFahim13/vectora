@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -14,16 +14,16 @@ Sector view: [[Sectors/Textile|Textile]]
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
 | Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +3 |
+| Six-family score | Strong Buy | +7 |
 
-RSI 74 | SuperTrend up
+RSI 57 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 70.30
-- Nearest resistance: 81.40 (+1.2% away)
-- Nearest support: 70.30 (12.6% away)
-- 52-week range: 39.00 to 76.40
+- Monthly pivot: 79.00
+- Nearest resistance: 87.80 (+2.5% away)
+- Nearest support: 79.00 (7.8% away)
+- 52-week range: 39.10 to 91.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 74 | SuperTrend up
 
 ## Track record
 
-60/96 resolved predictions reached their target
+100/142 resolved predictions reached their target
 <!-- vectora:end -->

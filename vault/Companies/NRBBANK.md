@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NRBBANK
 
-#posture/sell #sector/bank #category/z #risk/thin-float
+#posture/strong-sell #sector/bank #category/z #risk/thin-float
 
-**Bank** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**Bank** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 3 up / 10 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Sell | -3 |
 
-RSI 46 | SuperTrend up
+RSI 34 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 6.87
-- Nearest resistance: 6.87 (+2.5% away)
-- Nearest support: 6.60 (1.5% away)
-- 52-week range: 4.90 to 16.00
+- Monthly pivot: 6.63
+- Nearest resistance: 6.63 (+3.6% away)
+- Nearest support: 6.37 (0.5% away)
+- 52-week range: 4.90 to 11.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend up
 
 ## Track record
 
-12/96 resolved predictions reached their target
+12/127 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AAMRANET
 
-#posture/buy #sector/it-sector #category/z
+#posture/hold #sector/it-sector #category/z
 
-**IT Sector** | category Z | as of [[Journal/2026-11-03|2026-11-03]]
+**IT Sector** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 9 up / 4 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 58 | SuperTrend down
+RSI 51 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 18.43
-- Nearest resistance: 19.57 (+3.0% away)
-- Nearest support: 18.43 (3.0% away)
+- Monthly pivot: 19.83
+- Nearest resistance: 19.83 (+0.2% away)
+- Nearest support: 18.70 (5.6% away)
 - 52-week range: 14.50 to 23.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 58 | SuperTrend down
 
 ## Track record
 
-21/96 resolved predictions reached their target
+50/142 resolved predictions reached their target
 <!-- vectora:end -->

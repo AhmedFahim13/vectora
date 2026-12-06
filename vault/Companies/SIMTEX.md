@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SIMTEX
 
-#posture/hold #sector/textile #category/a
+#posture/sell #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Textile** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | +0 |
 
-RSI 49 | SuperTrend down
+RSI 44 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 24.70
-- Nearest resistance: 24.70 (+1.2% away)
-- Nearest support: 23.60 (3.3% away)
-- 52-week range: 14.40 to 34.50
+- Monthly pivot: 25.70
+- Nearest resistance: 25.70 (+4.5% away)
+- Nearest support: 24.10 (2.0% away)
+- 52-week range: 14.70 to 34.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 49 | SuperTrend down
 
 ## Track record
 
-9/96 resolved predictions reached their target
+19/142 resolved predictions reached their target
 <!-- vectora:end -->

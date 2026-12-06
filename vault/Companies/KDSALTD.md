@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # KDSALTD
 
-#posture/sell #sector/engineering #category/a
+#posture/strong-buy #sector/engineering #category/a
 
-**Engineering** | category A | as of [[Journal/2026-11-03|2026-11-03]]
+**Engineering** | category A | as of [[Journal/2026-12-06|2026-12-06]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Hold | 3 up / 3 down |
+| Six-family score | Buy | +3 |
 
-RSI 36 | SuperTrend down
+RSI 70 | SuperTrend up
 
 ## Levels
 
-- Monthly pivot: 41.77
-- Nearest resistance: 41.77 (+4.7% away)
-- Nearest support: 39.40 (1.3% away)
+- Monthly pivot: 42.63
+- Nearest resistance: 51.27 (+4.2% away)
+- Nearest support: 42.63 (13.3% away)
 - 52-week range: 35.90 to 54.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 36 | SuperTrend down
 
 ## Track record
 
-3/96 resolved predictions reached their target
+21/142 resolved predictions reached their target
 <!-- vectora:end -->
