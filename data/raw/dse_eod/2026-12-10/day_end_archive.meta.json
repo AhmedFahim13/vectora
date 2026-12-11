@@ -1,0 +1,9 @@
+{
+ "source": "dse_eod",
+ "run_date": "2026-12-10",
+ "url": "https://old.dsebd.org/day_end_archive.php",
+ "fetched_at": "2026-12-11T02:48:04.840968+00:00",
+ "bytes": 467686,
+ "compressed_bytes": 35063,
+ "sha256": "e599ed928dae30e432af84c4371489f3a0ce5ee00e17f6e18f6b54a57d73b972"
+}
