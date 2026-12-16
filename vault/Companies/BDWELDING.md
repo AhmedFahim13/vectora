@@ -3,7 +3,7 @@
 
 #posture/sell #sector/fuel-power #category/z
 
-**Fuel & Power** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Fuel & Power** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -12,11 +12,11 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 11 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +2 |
+| Moving averages | Strong Sell | 2 up / 9 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Hold | +1 |
 
-RSI 49 | SuperTrend up
+RSI 50 | SuperTrend up
 
 ## Levels
 

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MIRAKHTER
 
-#posture/hold #sector/engineering #category/a
+#posture/buy #sector/engineering #category/a
 
-**Engineering** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Buy | 3 up / 1 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 7 up / 5 down |
+| Oscillators | Buy | 2 up / 0 down |
 | Six-family score | Buy | +4 |
 
-RSI 57 | SuperTrend up
+RSI 55 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 26.37
-- Nearest resistance: 27.90 (+1.1% away)
-- Nearest support: 26.37 (4.5% away)
+- Nearest resistance: 28.90 (+4.0% away)
+- Nearest support: 26.37 (5.2% away)
 - 52-week range: 23.60 to 44.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 57 | SuperTrend up
 
 ## Track record
 
-24/142 resolved predictions reached their target
+35/156 resolved predictions reached their target
 <!-- vectora:end -->

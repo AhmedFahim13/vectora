@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FAREASTLIF
 
-#posture/strong-sell #sector/insurance #category/z
+#posture/sell #sector/insurance #category/z
 
-**Insurance** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Sell | -2 |
 
-RSI 44 | SuperTrend down
+RSI 48 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 16.70
-- Nearest resistance: 16.70 (+3.1% away)
-- Nearest support: 16.00 (1.2% away)
+- Nearest resistance: 16.70 (+2.5% away)
+- Nearest support: 15.90 (2.5% away)
 - 52-week range: 15.40 to 33.10
 
 ## Fundamentals

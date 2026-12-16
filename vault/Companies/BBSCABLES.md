@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BBSCABLES
 
-#posture/sell #sector/engineering #category/b
+#posture/strong-buy #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 11 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 50 | SuperTrend up
+RSI 64 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 16.73
-- Nearest resistance: 16.73 (+0.2% away)
-- Nearest support: 16.00 (4.2% away)
+- Nearest resistance: 19.23 (+2.9% away)
+- Nearest support: 16.73 (10.5% away)
 - 52-week range: 11.60 to 24.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 50 | SuperTrend up
 
 ## Track record
 
-42/142 resolved predictions reached their target
+54/156 resolved predictions reached their target
 <!-- vectora:end -->

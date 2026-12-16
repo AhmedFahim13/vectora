@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SHARPIND
 
-#posture/hold #sector/textile #category/b
+#posture/buy #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Sell | 4 up / 8 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 7 up / 5 down |
 | Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Buy | +4 |
+| Six-family score | Strong Buy | +7 |
 
-RSI 53 | SuperTrend up
+RSI 57 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 13.27
-- Nearest resistance: 15.10 (+7.9% away)
-- Nearest support: 13.27 (5.2% away)
+- Nearest resistance: 15.10 (+3.4% away)
+- Nearest support: 13.27 (9.1% away)
 - 52-week range: 1.70 to 45.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 53 | SuperTrend up
 
 ## Track record
 
-59/142 resolved predictions reached their target
+69/156 resolved predictions reached their target
 <!-- vectora:end -->

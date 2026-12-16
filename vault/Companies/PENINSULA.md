@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PENINSULA
 
-#posture/hold #sector/travel-leisure #category/b
+#posture/strong-buy #sector/travel-leisure #category/b
 
-**Travel & Leisure** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Travel & Leisure** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 6 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +4 |
 
-RSI 53 | SuperTrend up
+RSI 63 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 19.57
-- Nearest resistance: 22.00 (+10.0% away)
-- Nearest support: 19.57 (2.2% away)
-- 52-week range: 10.00 to 26.00
+- Nearest resistance: 22.00 (+4.3% away)
+- Nearest support: 19.57 (7.3% away)
+- 52-week range: 10.10 to 26.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 53 | SuperTrend up
 
 ## Track record
 
-40/142 resolved predictions reached their target
+47/156 resolved predictions reached their target
 <!-- vectora:end -->

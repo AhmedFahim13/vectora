@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BSC
 
-#posture/sell #sector/miscellaneous #category/a
+#posture/buy #sector/miscellaneous #category/a
 
-**Miscellaneous** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Miscellaneous** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 3 up / 9 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Buy | +3 |
 
-RSI 50 | SuperTrend up
+RSI 56 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 109.50
-- Nearest resistance: 109.50 (+0.3% away)
-- Nearest support: 100.40 (8.1% away)
-- 52-week range: 86.00 to 131.40
+- Nearest resistance: 118.60 (+5.6% away)
+- Nearest support: 109.50 (2.5% away)
+- 52-week range: 87.70 to 131.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 50 | SuperTrend up
 
 ## Track record
 
-13/142 resolved predictions reached their target
+20/156 resolved predictions reached their target
 <!-- vectora:end -->

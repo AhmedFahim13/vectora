@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NTLTUBES
 
-#posture/strong-sell #sector/engineering #category/b
+#posture/hold #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Sell | 5 up / 7 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 45 | SuperTrend up
+RSI 52 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 58.80
-- Nearest resistance: 58.80 (+1.0% away)
-- Nearest support: 55.90 (4.0% away)
+- Nearest resistance: 62.60 (+5.7% away)
+- Nearest support: 58.80 (0.7% away)
 - 52-week range: 55.00 to 91.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 45 | SuperTrend up
 
 ## Track record
 
-12/142 resolved predictions reached their target
+14/156 resolved predictions reached their target
 <!-- vectora:end -->

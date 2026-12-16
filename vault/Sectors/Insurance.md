@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Insurance
 
-#sector-note #phase/lagging
+#sector-note #phase/leading
 
-Phase: **Lagging** | as of [[Journal/2026-12-06|2026-12-06]]
+Phase: **Leading** | as of [[Journal/2026-12-15|2026-12-15]]
 
 | measure | value |
 |---|---|
-| 21-day return | -0.08% |
-| vs market, 21 days | -3.90% |
-| momentum | -3.85% |
-| 63-day return | -5.19% |
+| 21-day return | +12.63% |
+| vs market, 21 days | +6.94% |
+| momentum | +7.87% |
+| 63-day return | +14.34% |
 | constituents | 57 |
 
 ## Members, strongest first
 
-[[PHENIXINS]] · [[SICL]] · [[PEOPLESINS]] · [[CONTININS]] · [[JANATAINS]] · [[CITYGENINS]] · [[CRYSTALINS]] · [[AGRANINS]] · [[SIPLC]] · [[REPUBLIC]] · [[PARAMOUNT]] · [[NITOLINS]] · [[KARNAPHULI]] · [[ASIAPACINS]] · [[PURABIGEN]] · [[RUPALIINS]] · [[EASTLAND]] · [[ICICL]] · [[UNITEDINS]] · [[PRAGATILIF]] · [[DGIC]] · [[MEGHNAINS]] · [[MERCINS]] · [[ASIAINS]] · [[EASTERNINS]] · [[DHAKAINS]] · [[RELIANCINS]] · [[PRAGATIINS]] · [[UNIONINS]] · [[TAKAFULINS]] · [[SONARBAINS]] · [[BGIC]] · [[SANDHANINS]] · [[PRIMEINSUR]] · [[FEDERALINS]] · [[PROVATIINS]] · [[GREENDELT]] · [[ISLAMIINS]] · [[SONALILIFE]] · [[CLICL]] · [[NORTHRNINS]] · [[CENTRALINS]] · [[PADMALIFE]] · [[SUNLIFEINS]] · [[GLOBALINS]] · [[STANDARINS]] · [[PRIMELIFE]] · [[PROGRESLIF]] · [[MEGHNALIFE]] · [[DELTALIFE]] · [[POPULARLIF]] · [[PIONEERINS]] · [[EIL]] · [[FAREASTLIF]] · [[NATLIFEINS]] · [[TILIL]] · [[RUPALILIFE]]
+[[CRYSTALINS]] · [[FEDERALINS]] · [[SIPLC]] · [[PRIMEINSUR]] · [[DELTALIFE]] · [[STANDARINS]] · [[SANDHANINS]] · [[REPUBLIC]] · [[PEOPLESINS]] · [[NORTHRNINS]] · [[NITOLINS]] · [[MEGHNALIFE]] · [[UNITEDINS]] · [[RELIANCINS]] · [[GLOBALINS]] · [[PRIMELIFE]] · [[MEGHNAINS]] · [[DHAKAINS]] · [[PARAMOUNT]] · [[CENTRALINS]] · [[EASTLAND]] · [[RUPALIINS]] · [[PURABIGEN]] · [[ICICL]] · [[JANATAINS]] · [[CLICL]] · [[PHENIXINS]] · [[CONTININS]] · [[AGRANINS]] · [[EASTERNINS]] · [[EIL]] · [[UNIONINS]] · [[NATLIFEINS]] · [[SUNLIFEINS]] · [[ASIAINS]] · [[SICL]] · [[ASIAPACINS]] · [[PIONEERINS]] · [[TILIL]] · [[TAKAFULINS]] · [[SONARBAINS]] · [[BGIC]] · [[GREENDELT]] · [[RUPALILIFE]] · [[PRAGATIINS]] · [[CITYGENINS]] · [[KARNAPHULI]] · [[PRAGATILIF]] · [[POPULARLIF]] · [[MERCINS]] · [[FAREASTLIF]] · [[PROGRESLIF]] · [[PADMALIFE]] · [[SONALILIFE]] · [[DGIC]] · [[PROVATIINS]] · [[ISLAMIINS]]
 <!-- vectora:end -->

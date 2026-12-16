@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # STANCERAM
 
-#posture/strong-sell #sector/ceramics-sector #category/z
+#posture/sell #sector/ceramics-sector #category/z
 
-**Ceramics Sector** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Ceramics Sector** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Sell | -2 |
 
-RSI 35 | SuperTrend down
+RSI 46 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 59.13
-- Nearest resistance: 59.13 (+10.3% away)
-- Nearest support: 53.37 (0.4% away)
-- 52-week range: 55.20 to 106.50
+- Nearest resistance: 59.13 (+4.8% away)
+- Nearest support: 53.37 (5.4% away)
+- 52-week range: 52.90 to 106.50
 
 ## Fundamentals
 

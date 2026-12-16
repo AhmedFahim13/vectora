@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BEXIMCO
 
-#posture/buy #sector/miscellaneous #category/b
+#posture/sell #sector/miscellaneous #category/b
 
-**Miscellaneous** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Miscellaneous** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +6 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Sell | -3 |
 
-RSI 56 | SuperTrend up
+RSI 47 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 24.17
-- Nearest resistance: 24.17 (+0.7% away)
-- Nearest support: 20.63 (14.0% away)
+- Nearest resistance: 24.17 (+5.5% away)
+- Nearest support: 21.00 (8.3% away)
 - 52-week range: 19.20 to 110.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 56 | SuperTrend up
 
 ## Track record
 
-74/142 resolved predictions reached their target
+84/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ISNLTD
 
-#posture/hold #sector/it-sector #category/b
+#posture/sell #sector/it-sector #category/b
 
-**IT Sector** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**IT Sector** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
 | Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Hold | -1 |
+| Six-family score | Sell | -4 |
 
-RSI 51 | SuperTrend down
+RSI 45 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 39.90
-- Nearest resistance: 42.70 (+2.9% away)
-- Nearest support: 39.90 (3.9% away)
+- Nearest resistance: 42.70 (+6.7% away)
+- Nearest support: 39.90 (0.3% away)
 - 52-week range: 36.40 to 131.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 51 | SuperTrend down
 
 ## Track record
 
-48/142 resolved predictions reached their target
+52/156 resolved predictions reached their target
 <!-- vectora:end -->

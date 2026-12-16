@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ICB
 
-#posture/sell #sector/financial-institutions #category/b #risk/thin-float
+#posture/hold #sector/financial-institutions #category/b #risk/thin-float
 
-**Financial Institutions** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Financial Institutions** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
 | Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -4 |
+| Six-family score | Hold | -1 |
 
-RSI 40 | SuperTrend down
+RSI 48 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 33.60
-- Nearest resistance: 33.60 (+2.1% away)
-- Nearest support: 32.10 (2.4% away)
+- Nearest resistance: 34.80 (+3.6% away)
+- Nearest support: 32.10 (4.5% away)
 - 52-week range: 31.30 to 59.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 40 | SuperTrend down
 
 ## Track record
 
-17/142 resolved predictions reached their target
+20/156 resolved predictions reached their target
 <!-- vectora:end -->

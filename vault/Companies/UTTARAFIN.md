@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # UTTARAFIN
 
-#posture/strong-sell #sector/financial-institutions #category/z
+#posture/buy #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 12 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 44 | SuperTrend down
+RSI 52 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 10.57
-- Nearest resistance: 10.57 (+2.6% away)
-- Nearest support: 10.00 (2.9% away)
+- Nearest resistance: 11.20 (+5.7% away)
+- Nearest support: 10.57 (0.3% away)
 - 52-week range: 8.90 to 19.10
 
 ## Fundamentals

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SINOBANGLA
 
-#posture/sell #sector/miscellaneous #category/a
+#posture/strong-buy #sector/miscellaneous #category/a
 
-**Miscellaneous** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Miscellaneous** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 8 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +4 |
 
-RSI 44 | SuperTrend up
+RSI 60 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 51.60
-- Nearest resistance: 51.60 (+1.2% away)
-- Nearest support: 50.00 (2.0% away)
-- 52-week range: 37.60 to 67.00
+- Nearest resistance: 55.00 (+3.0% away)
+- Nearest support: 51.60 (3.4% away)
+- 52-week range: 37.70 to 67.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 44 | SuperTrend up
 
 ## Track record
 
-33/142 resolved predictions reached their target
+40/156 resolved predictions reached their target
 <!-- vectora:end -->

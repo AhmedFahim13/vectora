@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SPCERAMICS
 
-#posture/buy #sector/ceramics-sector #category/b
+#posture/hold #sector/ceramics-sector #category/b
 
-**Ceramics Sector** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Ceramics Sector** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 5 down |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
 | Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Buy | +2 |
 
-RSI 54 | SuperTrend up
+RSI 52 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 30.60
-- Nearest resistance: 37.00 (+20.5% away)
-- Nearest support: 30.60 (0.3% away)
-- 52-week range: 11.50 to 37.00
+- Nearest resistance: 37.70 (+16.7% away)
+- Nearest support: 30.60 (5.3% away)
+- 52-week range: 11.50 to 37.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 54 | SuperTrend up
 
 ## Track record
 
-84/142 resolved predictions reached their target
+95/156 resolved predictions reached their target
 <!-- vectora:end -->

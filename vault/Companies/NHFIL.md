@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NHFIL
 
-#posture/hold #sector/financial-institutions #category/a
+#posture/strong-buy #sector/financial-institutions #category/a
 
-**Financial Institutions** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Financial Institutions** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Sell | 5 up / 7 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +4 |
 
-RSI 48 | SuperTrend up
+RSI 56 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 26.70
-- Nearest resistance: 26.70 (+0.4% away)
-- Nearest support: 25.40 (4.5% away)
-- 52-week range: 20.20 to 32.90
+- Nearest resistance: 28.70 (+4.7% away)
+- Nearest support: 26.70 (2.6% away)
+- 52-week range: 21.00 to 32.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 48 | SuperTrend up
 
 ## Track record
 
-32/142 resolved predictions reached their target
+39/156 resolved predictions reached their target
 <!-- vectora:end -->

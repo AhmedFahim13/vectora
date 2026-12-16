@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SILVAPHL
 
-#posture/hold #sector/pharmaceuticals-chemicals #category/b
+#posture/sell #sector/pharmaceuticals-chemicals #category/b
 
-**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Sell | 5 up / 7 down |
-| Oscillators | Buy | 2 up / 1 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 4 up / 9 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Hold | +1 |
 
-RSI 51 | SuperTrend up
+RSI 47 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 12.07
-- Nearest resistance: 14.00 (+12.9% away)
-- Nearest support: 12.07 (2.7% away)
+- Nearest resistance: 14.00 (+14.8% away)
+- Nearest support: 12.10 (0.8% away)
 - 52-week range: 7.60 to 18.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 51 | SuperTrend up
 
 ## Track record
 
-47/142 resolved predictions reached their target
+54/156 resolved predictions reached their target
 <!-- vectora:end -->

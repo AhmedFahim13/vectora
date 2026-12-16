@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SONALILIFE
 
-#posture/strong-sell #sector/insurance #category/a
+#posture/sell #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Sell | -4 |
 
-RSI 27 | SuperTrend down
+RSI 42 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 89.80
-- Nearest resistance: 89.80 (+18.2% away)
-- Nearest support: 75.80 (0.3% away)
+- Nearest resistance: 88.20 (+10.7% away)
+- Nearest support: 75.80 (4.9% away)
 - 52-week range: 42.00 to 109.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 27 | SuperTrend down
 
 ## Track record
 
-58/142 resolved predictions reached their target
+58/156 resolved predictions reached their target
 <!-- vectora:end -->

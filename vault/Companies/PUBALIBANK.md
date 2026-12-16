@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PUBALIBANK
 
-#posture/buy #sector/bank #category/a
+#posture/strong-buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Bank** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +7 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Buy | +4 |
 
-RSI 66 | SuperTrend up
+RSI 64 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 47.93
-- Nearest resistance: 57.00 (+9.2% away)
-- Nearest support: 47.93 (8.2% away)
+- Nearest resistance: 57.00 (+6.3% away)
+- Nearest support: 47.93 (10.6% away)
 - 52-week range: 25.00 to 57.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 66 | SuperTrend up
 
 ## Track record
 
-61/142 resolved predictions reached their target
+74/156 resolved predictions reached their target
 <!-- vectora:end -->

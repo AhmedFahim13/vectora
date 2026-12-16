@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # 1STPRIMFMF
 
-#posture/hold #sector/mutual-funds #category/a
+#posture/sell #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 3 up / 9 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Sell | -5 |
 
-RSI 51 | SuperTrend up
+RSI 31 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 42.27
-- Nearest resistance: 42.27 (+1.6% away)
-- Nearest support: 38.53 (7.4% away)
+- Nearest resistance: 42.27 (+32.1% away)
+- Nearest support: 30.63 (4.3% away)
 - 52-week range: 15.80 to 46.00
 
 ## Fundamentals

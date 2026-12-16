@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GLOBALINS
 
-#posture/hold #sector/insurance #category/a
+#posture/strong-buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 49 | SuperTrend down
+RSI 64 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 40.83
-- Nearest resistance: 40.83 (+2.6% away)
-- Nearest support: 38.40 (3.5% away)
+- Nearest resistance: 44.70 (+1.4% away)
+- Nearest support: 40.83 (7.4% away)
 - 52-week range: 20.80 to 50.20
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 49 | SuperTrend down
 
 ## Track record
 
-39/142 resolved predictions reached their target
+48/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -3,17 +3,17 @@
 
 #sector-note #phase/improving
 
-Phase: **Improving** | as of [[Journal/2026-12-06|2026-12-06]]
+Phase: **Improving** | as of [[Journal/2026-12-15|2026-12-15]]
 
 | measure | value |
 |---|---|
-| 21-day return | +3.19% |
-| vs market, 21 days | -0.62% |
-| momentum | +0.59% |
-| 63-day return | -7.01% |
+| 21-day return | +5.36% |
+| vs market, 21 days | -0.32% |
+| momentum | +3.57% |
+| 63-day return | +2.97% |
 | constituents | 7 |
 
 ## Members, strongest first
 
-[[CROWNCEMNT]] · [[CONFIDCEM]] · [[HEIDELBCEM]] · [[PREMIERCEM]] · [[LHB]] · [[MEGHNACEM]] · [[ARAMITCEM]]
+[[CONFIDCEM]] · [[CROWNCEMNT]] · [[MEGHNACEM]] · [[LHB]] · [[PREMIERCEM]] · [[HEIDELBCEM]] · [[ARAMITCEM]]
 <!-- vectora:end -->

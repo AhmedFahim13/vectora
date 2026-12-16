@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MAGURAPLEX
 
-#posture/strong-sell #sector/paper-printing #category/a
+#posture/sell #sector/paper-printing #category/a
 
-**Paper & Printing** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Paper & Printing** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 2 up / 4 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Sell | -5 |
 
-RSI 32 | SuperTrend down
+RSI 40 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 84.80
-- Nearest resistance: 84.80 (+17.6% away)
-- Nearest support: 71.60 (0.7% away)
-- 52-week range: 71.50 to 118.00
+- Nearest resistance: 84.80 (+14.6% away)
+- Nearest support: 70.60 (4.6% away)
+- 52-week range: 70.60 to 118.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 32 | SuperTrend down
 
 ## Track record
 
-36/142 resolved predictions reached their target
+43/156 resolved predictions reached their target
 <!-- vectora:end -->

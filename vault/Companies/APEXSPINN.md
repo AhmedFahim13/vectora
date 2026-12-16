@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # APEXSPINN
 
-#posture/strong-buy #sector/textile #category/a
+#posture/buy #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 60 | SuperTrend up
+RSI 53 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 404.97
-- Nearest resistance: 427.83 (+0.5% away)
-- Nearest support: 404.97 (4.8% away)
-- 52-week range: 82.70 to 433.00
+- Nearest resistance: 446.87 (+2.3% away)
+- Nearest support: 404.97 (7.3% away)
+- 52-week range: 88.50 to 499.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 60 | SuperTrend up
 
 ## Track record
 
-69/142 resolved predictions reached their target
+80/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -3,17 +3,17 @@
 
 #sector-note #phase/improving
 
-Phase: **Improving** | as of [[Journal/2026-12-06|2026-12-06]]
+Phase: **Improving** | as of [[Journal/2026-12-15|2026-12-15]]
 
 | measure | value |
 |---|---|
-| 21-day return | +1.24% |
-| vs market, 21 days | -2.57% |
-| momentum | +0.40% |
-| 63-day return | -8.32% |
+| 21-day return | +1.08% |
+| vs market, 21 days | -4.60% |
+| momentum | +0.21% |
+| 63-day return | +5.05% |
 | constituents | 6 |
 
 ## Members, strongest first
 
-[[KPPL]] · [[HAKKANIPUL]] · [[MAGURAPLEX]] · [[MONOSPOOL]] · [[SONALIPAPR]] · [[BPML]]
+[[KPPL]] · [[HAKKANIPUL]] · [[MONOSPOOL]] · [[MAGURAPLEX]] · [[BPML]] · [[SONALIPAPR]]
 <!-- vectora:end -->

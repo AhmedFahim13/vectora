@@ -3,7 +3,7 @@
 
 #posture/hold #sector/travel-leisure #category/z #risk/thin-float
 
-**Travel & Leisure** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Travel & Leisure** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 
@@ -12,9 +12,9 @@ Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Hold** | |
-| Moving averages | Buy | 2 up / 0 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +4 |
+| Moving averages | Hold | 2 up / 2 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Strong Buy | +6 |
 
 RSI 0 | SuperTrend up
 

@@ -3,7 +3,7 @@
 
 #posture/sell #sector/engineering #category/a
 
-**Engineering** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -13,17 +13,17 @@ Sector view: [[Sectors/Engineering|Engineering]]
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
 | Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Hold | 2 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Sell | -4 |
 
-RSI 42 | SuperTrend down
+RSI 43 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 112.70
-- Nearest resistance: 112.70 (+3.5% away)
-- Nearest support: 107.50 (1.3% away)
-- 52-week range: 53.30 to 125.00
+- Nearest resistance: 112.70 (+3.7% away)
+- Nearest support: 107.30 (1.3% away)
+- 52-week range: 56.20 to 125.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 42 | SuperTrend down
 
 ## Track record
 
-38/142 resolved predictions reached their target
+38/156 resolved predictions reached their target
 <!-- vectora:end -->

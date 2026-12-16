@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MEGHNAPET
 
-#posture/strong-buy #sector/food-allied #category/z
+#posture/sell #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +7 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Hold | +1 |
 
-RSI 66 | SuperTrend up
+RSI 50 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 79.63
-- Nearest resistance: 89.80 (+1.4% away)
-- Nearest support: 79.63 (10.1% away)
+- Nearest resistance: 92.00 (+13.6% away)
+- Nearest support: 79.63 (1.7% away)
 - 52-week range: 17.30 to 101.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 66 | SuperTrend up
 
 ## Track record
 
-59/142 resolved predictions reached their target
+70/156 resolved predictions reached their target
 <!-- vectora:end -->

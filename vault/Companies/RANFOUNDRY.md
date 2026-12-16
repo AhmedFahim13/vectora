@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RANFOUNDRY
 
-#posture/strong-sell #sector/engineering #category/a
+#posture/sell #sector/engineering #category/a
 
-**Engineering** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 5 up / 8 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Sell | -2 |
 
-RSI 39 | SuperTrend down
+RSI 49 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 144.00
-- Nearest resistance: 144.00 (+1.1% away)
-- Nearest support: 142.00 (0.4% away)
-- 52-week range: 130.00 to 190.00
+- Nearest resistance: 148.00 (+2.6% away)
+- Nearest support: 144.00 (0.1% away)
+- 52-week range: 135.30 to 190.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 39 | SuperTrend down
 
 ## Track record
 
-6/129 resolved predictions reached their target
+6/136 resolved predictions reached their target
 <!-- vectora:end -->

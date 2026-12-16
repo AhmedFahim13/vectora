@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MJLBD
 
-#posture/strong-sell #sector/fuel-power #category/a
+#posture/hold #sector/fuel-power #category/a
 
-**Fuel & Power** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Fuel & Power** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | +0 |
 
-RSI 31 | SuperTrend down
+RSI 47 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 88.07
-- Nearest resistance: 88.07 (+3.5% away)
-- Nearest support: 85.00 (0.1% away)
+- Nearest resistance: 88.07 (+1.3% away)
+- Nearest support: 85.00 (2.2% away)
 - 52-week range: 85.00 to 105.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 31 | SuperTrend down
 
 ## Track record
 
-0/142 resolved predictions reached their target
+0/156 resolved predictions reached their target
 <!-- vectora:end -->

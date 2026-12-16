@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # CROWNCEMNT
 
-#posture/strong-buy #sector/cement #category/a
+#posture/buy #sector/cement #category/a
 
-**Cement** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Cement** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Cement|Cement]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Cement|Cement]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Hold | 2 up / 2 down |
-| Six-family score | Strong Buy | +8 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 65 | SuperTrend up
+RSI 59 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 59.00
-- Nearest resistance: 66.00 (+1.9% away)
-- Nearest support: 59.00 (9.0% away)
+- Nearest resistance: 66.00 (+1.1% away)
+- Nearest support: 59.00 (9.6% away)
 - 52-week range: 40.00 to 74.70
 
 ## Fundamentals

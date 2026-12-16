@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # WATACHEM
 
-#posture/buy #sector/pharmaceuticals-chemicals #category/a
+#posture/strong-buy #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 3 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 2 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 63 | SuperTrend up
+RSI 71 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 157.00
-- Nearest resistance: 188.40 (+9.9% away)
-- Nearest support: 157.00 (8.4% away)
-- 52-week range: 99.00 to 188.40
+- Nearest resistance: 201.70 (+4.1% away)
+- Nearest support: 157.00 (18.9% away)
+- 52-week range: 103.70 to 206.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 63 | SuperTrend up
 
 ## Track record
 
-38/142 resolved predictions reached their target
+50/156 resolved predictions reached their target
 <!-- vectora:end -->

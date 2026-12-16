@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # TUNGHAI
 
-#posture/buy #sector/textile #category/z
+#posture/strong-buy #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 3 down |
-| Oscillators | Buy | 2 up / 0 down |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
 | Six-family score | Strong Buy | +6 |
 
-RSI 56 | SuperTrend up
+RSI 65 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 5.33
-- Nearest resistance: 5.33 (+0.6% away)
-- Nearest support: 4.67 (11.9% away)
-- 52-week range: 1.10 to 6.00
+- Nearest resistance: 6.27 (+2.7% away)
+- Nearest support: 5.33 (12.6% away)
+- 52-week range: 1.10 to 6.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 56 | SuperTrend up
 
 ## Track record
 
-74/118 resolved predictions reached their target
+87/132 resolved predictions reached their target
 <!-- vectora:end -->

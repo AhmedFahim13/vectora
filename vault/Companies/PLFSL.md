@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PLFSL
 
-#posture/sell #sector/financial-institutions #category/z
+#posture/strong-sell #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Sell | 2 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Strong Sell | 0 up / 4 down |
+| Six-family score | Sell | -5 |
 
-RSI 34 | SuperTrend down
+RSI 28 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 1.60
-- Nearest resistance: 1.60 (+14.3% away)
-- Nearest support: 1.30 (7.1% away)
+- Nearest resistance: 1.60 (+23.1% away)
+- Nearest support: 1.30 (0.0% away)
 - 52-week range: 0.36 to 2.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 34 | SuperTrend down
 
 ## Track record
 
-66/140 resolved predictions reached their target
+68/154 resolved predictions reached their target
 <!-- vectora:end -->

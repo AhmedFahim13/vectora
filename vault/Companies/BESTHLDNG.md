@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/travel-leisure #category/z #risk/thin-float
 
-**Travel & Leisure** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Travel & Leisure** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 
@@ -13,16 +13,16 @@ Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +8 |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 64 | SuperTrend up
+RSI 73 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 14.80
-- Nearest resistance: 16.10 (+2.5% away)
-- Nearest support: 14.80 (5.7% away)
+- Nearest resistance: 18.10 (+5.2% away)
+- Nearest support: 14.80 (14.0% away)
 - 52-week range: 10.90 to 20.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 64 | SuperTrend up
 
 ## Track record
 
-27/142 resolved predictions reached their target
+40/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SKTRIMS
 
-#posture/hold #sector/miscellaneous #category/z
+#posture/buy #sector/miscellaneous #category/z
 
-**Miscellaneous** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Miscellaneous** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Sell | 5 up / 7 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
 | Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +2 |
+| Six-family score | Hold | +1 |
 
-RSI 49 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 13.37
-- Nearest resistance: 13.37 (+1.3% away)
-- Nearest support: 12.10 (8.3% away)
+- Nearest resistance: 13.37 (+0.5% away)
+- Nearest support: 12.50 (6.0% away)
 - 52-week range: 6.00 to 16.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 49 | SuperTrend up
 
 ## Track record
 
-33/125 resolved predictions reached their target
+36/128 resolved predictions reached their target
 <!-- vectora:end -->

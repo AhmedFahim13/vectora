@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # USMANIAGL
 
-#posture/strong-sell #sector/miscellaneous #category/z
+#posture/sell #sector/miscellaneous #category/z
 
-**Miscellaneous** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Miscellaneous** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 5 up / 8 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Sell | -3 |
 
-RSI 30 | SuperTrend down
+RSI 44 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 54.87
-- Nearest resistance: 54.87 (+14.8% away)
-- Nearest support: 46.37 (3.0% away)
+- Nearest resistance: 54.87 (+10.0% away)
+- Nearest support: 49.23 (1.3% away)
 - 52-week range: 27.70 to 84.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 30 | SuperTrend down
 
 ## Track record
 
-43/126 resolved predictions reached their target
+45/130 resolved predictions reached their target
 <!-- vectora:end -->

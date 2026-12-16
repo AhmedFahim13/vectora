@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MONOSPOOL
 
-#posture/strong-sell #sector/paper-printing #category/a
+#posture/hold #sector/paper-printing #category/a
 
-**Paper & Printing** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Paper & Printing** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 4 down |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Sell | -3 |
 
-RSI 37 | SuperTrend down
+RSI 53 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 105.73
-- Nearest resistance: 105.73 (+5.5% away)
-- Nearest support: 96.27 (3.9% away)
-- 52-week range: 76.10 to 305.60
+- Nearest resistance: 105.73 (+0.1% away)
+- Nearest support: 98.60 (6.6% away)
+- 52-week range: 79.00 to 305.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 37 | SuperTrend down
 
 ## Track record
 
-21/142 resolved predictions reached their target
+28/156 resolved predictions reached their target
 <!-- vectora:end -->

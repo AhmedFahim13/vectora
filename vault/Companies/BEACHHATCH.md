@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BEACHHATCH
 
-#posture/strong-sell #sector/food-allied #category/z
+#posture/hold #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Sell | -3 |
 
-RSI 42 | SuperTrend down
+RSI 50 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 22.83
-- Nearest resistance: 22.83 (+1.9% away)
-- Nearest support: 21.90 (2.2% away)
+- Nearest resistance: 23.57 (+2.9% away)
+- Nearest support: 22.83 (0.3% away)
 - 52-week range: 21.90 to 59.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 42 | SuperTrend down
 
 ## Track record
 
-8/142 resolved predictions reached their target
+8/156 resolved predictions reached their target
 <!-- vectora:end -->

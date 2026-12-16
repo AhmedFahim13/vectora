@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GRAMEENS2
 
-#posture/strong-buy #sector/mutual-funds #category/a
+#posture/buy #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 11 up / 1 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 7 up / 5 down |
 | Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Hold | -1 |
+| Six-family score | Buy | +3 |
 
-RSI 64 | SuperTrend down
+RSI 54 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 11.83
-- Nearest resistance: 12.83 (+3.5% away)
-- Nearest support: 11.83 (4.6% away)
+- Nearest resistance: 12.27 (+1.4% away)
+- Nearest support: 11.83 (2.2% away)
 - 52-week range: 10.30 to 15.00
 
 ## Fundamentals

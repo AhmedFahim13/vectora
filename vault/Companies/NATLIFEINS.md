@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NATLIFEINS
 
-#posture/strong-sell #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Sell | 3 up / 4 down |
+| Six-family score | Buy | +4 |
 
-RSI 38 | SuperTrend down
+RSI 77 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 90.67
-- Nearest resistance: 90.67 (+2.1% away)
-- Nearest support: 87.20 (1.8% away)
+- Nearest resistance: 103.90 (+1.3% away)
+- Nearest support: 90.67 (11.6% away)
 - 52-week range: 82.10 to 134.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 38 | SuperTrend down
 
 ## Track record
 
-2/142 resolved predictions reached their target
+7/156 resolved predictions reached their target
 <!-- vectora:end -->

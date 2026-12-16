@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BATBC
 
-#posture/strong-sell #sector/food-allied #category/a
+#posture/sell #sector/food-allied #category/a
 
-**Food & Allied** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Food & Allied** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 4 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Sell | -3 |
 
-RSI 23 | SuperTrend down
+RSI 40 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 190.90
-- Nearest resistance: 190.90 (+7.4% away)
-- Nearest support: 172.30 (3.0% away)
-- 52-week range: 179.50 to 338.90
+- Nearest resistance: 190.90 (+5.1% away)
+- Nearest support: 176.00 (3.1% away)
+- 52-week range: 176.00 to 338.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 23 | SuperTrend down
 
 ## Track record
 
-6/142 resolved predictions reached their target
+6/156 resolved predictions reached their target
 <!-- vectora:end -->

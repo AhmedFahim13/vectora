@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # TILIL
 
-#posture/strong-sell #sector/insurance #category/b
+#posture/strong-buy #sector/insurance #category/b
 
-**Insurance** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 2 up / 4 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 39 | SuperTrend down
+RSI 65 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 41.97
-- Nearest resistance: 41.97 (+3.1% away)
-- Nearest support: 39.80 (2.2% away)
+- Nearest resistance: 46.67 (+3.0% away)
+- Nearest support: 41.97 (7.4% away)
 - 52-week range: 34.30 to 95.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 39 | SuperTrend down
 
 ## Track record
 
-23/142 resolved predictions reached their target
+26/156 resolved predictions reached their target
 <!-- vectora:end -->

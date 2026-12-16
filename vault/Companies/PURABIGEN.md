@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PURABIGEN
 
-#posture/buy #sector/insurance #category/a
+#posture/strong-buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 53 | SuperTrend up
+RSI 63 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 31.07
-- Nearest resistance: 31.07 (+0.9% away)
-- Nearest support: 29.60 (3.9% away)
+- Nearest resistance: 34.03 (+1.9% away)
+- Nearest support: 31.07 (7.0% away)
 - 52-week range: 15.30 to 36.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 53 | SuperTrend up
 
 ## Track record
 
-52/142 resolved predictions reached their target
+65/156 resolved predictions reached their target
 <!-- vectora:end -->

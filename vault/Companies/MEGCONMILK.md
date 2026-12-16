@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MEGCONMILK
 
-#posture/hold #sector/food-allied #category/z
+#posture/strong-buy #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Sell | 5 up / 7 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 51 | SuperTrend up
+RSI 59 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 29.87
-- Nearest resistance: 36.20 (+12.8% away)
-- Nearest support: 29.87 (7.0% away)
+- Nearest resistance: 36.40 (+4.3% away)
+- Nearest support: 30.60 (12.3% away)
 - 52-week range: 11.50 to 41.40
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 51 | SuperTrend up
 
 ## Track record
 
-62/142 resolved predictions reached their target
+73/156 resolved predictions reached their target
 <!-- vectora:end -->

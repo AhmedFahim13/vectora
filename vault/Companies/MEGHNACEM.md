@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MEGHNACEM
 
-#posture/sell #sector/cement #category/z
+#posture/buy #sector/cement #category/z
 
-**Cement** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Cement** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Cement|Cement]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Cement|Cement]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Buy | 3 up / 2 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 47 | SuperTrend down
+RSI 66 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 27.93
-- Nearest resistance: 27.93 (+2.3% away)
-- Nearest support: 26.40 (3.3% away)
+- Nearest resistance: 30.90 (+0.7% away)
+- Nearest support: 27.93 (9.0% away)
 - 52-week range: 25.60 to 58.00
 
 ## Fundamentals

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SAMATALETH
 
-#posture/strong-buy #sector/tannery-industries #category/b
+#posture/sell #sector/tannery-industries #category/b
 
-**Tannery Industries** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Tannery Industries** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 5 up / 8 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Hold | +0 |
 
-RSI 58 | SuperTrend up
+RSI 44 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 101.73
-- Nearest resistance: 112.80 (+5.1% away)
-- Nearest support: 101.73 (5.2% away)
+- Nearest resistance: 101.73 (+3.4% away)
+- Nearest support: 98.00 (0.4% away)
 - 52-week range: 53.60 to 127.20
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 58 | SuperTrend up
 
 ## Track record
 
-71/142 resolved predictions reached their target
+78/156 resolved predictions reached their target
 <!-- vectora:end -->

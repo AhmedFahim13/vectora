@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # IFIC
 
-#posture/sell #sector/bank #category/z
+#posture/strong-sell #sector/bank #category/z
 
-**Bank** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 11 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Sell | -4 |
 
-RSI 44 | SuperTrend up
+RSI 41 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 4.97
-- Nearest resistance: 4.97 (+1.4% away)
-- Nearest support: 4.83 (1.4% away)
+- Nearest resistance: 4.97 (+3.5% away)
+- Nearest support: 4.70 (2.1% away)
 - 52-week range: 3.60 to 7.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 44 | SuperTrend up
 
 ## Track record
 
-24/142 resolved predictions reached their target
+24/156 resolved predictions reached their target
 <!-- vectora:end -->

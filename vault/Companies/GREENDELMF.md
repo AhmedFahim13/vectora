@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -13,10 +13,10 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Buy | +3 |
+| Oscillators | Buy | 3 up / 2 down |
+| Six-family score | Strong Buy | +8 |
 
-RSI 67 | SuperTrend up
+RSI 59 | SuperTrend up
 
 ## Levels
 

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DULAMIACOT
 
-#posture/sell #sector/textile #category/z
+#posture/buy #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 4 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +3 |
 
-RSI 42 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 196.90
-- Nearest resistance: 196.90 (+7.4% away)
-- Nearest support: 179.00 (2.4% away)
-- 52-week range: 64.00 to 231.00
+- Nearest resistance: 196.90 (+1.9% away)
+- Nearest support: 180.00 (6.8% away)
+- 52-week range: 66.00 to 231.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 42 | SuperTrend up
 
 ## Track record
 
-54/142 resolved predictions reached their target
+62/156 resolved predictions reached their target
 <!-- vectora:end -->

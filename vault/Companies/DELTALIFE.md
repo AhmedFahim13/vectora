@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DELTALIFE
 
-#posture/strong-sell #sector/insurance #category/a
+#posture/strong-buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 2 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Hold | 3 up / 3 down |
+| Six-family score | Strong Buy | +8 |
 
-RSI 32 | SuperTrend down
+RSI 68 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 67.93
-- Nearest resistance: 67.93 (+6.0% away)
-- Nearest support: 63.97 (0.2% away)
+- Nearest resistance: 79.90 (+4.6% away)
+- Nearest support: 67.93 (11.1% away)
 - 52-week range: 60.80 to 93.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 32 | SuperTrend down
 
 ## Track record
 
-3/142 resolved predictions reached their target
+11/156 resolved predictions reached their target
 <!-- vectora:end -->

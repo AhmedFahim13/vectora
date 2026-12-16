@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PRIME1ICBA
 
-#posture/buy #sector/mutual-funds #category/a
+#posture/sell #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 3 down |
-| Oscillators | Buy | 1 up / 0 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Buy | 2 up / 0 down |
 | Six-family score | Sell | -2 |
 
-RSI 56 | SuperTrend down
+RSI 48 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 6.27
-- Nearest resistance: 6.93 (+10.1% away)
-- Nearest support: 6.27 (0.5% away)
+- Nearest resistance: 6.27 (+4.4% away)
+- Nearest support: 5.60 (6.7% away)
 - 52-week range: 3.80 to 8.40
 
 ## Fundamentals

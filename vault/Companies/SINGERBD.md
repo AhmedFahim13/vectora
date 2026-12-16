@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SINGERBD
 
-#posture/strong-sell #sector/engineering #category/z
+#posture/hold #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | -1 |
 
-RSI 35 | SuperTrend down
+RSI 47 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 62.97
-- Nearest resistance: 62.97 (+4.6% away)
-- Nearest support: 58.83 (2.3% away)
+- Nearest resistance: 62.97 (+1.7% away)
+- Nearest support: 58.83 (5.0% away)
 - 52-week range: 57.00 to 125.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 35 | SuperTrend down
 
 ## Track record
 
-29/142 resolved predictions reached their target
+29/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SILCOPHL
 
-#posture/strong-sell #sector/pharmaceuticals-chemicals #category/b
+#posture/hold #sector/pharmaceuticals-chemicals #category/b
 
-**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Pharmaceuticals & Chemicals** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 12 down |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 6 down |
 | Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Buy | +2 |
+| Six-family score | Buy | +3 |
 
-RSI 46 | SuperTrend up
+RSI 52 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 15.60
-- Nearest resistance: 15.60 (+0.6% away)
-- Nearest support: 14.80 (4.5% away)
+- Nearest resistance: 16.70 (+5.0% away)
+- Nearest support: 15.60 (1.9% away)
 - 52-week range: 11.10 to 23.30
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend up
 
 ## Track record
 
-40/142 resolved predictions reached their target
+47/156 resolved predictions reached their target
 <!-- vectora:end -->

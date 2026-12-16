@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # EASTLAND
 
-#posture/hold #sector/insurance #category/a
+#posture/strong-buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 6 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 49 | SuperTrend up
+RSI 70 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 27.00
-- Nearest resistance: 27.00 (+1.1% away)
-- Nearest support: 26.00 (2.6% away)
+- Nearest resistance: 29.60 (+0.3% away)
+- Nearest support: 27.00 (8.5% away)
 - 52-week range: 15.70 to 31.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 49 | SuperTrend up
 
 ## Track record
 
-21/142 resolved predictions reached their target
+30/156 resolved predictions reached their target
 <!-- vectora:end -->

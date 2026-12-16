@@ -1,16 +1,16 @@
 <!-- vectora:begin -->
 # Telecommunication
 
-#sector-note #phase/lagging
+#sector-note #phase/improving
 
-Phase: **Lagging** | as of [[Journal/2026-12-06|2026-12-06]]
+Phase: **Improving** | as of [[Journal/2026-12-15|2026-12-15]]
 
 | measure | value |
 |---|---|
-| 21-day return | +0.77% |
-| vs market, 21 days | -3.05% |
-| momentum | -3.33% |
-| 63-day return | -3.71% |
+| 21-day return | +2.61% |
+| vs market, 21 days | -3.07% |
+| momentum | +2.78% |
+| 63-day return | +1.09% |
 | constituents | 3 |
 
 ## Members, strongest first

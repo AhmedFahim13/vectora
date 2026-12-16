@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DESHBANDHU
 
-#posture/hold #sector/engineering #category/b
+#posture/strong-sell #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Sell | -3 |
 
-RSI 54 | SuperTrend down
+RSI 45 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 13.43
-- Nearest resistance: 14.20 (+1.4% away)
-- Nearest support: 13.43 (4.0% away)
+- Nearest resistance: 14.27 (+4.9% away)
+- Nearest support: 13.43 (1.2% away)
 - 52-week range: 12.50 to 25.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 54 | SuperTrend down
 
 ## Track record
 
-9/142 resolved predictions reached their target
+10/156 resolved predictions reached their target
 <!-- vectora:end -->

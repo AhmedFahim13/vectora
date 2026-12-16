@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/it-sector #category/a
 
-**IT Sector** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**IT Sector** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -13,17 +13,17 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Buy | +4 |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 60 | SuperTrend up
+RSI 72 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 28.97
-- Nearest resistance: 31.10 (+2.6% away)
-- Nearest support: 28.97 (4.4% away)
-- 52-week range: 20.50 to 36.80
+- Nearest resistance: 34.20 (+2.4% away)
+- Nearest support: 28.97 (13.3% away)
+- 52-week range: 22.00 to 36.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 60 | SuperTrend up
 
 ## Track record
 
-34/142 resolved predictions reached their target
+45/156 resolved predictions reached their target
 <!-- vectora:end -->

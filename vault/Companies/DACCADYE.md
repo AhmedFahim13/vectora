@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DACCADYE
 
-#posture/strong-sell #sector/textile #category/z
+#posture/hold #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 4 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 34 | SuperTrend down
+RSI 55 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 14.27
-- Nearest resistance: 14.27 (+4.9% away)
-- Nearest support: 13.20 (2.9% away)
+- Nearest resistance: 15.20 (+4.8% away)
+- Nearest support: 14.27 (1.6% away)
 - 52-week range: 13.20 to 23.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 34 | SuperTrend down
 
 ## Track record
 
-5/142 resolved predictions reached their target
+5/156 resolved predictions reached their target
 <!-- vectora:end -->

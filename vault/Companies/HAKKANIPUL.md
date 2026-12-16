@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # HAKKANIPUL
 
-#posture/sell #sector/paper-printing #category/b
+#posture/buy #sector/paper-printing #category/b
 
-**Paper & Printing** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Paper & Printing** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 4 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +4 |
 
-RSI 46 | SuperTrend down
+RSI 55 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 65.40
-- Nearest resistance: 65.40 (+1.1% away)
-- Nearest support: 62.60 (3.2% away)
+- Nearest resistance: 69.20 (+3.7% away)
+- Nearest support: 65.40 (1.9% away)
 - 52-week range: 51.20 to 94.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend down
 
 ## Track record
 
-13/142 resolved predictions reached their target
+14/156 resolved predictions reached their target
 <!-- vectora:end -->

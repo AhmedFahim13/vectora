@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RAHIMTEXT
 
-#posture/strong-sell #sector/textile #category/a
+#posture/buy #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 4 down |
+| Oscillators | Hold | 2 up / 2 down |
+| Six-family score | Strong Buy | +8 |
 
-RSI 45 | SuperTrend up
+RSI 56 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 173.37
-- Nearest resistance: 173.37 (+1.9% away)
-- Nearest support: 160.20 (5.8% away)
-- 52-week range: 100.50 to 271.90
+- Nearest resistance: 191.03 (+7.6% away)
+- Nearest support: 173.37 (2.4% away)
+- 52-week range: 109.00 to 271.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 45 | SuperTrend up
 
 ## Track record
 
-23/142 resolved predictions reached their target
+27/156 resolved predictions reached their target
 <!-- vectora:end -->

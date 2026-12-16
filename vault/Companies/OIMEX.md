@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # OIMEX
 
-#posture/buy #sector/engineering #category/z
+#posture/sell #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 3 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 5 up / 8 down |
+| Oscillators | Hold | 2 up / 2 down |
+| Six-family score | Hold | +1 |
 
-RSI 58 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 15.13
-- Nearest resistance: 16.80 (+5.0% away)
-- Nearest support: 15.20 (5.0% away)
+- Nearest resistance: 16.70 (+7.1% away)
+- Nearest support: 15.30 (1.9% away)
 - 52-week range: 10.80 to 28.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 58 | SuperTrend up
 
 ## Track record
 
-38/124 resolved predictions reached their target
+40/130 resolved predictions reached their target
 <!-- vectora:end -->

@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/paper-printing #category/z
 
-**Paper & Printing** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Paper & Printing** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
@@ -13,16 +13,16 @@ Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Hold | +1 |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +8 |
 
-RSI 73 | SuperTrend up
+RSI 65 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 11.43
-- Nearest resistance: 14.80 (+3.5% away)
-- Nearest support: 11.43 (20.0% away)
+- Nearest resistance: 15.80 (+9.0% away)
+- Nearest support: 11.43 (21.1% away)
 - 52-week range: 7.90 to 21.40
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 73 | SuperTrend up
 
 ## Track record
 
-21/139 resolved predictions reached their target
+30/148 resolved predictions reached their target
 <!-- vectora:end -->

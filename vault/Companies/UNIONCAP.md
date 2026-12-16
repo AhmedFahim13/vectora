@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # UNIONCAP
 
-#posture/hold #sector/financial-institutions #category/z
+#posture/buy #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Hold | 1 up / 1 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Sell | 1 up / 2 down |
 | Six-family score | Hold | +1 |
 
-RSI 48 | SuperTrend up
+RSI 54 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 5.23
-- Nearest resistance: 5.23 (+6.8% away)
-- Nearest support: 4.67 (4.8% away)
+- Nearest resistance: 5.23 (+4.7% away)
+- Nearest support: 4.67 (6.7% away)
 - 52-week range: 2.50 to 5.80
 
 ## Fundamentals

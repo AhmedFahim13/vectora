@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MLDYEING
 
-#posture/buy #sector/textile #category/b
+#posture/strong-buy #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 2 down |
-| Oscillators | Buy | 3 up / 0 down |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
 | Six-family score | Strong Buy | +7 |
 
-RSI 58 | SuperTrend up
+RSI 62 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 11.57
-- Nearest resistance: 13.20 (+7.3% away)
-- Nearest support: 11.57 (6.0% away)
+- Nearest resistance: 13.23 (+2.6% away)
+- Nearest support: 11.57 (10.3% away)
 - 52-week range: 6.70 to 19.30
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 58 | SuperTrend up
 
 ## Track record
 
-49/142 resolved predictions reached their target
+61/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PREMIERBAN
 
-#posture/strong-buy #sector/bank #category/z
+#posture/hold #sector/bank #category/z
 
-**Bank** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Sell | -2 |
 
-RSI 83 | SuperTrend up
+RSI 46 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 5.97
-- Nearest resistance: 7.07 (+1.0% away)
-- Nearest support: 5.97 (14.8% away)
+- Nearest resistance: 6.63 (+7.0% away)
+- Nearest support: 5.97 (3.8% away)
 - 52-week range: 3.90 to 8.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 83 | SuperTrend up
 
 ## Track record
 
-28/142 resolved predictions reached their target
+42/156 resolved predictions reached their target
 <!-- vectora:end -->

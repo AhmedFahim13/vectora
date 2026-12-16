@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NAVANAPHAR
 
-#posture/strong-sell #sector/pharmaceuticals-chemicals #category/a
+#posture/strong-buy #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 11 up / 1 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 42 | SuperTrend down
+RSI 53 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 60.00
-- Nearest resistance: 60.00 (+2.7% away)
-- Nearest support: 56.10 (3.9% away)
+- Nearest resistance: 63.40 (+2.6% away)
+- Nearest support: 60.00 (2.9% away)
 - 52-week range: 45.50 to 77.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 42 | SuperTrend down
 
 ## Track record
 
-15/142 resolved predictions reached their target
+23/156 resolved predictions reached their target
 <!-- vectora:end -->

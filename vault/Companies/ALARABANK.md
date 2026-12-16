@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ALARABANK
 
-#posture/sell #sector/bank #category/z
+#posture/strong-sell #sector/bank #category/z
 
-**Bank** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
+| Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -4 |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 44 | SuperTrend down
+RSI 39 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 15.20
-- Nearest resistance: 15.20 (+2.7% away)
-- Nearest support: 14.70 (0.7% away)
+- Nearest resistance: 15.20 (+4.8% away)
+- Nearest support: 14.40 (0.7% away)
 - 52-week range: 12.00 to 19.50
 
 ## Fundamentals

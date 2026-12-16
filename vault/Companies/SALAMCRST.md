@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SALAMCRST
 
-#posture/strong-buy #sector/engineering #category/z
+#posture/buy #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 71 | SuperTrend up
+RSI 54 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 11.93
-- Nearest resistance: 13.33 (+1.0% away)
-- Nearest support: 11.93 (9.6% away)
+- Nearest resistance: 12.67 (+1.3% away)
+- Nearest support: 11.93 (4.5% away)
 - 52-week range: 11.00 to 25.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 71 | SuperTrend up
 
 ## Track record
 
-43/141 resolved predictions reached their target
+54/152 resolved predictions reached their target
 <!-- vectora:end -->

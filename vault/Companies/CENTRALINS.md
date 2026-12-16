@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # CENTRALINS
 
-#posture/buy #sector/insurance #category/a
+#posture/strong-buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 1 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 52 | SuperTrend down
+RSI 79 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 43.00
-- Nearest resistance: 43.00 (+0.2% away)
-- Nearest support: 40.80 (4.9% away)
-- 52-week range: 25.00 to 51.80
+- Nearest resistance: 54.70 (+0.7% away)
+- Nearest support: 43.00 (20.8% away)
+- 52-week range: 30.70 to 54.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend down
 
 ## Track record
 
-24/142 resolved predictions reached their target
+38/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SBACBANK
 
-#posture/strong-sell #sector/bank #category/z #risk/thin-float
+#posture/hold #sector/bank #category/z #risk/thin-float
 
-**Bank** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 37 | SuperTrend down
+RSI 48 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 6.13
-- Nearest resistance: 6.13 (+5.7% away)
-- Nearest support: 5.60 (3.4% away)
+- Nearest resistance: 6.13 (+2.2% away)
+- Nearest support: 5.70 (5.0% away)
 - 52-week range: 5.00 to 9.30
 
 ## Fundamentals

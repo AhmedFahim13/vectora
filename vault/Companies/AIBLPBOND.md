@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -12,8 +12,8 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 11 up / 0 down |
-| Oscillators | Buy | 4 up / 1 down |
+| Moving averages | Strong Buy | 10 up / 0 down |
+| Oscillators | Buy | 3 up / 1 down |
 | Six-family score | Strong Buy | +5 |
 
 RSI 62 | SuperTrend up

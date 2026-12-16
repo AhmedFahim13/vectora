@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # STANDBANKL
 
-#posture/sell #sector/bank #category/z
+#posture/buy #sector/bank #category/z
 
-**Bank** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 0 up / 9 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -3 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Hold | 2 up / 2 down |
+| Six-family score | Hold | +1 |
 
-RSI 37 | SuperTrend down
+RSI 68 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 3.93
-- Nearest resistance: 3.93 (+0.9% away)
-- Nearest support: 3.80 (2.6% away)
+- Nearest resistance: 4.20 (+2.4% away)
+- Nearest support: 3.93 (4.1% away)
 - 52-week range: 3.80 to 7.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 37 | SuperTrend down
 
 ## Track record
 
-2/142 resolved predictions reached their target
+6/156 resolved predictions reached their target
 <!-- vectora:end -->

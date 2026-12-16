@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GBBPOWER
 
-#posture/hold #sector/fuel-power #category/z
+#posture/buy #sector/fuel-power #category/z
 
-**Fuel & Power** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Fuel & Power** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,12 +11,12 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 6 down |
-| Oscillators | Hold | 1 up / 1 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 2 down |
+| Oscillators | Sell | 0 up / 2 down |
 | Six-family score | Hold | +1 |
 
-RSI 50 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
@@ -34,5 +34,5 @@ RSI 50 | SuperTrend up
 
 ## Track record
 
-70/142 resolved predictions reached their target
+79/156 resolved predictions reached their target
 <!-- vectora:end -->

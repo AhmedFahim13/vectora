@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SANDHANINS
 
-#posture/sell #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 1 down |
+| Oscillators | Buy | 3 up / 2 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 45 | SuperTrend down
+RSI 65 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 21.97
-- Nearest resistance: 21.97 (+0.8% away)
-- Nearest support: 21.23 (2.6% away)
-- 52-week range: 17.00 to 30.30
+- Nearest resistance: 24.23 (+0.6% away)
+- Nearest support: 21.97 (8.9% away)
+- 52-week range: 17.10 to 30.30
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 45 | SuperTrend down
 
 ## Track record
 
-6/142 resolved predictions reached their target
+14/156 resolved predictions reached their target
 <!-- vectora:end -->

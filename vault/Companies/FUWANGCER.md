@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FUWANGCER
 
-#posture/strong-sell #sector/ceramics-sector #category/b
+#posture/sell #sector/ceramics-sector #category/b
 
-**Ceramics Sector** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Ceramics Sector** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 5 up / 7 down |
 | Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Buy | +2 |
+| Six-family score | Hold | +1 |
 
-RSI 42 | SuperTrend up
+RSI 49 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 11.70
-- Nearest resistance: 11.70 (+3.5% away)
-- Nearest support: 11.00 (2.7% away)
+- Nearest resistance: 11.70 (+1.7% away)
+- Nearest support: 11.00 (4.3% away)
 - 52-week range: 9.80 to 17.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 42 | SuperTrend up
 
 ## Track record
 
-30/142 resolved predictions reached their target
+35/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BSCPLC
 
-#posture/strong-sell #sector/telecommunication #category/a
+#posture/hold #sector/telecommunication #category/a
 
-**Telecommunication** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Telecommunication** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Telecommunication|Telecommunication]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Telecommunication|Telecommunication]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Sell | 4 up / 9 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Sell | -2 |
 
-RSI 36 | SuperTrend down
+RSI 48 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 142.33
-- Nearest resistance: 142.33 (+4.3% away)
-- Nearest support: 132.20 (3.2% away)
-- 52-week range: 114.00 to 169.10
+- Nearest resistance: 142.33 (+1.7% away)
+- Nearest support: 132.20 (5.6% away)
+- 52-week range: 116.10 to 169.10
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 36 | SuperTrend down
 
 ## Track record
 
-5/142 resolved predictions reached their target
+6/156 resolved predictions reached their target
 <!-- vectora:end -->

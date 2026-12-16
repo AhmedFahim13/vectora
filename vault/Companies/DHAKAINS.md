@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DHAKAINS
 
-#posture/buy #sector/insurance #category/a
+#posture/strong-buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 5 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 51 | SuperTrend down
+RSI 69 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 41.33
-- Nearest resistance: 43.00 (+2.1% away)
-- Nearest support: 41.33 (1.8% away)
+- Nearest resistance: 47.40 (+0.4% away)
+- Nearest support: 41.33 (12.4% away)
 - 52-week range: 30.90 to 53.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 51 | SuperTrend down
 
 ## Track record
 
-29/142 resolved predictions reached their target
+39/156 resolved predictions reached their target
 <!-- vectora:end -->

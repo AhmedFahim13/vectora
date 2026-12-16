@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MHSML
 
-#posture/strong-sell #sector/textile #category/b
+#posture/strong-buy #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Hold | 2 up / 2 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 44 | SuperTrend up
+RSI 62 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 17.60
-- Nearest resistance: 17.60 (+2.9% away)
-- Nearest support: 16.90 (1.2% away)
+- Nearest resistance: 20.40 (+4.1% away)
+- Nearest support: 17.60 (10.2% away)
 - 52-week range: 12.00 to 24.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 44 | SuperTrend up
 
 ## Track record
 
-27/142 resolved predictions reached their target
+38/156 resolved predictions reached their target
 <!-- vectora:end -->

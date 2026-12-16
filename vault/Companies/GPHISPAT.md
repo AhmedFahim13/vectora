@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # GPHISPAT
 
-#posture/strong-sell #sector/engineering #category/b
+#posture/buy #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 4 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +4 |
 
-RSI 48 | SuperTrend down
+RSI 59 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 15.57
-- Nearest resistance: 15.57 (+0.4% away)
-- Nearest support: 15.00 (3.2% away)
+- Nearest resistance: 16.23 (+0.8% away)
+- Nearest support: 15.57 (3.3% away)
 - 52-week range: 14.60 to 22.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 48 | SuperTrend down
 
 ## Track record
 
-22/142 resolved predictions reached their target
+22/156 resolved predictions reached their target
 <!-- vectora:end -->

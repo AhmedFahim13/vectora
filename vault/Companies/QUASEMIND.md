@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # QUASEMIND
 
-#posture/strong-sell #sector/engineering #category/a
+#posture/buy #sector/engineering #category/a
 
-**Engineering** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 41 | SuperTrend down
+RSI 56 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 39.70
-- Nearest resistance: 39.70 (+5.9% away)
-- Nearest support: 36.00 (4.0% away)
+- Nearest resistance: 40.90 (+2.2% away)
+- Nearest support: 39.70 (0.7% away)
 - 52-week range: 29.50 to 50.40
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 41 | SuperTrend down
 
 ## Track record
 
-29/142 resolved predictions reached their target
+35/156 resolved predictions reached their target
 <!-- vectora:end -->

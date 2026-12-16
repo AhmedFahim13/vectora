@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ARGONDENIM
 
-#posture/sell #sector/textile #category/a
+#posture/strong-buy #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 10 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Hold | 3 up / 3 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 44 | SuperTrend down
+RSI 63 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 22.10
-- Nearest resistance: 22.10 (+6.3% away)
-- Nearest support: 20.60 (1.0% away)
-- 52-week range: 15.00 to 25.90
+- Nearest resistance: 26.40 (+4.3% away)
+- Nearest support: 22.10 (12.6% away)
+- 52-week range: 15.20 to 27.10
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 44 | SuperTrend down
 
 ## Track record
 
-51/142 resolved predictions reached their target
+63/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ABB1STMF
 
-#posture/buy #sector/mutual-funds #category/a
+#posture/sell #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
 | Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Sell | -2 |
+| Six-family score | Hold | -1 |
 
-RSI 69 | SuperTrend down
+RSI 49 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 3.27
-- Nearest resistance: 3.67 (+4.8% away)
-- Nearest support: 3.27 (6.7% away)
-- 52-week range: 2.20 to 4.50
+- Nearest resistance: 3.43 (+4.0% away)
+- Nearest support: 3.27 (1.0% away)
+- 52-week range: 2.20 to 4.40
 
 ## Fundamentals
 

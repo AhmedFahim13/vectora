@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # KAY&QUE
 
-#posture/strong-buy #sector/engineering #category/b
+#posture/strong-sell #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Strong Buy | +5 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Buy | +3 |
 
-RSI 60 | SuperTrend up
+RSI 41 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 373.93
-- Nearest resistance: 404.50 (+1.1% away)
-- Nearest support: 373.93 (6.5% away)
-- 52-week range: 184.10 to 498.20
+- Nearest resistance: 373.93 (+2.4% away)
+- Nearest support: 359.60 (1.6% away)
+- 52-week range: 194.00 to 498.20
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 60 | SuperTrend up
 
 ## Track record
 
-38/142 resolved predictions reached their target
+44/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -13,7 +13,7 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 1 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Buy | +4 |
 
 RSI 60 | SuperTrend up
@@ -21,9 +21,9 @@ RSI 60 | SuperTrend up
 ## Levels
 
 - Monthly pivot: 82.00
-- Nearest resistance: 86.00 (+3.0% away)
-- Nearest support: 82.00 (1.8% away)
-- 52-week range: 45.00 to 86.00
+- Nearest resistance: 88.00 (+2.9% away)
+- Nearest support: 82.00 (4.1% away)
+- 52-week range: 45.00 to 88.00
 
 ## Fundamentals
 

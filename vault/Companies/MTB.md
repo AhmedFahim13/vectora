@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MTB
 
-#posture/strong-sell #sector/bank #category/a
+#posture/sell #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Bank** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 2 up / 2 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 34 | SuperTrend down
+RSI 41 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 12.80
-- Nearest resistance: 12.80 (+5.8% away)
-- Nearest support: 11.80 (2.5% away)
-- 52-week range: 10.70 to 14.50
+- Nearest resistance: 12.80 (+6.7% away)
+- Nearest support: 11.80 (1.7% away)
+- 52-week range: 10.80 to 14.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 34 | SuperTrend down
 
 ## Track record
 
-8/142 resolved predictions reached their target
+8/156 resolved predictions reached their target
 <!-- vectora:end -->

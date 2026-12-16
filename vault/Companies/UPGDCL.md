@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # UPGDCL
 
-#posture/strong-sell #sector/fuel-power #category/a #risk/thin-float
+#posture/buy #sector/fuel-power #category/a #risk/thin-float
 
-**Fuel & Power** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Fuel & Power** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 4 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Hold | +0 |
 
-RSI 28 | SuperTrend down
+RSI 58 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 110.77
-- Nearest resistance: 110.77 (+5.1% away)
-- Nearest support: 105.00 (0.4% away)
+- Nearest resistance: 115.73 (+4.2% away)
+- Nearest support: 110.77 (0.3% away)
 - 52-week range: 105.00 to 151.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 28 | SuperTrend down
 
 ## Track record
 
-6/142 resolved predictions reached their target
+6/156 resolved predictions reached their target
 <!-- vectora:end -->

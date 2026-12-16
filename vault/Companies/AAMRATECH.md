@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AAMRATECH
 
-#posture/strong-sell #sector/it-sector #category/z
+#posture/sell #sector/it-sector #category/z
 
-**IT Sector** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**IT Sector** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Sell | 1 up / 4 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Strong Sell | -8 |
 
-RSI 41 | SuperTrend down
+RSI 44 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 16.33
-- Nearest resistance: 16.33 (+5.4% away)
-- Nearest support: 15.20 (1.9% away)
+- Nearest resistance: 16.33 (+7.5% away)
+- Nearest support: 14.40 (5.3% away)
 - 52-week range: 9.50 to 24.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 41 | SuperTrend down
 
 ## Track record
 
-45/128 resolved predictions reached their target
+51/134 resolved predictions reached their target
 <!-- vectora:end -->

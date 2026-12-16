@@ -1,7 +1,7 @@
 <!-- vectora:begin -->
 # Impaired
 
-87 companies | as of [[Journal/2026-12-06|2026-12-06]]
+87 companies | as of [[Journal/2026-12-15|2026-12-15]]
 
 Carrying accumulated losses instead of reserves.
 

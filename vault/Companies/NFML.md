@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NFML
 
-#posture/sell #sector/miscellaneous #category/b
+#posture/buy #sector/miscellaneous #category/b
 
-**Miscellaneous** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Miscellaneous** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 3 up / 9 down |
-| Oscillators | Hold | 1 up / 1 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Sell | 0 up / 1 down |
 | Six-family score | Buy | +2 |
 
-RSI 48 | SuperTrend up
+RSI 55 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 14.73
-- Nearest resistance: 14.73 (+1.6% away)
-- Nearest support: 13.47 (7.1% away)
+- Nearest resistance: 16.00 (+6.0% away)
+- Nearest support: 14.73 (2.4% away)
 - 52-week range: 9.00 to 22.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 48 | SuperTrend up
 
 ## Track record
 
-47/142 resolved predictions reached their target
+55/156 resolved predictions reached their target
 <!-- vectora:end -->

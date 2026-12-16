@@ -3,7 +3,7 @@
 
 #posture/strong-sell #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -13,16 +13,16 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Sell | -3 |
+| Oscillators | Sell | 1 up / 4 down |
+| Six-family score | Sell | -5 |
 
-RSI 30 | SuperTrend down
+RSI 22 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 9.17
-- Nearest resistance: 9.17 (+7.8% away)
-- Nearest support: 8.17 (3.9% away)
+- Nearest resistance: 9.17 (+14.6% away)
+- Nearest support: 7.53 (5.8% away)
 - 52-week range: 5.30 to 12.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 30 | SuperTrend down
 
 ## Track record
 
-17/136 resolved predictions reached their target
+17/143 resolved predictions reached their target
 <!-- vectora:end -->

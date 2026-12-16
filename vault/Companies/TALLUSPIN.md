@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # TALLUSPIN
 
-#posture/sell #sector/textile #category/z
+#posture/strong-sell #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
+| Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Strong Sell | -6 |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Sell | -4 |
 
-RSI 46 | SuperTrend down
+RSI 43 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 6.07
-- Nearest resistance: 6.07 (+2.8% away)
-- Nearest support: 5.73 (2.8% away)
+- Nearest resistance: 6.07 (+4.6% away)
+- Nearest support: 5.73 (1.1% away)
 - 52-week range: 4.30 to 8.90
 
 ## Fundamentals

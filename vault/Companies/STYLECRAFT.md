@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # STYLECRAFT
 
-#posture/hold #sector/textile #category/z
+#posture/buy #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Sell | 3 up / 4 down |
+| Six-family score | Buy | +4 |
 
-RSI 48 | SuperTrend down
+RSI 77 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 47.63
-- Nearest resistance: 47.63 (+0.7% away)
-- Nearest support: 45.30 (4.2% away)
+- Nearest resistance: 62.30 (+4.0% away)
+- Nearest support: 47.63 (20.5% away)
 - 52-week range: 40.30 to 89.20
 
 ## Fundamentals

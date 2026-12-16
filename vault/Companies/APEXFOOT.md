@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # APEXFOOT
 
-#posture/strong-sell #sector/tannery-industries #category/a
+#posture/hold #sector/tannery-industries #category/a
 
-**Tannery Industries** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Tannery Industries** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 38 | SuperTrend down
+RSI 49 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 162.30
-- Nearest resistance: 162.30 (+0.5% away)
-- Nearest support: 158.10 (2.1% away)
+- Nearest resistance: 167.90 (+1.4% away)
+- Nearest support: 162.30 (2.0% away)
 - 52-week range: 156.70 to 267.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 38 | SuperTrend down
 
 ## Track record
 
-11/142 resolved predictions reached their target
+14/156 resolved predictions reached their target
 <!-- vectora:end -->

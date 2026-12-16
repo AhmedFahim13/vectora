@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RENWICKJA
 
-#posture/buy #sector/engineering #category/z
+#posture/sell #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Engineering** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 5 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Hold | +0 |
 
-RSI 52 | SuperTrend up
+RSI 44 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 828.87
-- Nearest resistance: 828.87 (+4.9% away)
-- Nearest support: 711.03 (10.0% away)
+- Nearest resistance: 828.87 (+10.5% away)
+- Nearest support: 713.10 (4.9% away)
 - 52-week range: 422.50 to 1075.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend up
 
 ## Track record
 
-56/142 resolved predictions reached their target
+64/156 resolved predictions reached their target
 <!-- vectora:end -->

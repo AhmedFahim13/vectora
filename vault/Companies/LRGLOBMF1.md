@@ -3,7 +3,7 @@
 
 #posture/buy #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -12,17 +12,17 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Sell | -2 |
+| Moving averages | Buy | 7 up / 5 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 61 | SuperTrend down
+RSI 51 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 4.00
-- Nearest resistance: 4.40 (+4.8% away)
-- Nearest support: 4.00 (4.8% away)
+- Nearest resistance: 4.20 (+2.4% away)
+- Nearest support: 4.00 (2.4% away)
 - 52-week range: 2.30 to 5.30
 
 ## Fundamentals

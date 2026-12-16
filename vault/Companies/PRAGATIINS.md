@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PRAGATIINS
 
-#posture/hold #sector/insurance #category/a
+#posture/strong-buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +2 |
 
-RSI 51 | SuperTrend down
+RSI 64 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 70.07
-- Nearest resistance: 71.80 (+2.3% away)
-- Nearest support: 70.07 (0.2% away)
-- 52-week range: 43.80 to 87.60
+- Nearest resistance: 76.20 (+1.6% away)
+- Nearest support: 70.07 (6.6% away)
+- 52-week range: 44.90 to 87.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 51 | SuperTrend down
 
 ## Track record
 
-8/142 resolved predictions reached their target
+14/156 resolved predictions reached their target
 <!-- vectora:end -->

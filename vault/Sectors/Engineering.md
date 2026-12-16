@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Engineering
 
-#sector-note #phase/lagging
+#sector-note #phase/improving
 
-Phase: **Lagging** | as of [[Journal/2026-12-06|2026-12-06]]
+Phase: **Improving** | as of [[Journal/2026-12-15|2026-12-15]]
 
 | measure | value |
 |---|---|
-| 21-day return | +3.45% |
-| vs market, 21 days | -0.36% |
-| momentum | -0.41% |
-| 63-day return | -7.10% |
-| constituents | 41 |
+| 21-day return | +3.88% |
+| vs market, 21 days | -1.81% |
+| momentum | +0.27% |
+| 63-day return | +3.50% |
+| constituents | 42 |
 
 ## Members, strongest first
 
-[[BENGALWTL]] · [[COPPERTECH]] · [[BDAUTOCA]] · [[NAVANACNG]] · [[AFTABAUTO]] · [[KAY&QUE]] · [[SALAMCRST]] · [[MIRAKHTER]] · [[KDSALTD]] · [[OIMEX]] · [[BSRMLTD]] · [[DOMINAGE]] · [[RENWICKJA]] · [[NPOLYMER]] · [[BSRMSTEEL]] · [[IFADAUTOS]] · [[RSRMSTEEL]] · [[BBSCABLES]] · [[NTLTUBES]] · [[RUNNERAUTO]] · [[OAL]] · [[SSSTEEL]] · [[BBS]] · [[AZIZPIPES]] · [[WMSHIPYARD]] · [[DESHBANDHU]] · [[SHURWID]] · [[GPHISPAT]] · [[APOLOISPAT]] · [[YPL]] · [[BDTHAI]] · [[MONNOAGML]] · [[GOLDENSON]] · [[WALTONHIL]] · [[BDLAMPS]] · [[SINGERBD]] · [[QUASEMIND]] · [[ECABLES]] · [[RANFOUNDRY]] · [[ANWARGALV]] · [[ATLASBANG]] · [[NAHEEACP]]
+[[RUNNERAUTO]] · [[NPOLYMER]] · [[BSRMLTD]] · [[KDSALTD]] · [[IFADAUTOS]] · [[RSRMSTEEL]] · [[BBSCABLES]] · [[BENGALWTL]] · [[COPPERTECH]] · [[SALAMCRST]] · [[NTLTUBES]] · [[DOMINAGE]] · [[BSRMSTEEL]] · [[NAVANACNG]] · [[MIRAKHTER]] · [[GPHISPAT]] · [[KAY&QUE]] · [[QUASEMIND]] · [[BDAUTOCA]] · [[OIMEX]] · [[AFTABAUTO]] · [[RENWICKJA]] · [[NAHEEACP]] · [[OAL]] · [[SHURWID]] · [[SINGERBD]] · [[RANFOUNDRY]] · [[ATLASBANG]] · [[ECABLES]] · [[DESHBANDHU]] · [[GOLDENSON]] · [[MONNOAGML]] · [[BDTHAI]] · [[ANWARGALV]] · [[SSSTEEL]] · [[WMSHIPYARD]] · [[APOLOISPAT]] · [[YPL]] · [[BDLAMPS]] · [[BBS]] · [[WALTONHIL]] · [[AZIZPIPES]]
 <!-- vectora:end -->

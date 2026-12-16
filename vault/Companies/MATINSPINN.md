@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MATINSPINN
 
-#posture/buy #sector/textile #category/a
+#posture/strong-buy #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 12 up / 1 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 4 up / 1 down |
+| Six-family score | Buy | +3 |
 
-RSI 63 | SuperTrend up
+RSI 88 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 120.70
-- Nearest resistance: 144.90 (+9.4% away)
-- Nearest support: 120.70 (8.9% away)
-- 52-week range: 43.00 to 144.90
+- Nearest resistance: 220.30 (+5.4% away)
+- Nearest support: 121.00 (42.1% away)
+- 52-week range: 43.80 to 193.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 63 | SuperTrend up
 
 ## Track record
 
-115/142 resolved predictions reached their target
+128/156 resolved predictions reached their target
 <!-- vectora:end -->

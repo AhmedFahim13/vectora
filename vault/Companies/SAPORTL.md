@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SAPORTL
 
-#posture/strong-buy #sector/services-real-estate #category/a
+#posture/hold #sector/services-real-estate #category/a
 
-**Services & Real Estate** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Services & Real Estate** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Services & Real Estate|Services & Real Estate]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Services & Real Estate|Services & Real Estate]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +7 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 61 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 59.53
-- Nearest resistance: 63.80 (+0.8% away)
-- Nearest support: 59.53 (6.0% away)
-- 52-week range: 20.60 to 63.80
+- Nearest resistance: 62.07 (+1.3% away)
+- Nearest support: 59.53 (2.9% away)
+- 52-week range: 21.10 to 65.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 61 | SuperTrend up
 
 ## Track record
 
-37/142 resolved predictions reached their target
+46/156 resolved predictions reached their target
 <!-- vectora:end -->

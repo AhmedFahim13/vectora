@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SHEPHERD
 
-#posture/buy #sector/textile #category/b
+#posture/strong-buy #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Hold | 6 up / 6 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +8 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
 RSI 60 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 12.30
-- Nearest resistance: 14.00 (+11.1% away)
-- Nearest support: 12.30 (2.4% away)
+- Nearest resistance: 14.50 (+8.2% away)
+- Nearest support: 12.30 (8.2% away)
 - 52-week range: 9.80 to 20.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 60 | SuperTrend up
 
 ## Track record
 
-39/142 resolved predictions reached their target
+53/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # POPULARLIF
 
-#posture/strong-sell #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 1 down |
+| Oscillators | Hold | 3 up / 3 down |
+| Six-family score | Hold | +0 |
 
-RSI 40 | SuperTrend down
+RSI 63 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 50.57
-- Nearest resistance: 50.57 (+4.0% away)
-- Nearest support: 47.83 (1.6% away)
+- Nearest resistance: 54.70 (+2.8% away)
+- Nearest support: 50.57 (4.9% away)
 - 52-week range: 36.50 to 67.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 40 | SuperTrend down
 
 ## Track record
 
-9/142 resolved predictions reached their target
+12/156 resolved predictions reached their target
 <!-- vectora:end -->

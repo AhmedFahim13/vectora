@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SHASHADNIM
 
-#posture/sell #sector/textile #category/b
+#posture/buy #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-06|2026-12-06]]
+**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 3 up / 10 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 3 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +2 |
 
-RSI 44 | SuperTrend down
+RSI 51 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 26.23
-- Nearest resistance: 26.23 (+2.5% away)
-- Nearest support: 24.50 (4.3% away)
+- Nearest resistance: 27.97 (+5.1% away)
+- Nearest support: 26.23 (1.4% away)
 - 52-week range: 13.80 to 30.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 44 | SuperTrend down
 
 ## Track record
 
-14/142 resolved predictions reached their target
+16/156 resolved predictions reached their target
 <!-- vectora:end -->

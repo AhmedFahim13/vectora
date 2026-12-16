@@ -3,7 +3,7 @@
 
 #posture/strong-sell #sector/tannery-industries #category/z
 
-**Tannery Industries** | category Z | as of [[Journal/2026-12-06|2026-12-06]]
+**Tannery Industries** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
@@ -13,16 +13,16 @@ Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 1 up / 3 down |
+| Oscillators | Sell | 0 up / 2 down |
 | Six-family score | Sell | -3 |
 
-RSI 41 | SuperTrend up
+RSI 38 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 13.63
-- Nearest resistance: 13.63 (+3.3% away)
-- Nearest support: 13.00 (1.5% away)
+- Nearest resistance: 13.63 (+4.9% away)
+- Nearest support: 12.90 (0.8% away)
 - 52-week range: 10.00 to 21.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 41 | SuperTrend up
 
 ## Track record
 
-21/142 resolved predictions reached their target
+22/156 resolved predictions reached their target
 <!-- vectora:end -->

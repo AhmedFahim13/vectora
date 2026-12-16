@@ -3,7 +3,7 @@
 
 #posture/hold #sector/ceramics-sector #category/a
 
-**Ceramics Sector** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Ceramics Sector** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 
@@ -14,16 +14,16 @@ Sector view: [[Sectors/Ceramics Sector|Ceramics Sector]]
 | Summary (26 indicators) | **Hold** | |
 | Moving averages | Sell | 5 up / 7 down |
 | Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Hold | +1 |
+| Six-family score | Hold | +0 |
 
-RSI 50 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 26.33
-- Nearest resistance: 28.80 (+8.3% away)
-- Nearest support: 26.33 (1.0% away)
-- 52-week range: 18.20 to 32.80
+- Nearest resistance: 28.80 (+7.5% away)
+- Nearest support: 26.33 (1.7% away)
+- 52-week range: 18.90 to 32.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 50 | SuperTrend up
 
 ## Track record
 
-27/142 resolved predictions reached their target
+34/156 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # OLYMPIC
 
-#posture/strong-sell #sector/food-allied #category/a
+#posture/buy #sector/food-allied #category/a
 
-**Food & Allied** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Food & Allied** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 4 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +8 |
 
-RSI 45 | SuperTrend up
+RSI 56 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 137.53
-- Nearest resistance: 137.53 (+1.3% away)
-- Nearest support: 132.90 (2.1% away)
+- Nearest resistance: 142.17 (+1.8% away)
+- Nearest support: 137.53 (1.6% away)
 - 52-week range: 128.00 to 176.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 45 | SuperTrend up
 
 ## Track record
 
-6/142 resolved predictions reached their target
+6/156 resolved predictions reached their target
 <!-- vectora:end -->

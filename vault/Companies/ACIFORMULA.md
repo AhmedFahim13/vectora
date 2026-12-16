@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ACIFORMULA
 
-#posture/sell #sector/pharmaceuticals-chemicals #category/a
+#posture/buy #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-06|2026-12-06]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-15|2026-12-15]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Hold | 7 up / 6 down |
 | Oscillators | Buy | 1 up / 0 down |
 | Six-family score | Sell | -2 |
 
-RSI 43 | SuperTrend down
+RSI 57 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 134.50
-- Nearest resistance: 134.50 (+3.1% away)
-- Nearest support: 125.80 (3.5% away)
+- Nearest resistance: 138.80 (+0.9% away)
+- Nearest support: 134.50 (2.2% away)
 - 52-week range: 115.00 to 189.20
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 43 | SuperTrend down
 
 ## Track record
 
-17/142 resolved predictions reached their target
+17/156 resolved predictions reached their target
 <!-- vectora:end -->
