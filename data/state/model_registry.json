@@ -321,6 +321,16 @@
  },
  {
   "active": false,
+  "artifact_dir": "models/g10_h30_lgbm_2026-12-18_652cfa",
+  "family": "lgbm",
+  "metrics": "{\"brier\": 0.21653535407306898, \"auc\": 0.6230869326281218, \"n\": 592314, \"base_rate\": 0.3376469237600327, \"reliability\": null, \"holdout_brier\": 0.22577691435593733, \"holdout_start\": \"2025-11-17\"}",
+  "model_id": "g10_h30_lgbm_2026-12-18_652cfa",
+  "target": "g10_h30",
+  "train_end": "2026-11-04",
+  "trained_at": "2026-12-18 16:01:17.002452"
+ },
+ {
+  "active": false,
   "artifact_dir": "models/g10_h30_logistic_2026-07-16_1600dc",
   "family": "logistic",
   "metrics": "{\"brier\": 0.23050354075845264, \"auc\": 0.6346085689251564, \"n\": 661710, \"base_rate\": 0.3306720466669689, \"reliability\": null}",
@@ -638,6 +648,16 @@
   "target": "g10_h30",
   "train_end": "2025-06-02",
   "trained_at": "2026-12-12 03:00:39.821835"
+ },
+ {
+  "active": false,
+  "artifact_dir": "models/g10_h30_logistic_2026-12-18_7a976a",
+  "family": "logistic",
+  "metrics": "{\"brier\": 0.2295714393128641, \"auc\": 0.6343885561143688, \"n\": 592314, \"base_rate\": 0.3376469237600327, \"reliability\": null, \"holdout_brier\": 0.22577691435593733, \"holdout_start\": \"2025-11-17\"}",
+  "model_id": "g10_h30_logistic_2026-12-18_7a976a",
+  "target": "g10_h30",
+  "train_end": "2025-06-02",
+  "trained_at": "2026-12-18 16:01:16.940187"
  },
  {
   "active": false,
@@ -961,6 +981,16 @@
  },
  {
   "active": false,
+  "artifact_dir": "models/g5_h10_lgbm_2026-12-18_e30094",
+  "family": "lgbm",
+  "metrics": "{\"brier\": 0.20532800744396537, \"auc\": 0.6465870913847283, \"n\": 592314, \"base_rate\": 0.3218478712304622, \"reliability\": null, \"holdout_brier\": 0.21417406689594953, \"holdout_start\": \"2025-12-15\"}",
+  "model_id": "g5_h10_lgbm_2026-12-18_e30094",
+  "target": "g5_h10",
+  "train_end": "2026-12-02",
+  "trained_at": "2026-12-18 15:59:40.506061"
+ },
+ {
+  "active": false,
   "artifact_dir": "models/g5_h10_logistic_2026-07-16_341f86",
   "family": "logistic",
   "metrics": "{\"brier\": 0.22430641171175159, \"auc\": 0.6615172566498715, \"n\": 661710, \"base_rate\": 0.31730063018542864, \"reliability\": null}",
@@ -1278,5 +1308,15 @@
   "target": "g5_h10",
   "train_end": "2025-06-02",
   "trained_at": "2026-12-12 02:58:14.024149"
+ },
+ {
+  "active": false,
+  "artifact_dir": "models/g5_h10_logistic_2026-12-18_ac54e1",
+  "family": "logistic",
+  "metrics": "{\"brier\": 0.22436869605422774, \"auc\": 0.6548415701020165, \"n\": 592314, \"base_rate\": 0.3218478712304622, \"reliability\": null, \"holdout_brier\": 0.21417406689594953, \"holdout_start\": \"2025-12-15\"}",
+  "model_id": "g5_h10_logistic_2026-12-18_ac54e1",
+  "target": "g5_h10",
+  "train_end": "2025-06-02",
+  "trained_at": "2026-12-18 15:59:40.432978"
  }
 ]
