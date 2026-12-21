@@ -1,0 +1,9 @@
+{
+ "source": "dse_news",
+ "run_date": "2026-12-21",
+ "url": "https://old.dsebd.org/old_news.php",
+ "fetched_at": "2026-12-21T19:18:31.217553+00:00",
+ "bytes": 390557,
+ "compressed_bytes": 28839,
+ "sha256": "cc32de09b3edd413b46c23d6222f961fde37dd498d8855745677fb0a6d1e321e"
+}
