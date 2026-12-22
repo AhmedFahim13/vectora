@@ -1,0 +1,9 @@
+{
+ "source": "dse_indices",
+ "run_date": "2026-12-22",
+ "url": "https://old.dsebd.org/",
+ "fetched_at": "2026-12-22T17:04:02.166331+00:00",
+ "bytes": 401833,
+ "compressed_bytes": 40865,
+ "sha256": "c3428d8d7e859c92e9fdb8905b4f68336c6630d20fa336aa9783539f32106b74"
+}
