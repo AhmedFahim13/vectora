@@ -1,0 +1,9 @@
+{
+ "source": "dse_intraday",
+ "run_date": "2026-12-24",
+ "url": "https://old.dsebd.org/latest_share_price_scroll_l.php",
+ "fetched_at": "2026-12-24T12:11:19.573881+00:00",
+ "bytes": 549463,
+ "compressed_bytes": 41280,
+ "sha256": "1cc42d7b0ee8f005f7d417610a6c5b2ddfd1ed520ebae373185012690ec905cb"
+}
