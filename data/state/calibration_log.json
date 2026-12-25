@@ -830,5 +830,37 @@
   "t_stat": -3.995354647915895,
   "target": "g5_h10",
   "verdict": "installed: 55/85 cohorts improved, t=-4.00"
+ },
+ {
+  "brier_base": 0.19212569114371403,
+  "brier_corrected": 0.16938947001215596,
+  "cohorts": 69,
+  "cohorts_improved": 63,
+  "delta_mean": -0.022255084141111256,
+  "delta_se": 0.0028790872223374447,
+  "fit_regimes": "[\"Bear\", \"Sideways\"]",
+  "fitted_at": "2026-12-18 16:03:18.382881",
+  "installed": true,
+  "n": 21939,
+  "t_critical": -1.6675722807967084,
+  "t_stat": -7.72990966318937,
+  "target": "g10_h30",
+  "verdict": "installed: 63/69 cohorts improved, t=-7.73"
+ },
+ {
+  "brier_base": 0.19392867350415885,
+  "brier_corrected": 0.18948697364102834,
+  "cohorts": 88,
+  "cohorts_improved": 56,
+  "delta_mean": -0.004609377908933594,
+  "delta_se": 0.0010727743149067928,
+  "fit_regimes": "[\"Bear\", \"Sideways\"]",
+  "fitted_at": "2026-12-18 16:03:18.651682",
+  "installed": true,
+  "n": 27317,
+  "t_critical": -1.6625573494128776,
+  "t_stat": -4.296689289521325,
+  "target": "g5_h10",
+  "verdict": "installed: 56/88 cohorts improved, t=-4.30"
  }
 ]
