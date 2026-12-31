@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BDCOM
 
-#posture/strong-buy #sector/it-sector #category/a
+#posture/buy #sector/it-sector #category/a
 
-**IT Sector** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**IT Sector** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 1 down |
-| Six-family score | Strong Buy | +5 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Sell | -2 |
 
-RSI 72 | SuperTrend up
+RSI 55 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 28.97
-- Nearest resistance: 34.20 (+2.4% away)
-- Nearest support: 28.97 (13.3% away)
+- Nearest resistance: 33.27 (+6.3% away)
+- Nearest support: 28.97 (7.5% away)
 - 52-week range: 22.00 to 36.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 72 | SuperTrend up
 
 ## Track record
 
-45/156 resolved predictions reached their target
+59/175 resolved predictions reached their target
 <!-- vectora:end -->

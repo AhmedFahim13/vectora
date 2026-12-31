@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # EIL
 
-#posture/strong-buy #sector/insurance #category/b
+#posture/buy #sector/insurance #category/b
 
-**Insurance** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 4 up / 2 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 4 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 88 | SuperTrend up
+RSI 55 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 29.33
-- Nearest resistance: 49.90 (+18.2% away)
-- Nearest support: 29.33 (30.5% away)
-- 52-week range: 23.60 to 49.90
+- Nearest resistance: 43.20 (+17.4% away)
+- Nearest support: 29.33 (20.3% away)
+- 52-week range: 23.60 to 48.20
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 88 | SuperTrend up
 
 ## Track record
 
-35/156 resolved predictions reached their target
+52/175 resolved predictions reached their target
 <!-- vectora:end -->

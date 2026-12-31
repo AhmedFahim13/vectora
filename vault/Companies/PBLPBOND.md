@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PBLPBOND
 
-#posture/strong-buy #sector/corporate-bond #category/a
+#posture/buy #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 12 up / 0 down |
-| Oscillators | Strong Buy | 4 up / 0 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 1 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 99 | SuperTrend up
+RSI 76 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 4876.50
-- Nearest resistance: -
-- Nearest support: 4889.50 (15.0% away)
-- 52-week range: 4528.00 to 5550.00
+- Nearest resistance: 5900.00 (+1.5% away)
+- Nearest support: 4900.00 (15.7% away)
+- 52-week range: 4528.00 to 5900.00
 
 ## Fundamentals
 

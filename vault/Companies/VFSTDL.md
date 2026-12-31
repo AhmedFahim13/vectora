@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # VFSTDL
 
-#posture/buy #sector/textile #category/b
+#posture/sell #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 5 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 4 up / 9 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Sell | -4 |
 
-RSI 54 | SuperTrend up
+RSI 46 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 12.47
-- Nearest resistance: 14.03 (+2.4% away)
-- Nearest support: 12.47 (9.0% away)
-- 52-week range: 6.30 to 18.30
+- Nearest resistance: 14.03 (+9.6% away)
+- Nearest support: 12.47 (2.6% away)
+- 52-week range: 6.90 to 18.30
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 54 | SuperTrend up
 
 ## Track record
 
-61/156 resolved predictions reached their target
+72/175 resolved predictions reached their target
 <!-- vectora:end -->

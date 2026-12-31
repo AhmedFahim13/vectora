@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PRIMEINSUR
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +8 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 63 | SuperTrend up
+RSI 54 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 43.97
-- Nearest resistance: 50.63 (+1.9% away)
-- Nearest support: 43.97 (11.5% away)
-- 52-week range: 25.40 to 66.90
+- Nearest resistance: 50.63 (+4.0% away)
+- Nearest support: 43.97 (9.7% away)
+- 52-week range: 26.50 to 66.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 63 | SuperTrend up
 
 ## Track record
 
-44/156 resolved predictions reached their target
+61/175 resolved predictions reached their target
 <!-- vectora:end -->

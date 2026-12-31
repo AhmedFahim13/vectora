@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # CENTRALPHL
 
-#posture/strong-sell #sector/pharmaceuticals-chemicals #category/z
+#posture/sell #sector/pharmaceuticals-chemicals #category/z
 
-**Pharmaceuticals & Chemicals** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Pharmaceuticals & Chemicals** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Strong Sell | -6 |
 
 RSI 44 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 8.47
-- Nearest resistance: 8.47 (+2.0% away)
-- Nearest support: 8.00 (3.6% away)
+- Nearest resistance: 8.47 (+3.3% away)
+- Nearest support: 8.00 (2.4% away)
 - 52-week range: 7.10 to 12.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 44 | SuperTrend down
 
 ## Track record
 
-15/156 resolved predictions reached their target
+15/175 resolved predictions reached their target
 <!-- vectora:end -->

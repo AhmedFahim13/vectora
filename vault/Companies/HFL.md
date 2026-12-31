@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # HFL
 
-#posture/sell #sector/textile #category/z
+#posture/strong-sell #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 9 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Strong Sell | -8 |
 
-RSI 45 | SuperTrend down
+RSI 38 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 10.47
-- Nearest resistance: 10.47 (+5.7% away)
-- Nearest support: 9.30 (6.1% away)
+- Nearest resistance: 10.47 (+16.3% away)
+- Nearest support: 8.60 (4.4% away)
 - 52-week range: 3.80 to 17.00
 
 ## Fundamentals

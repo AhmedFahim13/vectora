@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # EPGL
 
-#posture/buy #sector/fuel-power #category/b
+#posture/strong-sell #sector/fuel-power #category/b
 
-**Fuel & Power** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Fuel & Power** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 58 | SuperTrend up
+RSI 46 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 16.63
-- Nearest resistance: 18.50 (+6.9% away)
-- Nearest support: 16.63 (3.9% away)
+- Nearest resistance: 16.63 (+2.0% away)
+- Nearest support: 15.80 (3.1% away)
 - 52-week range: 14.20 to 24.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 58 | SuperTrend up
 
 ## Track record
 
-40/156 resolved predictions reached their target
+51/175 resolved predictions reached their target
 <!-- vectora:end -->

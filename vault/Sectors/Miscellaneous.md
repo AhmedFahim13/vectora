@@ -3,17 +3,17 @@
 
 #sector-note #phase/lagging
 
-Phase: **Lagging** | as of [[Journal/2026-12-15|2026-12-15]]
+Phase: **Lagging** | as of [[Journal/2026-12-30|2026-12-30]]
 
 | measure | value |
 |---|---|
-| 21-day return | +1.05% |
-| vs market, 21 days | -4.63% |
-| momentum | -6.71% |
-| 63-day return | +8.56% |
-| constituents | 13 |
+| 21-day return | +0.59% |
+| vs market, 21 days | -2.72% |
+| momentum | -4.90% |
+| 63-day return | +4.34% |
+| constituents | 14 |
 
 ## Members, strongest first
 
-[[INDEXAGRO]] · [[BERGERPBL]] · [[SINOBANGLA]] · [[BSC]] · [[HAMI]] · [[NFML]] · [[GQBALLPEN]] · [[MIRACLEIND]] · [[SKTRIMS]] · [[SAVAREFR]] · [[KBPPWBIL]] · [[BEXIMCO]] · [[USMANIAGL]] · [[AMANFEED]] · [[ARAMIT]]
+[[MIRACLEIND]] · [[GQBALLPEN]] · [[NFML]] · [[BERGERPBL]] · [[SINOBANGLA]] · [[INDEXAGRO]] · [[SAVAREFR]] · [[ARAMIT]] · [[SKTRIMS]] · [[AMANFEED]] · [[BSC]] · [[HAMI]] · [[USMANIAGL]] · [[BEXIMCO]] · [[KBPPWBIL]]
 <!-- vectora:end -->

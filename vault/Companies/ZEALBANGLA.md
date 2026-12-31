@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ZEALBANGLA
 
-#posture/strong-sell #sector/food-allied #category/z
+#posture/sell #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Sell | -5 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Strong Sell | -6 |
 
-RSI 39 | SuperTrend down
+RSI 50 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 176.03
-- Nearest resistance: 176.03 (+7.5% away)
-- Nearest support: 160.90 (1.8% away)
+- Nearest resistance: 176.03 (+4.6% away)
+- Nearest support: 160.00 (4.9% away)
 - 52-week range: 78.10 to 251.40
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 39 | SuperTrend down
 
 ## Track record
 
-56/156 resolved predictions reached their target
+66/175 resolved predictions reached their target
 <!-- vectora:end -->

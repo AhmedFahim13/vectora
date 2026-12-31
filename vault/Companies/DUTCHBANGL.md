@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DUTCHBANGL
 
-#posture/buy #sector/bank #category/a #risk/thin-float
+#posture/strong-buy #sector/bank #category/a #risk/thin-float
 
-**Bank** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 2 up / 1 down |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 1 down |
 | Six-family score | Buy | +3 |
 
-RSI 60 | SuperTrend up
+RSI 75 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 49.77
-- Nearest resistance: 53.80 (+5.1% away)
-- Nearest support: 49.77 (2.8% away)
-- 52-week range: 36.10 to 53.80
+- Nearest resistance: 57.07 (+4.5% away)
+- Nearest support: 50.00 (8.4% away)
+- 52-week range: 36.10 to 54.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 60 | SuperTrend up
 
 ## Track record
 
-40/156 resolved predictions reached their target
+51/175 resolved predictions reached their target
 <!-- vectora:end -->

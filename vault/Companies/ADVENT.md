@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ADVENT
 
-#posture/sell #sector/pharmaceuticals-chemicals #category/z
+#posture/buy #sector/pharmaceuticals-chemicals #category/z
 
-**Pharmaceuticals & Chemicals** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Pharmaceuticals & Chemicals** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 5 up / 7 down |
-| Oscillators | Sell | 0 up / 1 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 7 up / 4 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Buy | +4 |
 
-RSI 51 | SuperTrend up
+RSI 52 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 13.50
-- Nearest resistance: 14.20 (+5.2% away)
-- Nearest support: 13.00 (3.7% away)
+- Nearest resistance: 13.90 (+2.2% away)
+- Nearest support: 13.50 (0.7% away)
 - 52-week range: 11.50 to 17.20
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 51 | SuperTrend up
 
 ## Track record
 
-28/156 resolved predictions reached their target
+28/175 resolved predictions reached their target
 <!-- vectora:end -->

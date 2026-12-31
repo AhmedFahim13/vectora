@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # TAKAFULINS
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/sell #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 11 up / 1 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 5 up / 7 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 61 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 44.73
-- Nearest resistance: 48.40 (+1.7% away)
-- Nearest support: 44.73 (6.0% away)
+- Nearest resistance: 46.47 (+0.1% away)
+- Nearest support: 44.73 (3.6% away)
 - 52-week range: 30.00 to 59.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 61 | SuperTrend up
 
 ## Track record
 
-34/156 resolved predictions reached their target
+47/175 resolved predictions reached their target
 <!-- vectora:end -->

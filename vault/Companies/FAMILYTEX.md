@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FAMILYTEX
 
-#posture/strong-sell #sector/textile #category/z
+#posture/sell #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,12 +11,12 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Sell | -2 |
 
-RSI 37 | SuperTrend down
+RSI 46 | SuperTrend down
 
 ## Levels
 
@@ -34,5 +34,5 @@ RSI 37 | SuperTrend down
 
 ## Track record
 
-23/151 resolved predictions reached their target
+23/161 resolved predictions reached their target
 <!-- vectora:end -->

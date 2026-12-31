@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AIBL1STIMF
 
-#posture/strong-buy #sector/mutual-funds #category/a
+#posture/hold #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Hold | 3 up / 3 down |
-| Six-family score | Strong Buy | +6 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Buy | +2 |
 
-RSI 72 | SuperTrend up
+RSI 53 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 5.20
-- Nearest resistance: 7.10 (+7.6% away)
-- Nearest support: 5.20 (21.2% away)
-- 52-week range: 2.80 to 7.20
+- Nearest resistance: 7.90 (+17.9% away)
+- Nearest support: 5.20 (22.4% away)
+- 52-week range: 2.80 to 7.90
 
 ## Fundamentals
 

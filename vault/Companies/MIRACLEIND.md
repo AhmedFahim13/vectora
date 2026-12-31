@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MIRACLEIND
 
-#posture/hold #sector/miscellaneous #category/z
+#posture/strong-buy #sector/miscellaneous #category/z
 
-**Miscellaneous** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Miscellaneous** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Sell | 2 up / 3 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 2 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 46 | SuperTrend up
+RSI 68 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 31.90
-- Nearest resistance: 31.90 (+4.9% away)
-- Nearest support: 30.10 (1.0% away)
+- Nearest resistance: 37.30 (+1.4% away)
+- Nearest support: 31.90 (13.3% away)
 - 52-week range: 24.20 to 40.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend up
 
 ## Track record
 
-68/156 resolved predictions reached their target
+85/175 resolved predictions reached their target
 <!-- vectora:end -->

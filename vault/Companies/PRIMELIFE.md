@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PRIMELIFE
 
-#posture/strong-buy #sector/insurance #category/b
+#posture/sell #sector/insurance #category/b
 
-**Insurance** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 1 down |
-| Six-family score | Strong Buy | +6 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 3 up / 9 down |
+| Oscillators | Hold | 2 up / 2 down |
+| Six-family score | Buy | +2 |
 
-RSI 65 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 35.17
-- Nearest resistance: 38.80 (+2.9% away)
-- Nearest support: 35.17 (6.7% away)
+- Nearest resistance: 36.93 (+2.6% away)
+- Nearest support: 35.17 (2.3% away)
 - 52-week range: 27.00 to 54.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 65 | SuperTrend up
 
 ## Track record
 
-35/156 resolved predictions reached their target
+40/175 resolved predictions reached their target
 <!-- vectora:end -->

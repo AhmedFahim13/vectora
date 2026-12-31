@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # APEXTANRY
 
-#posture/hold #sector/tannery-industries #category/b
+#posture/strong-buy #sector/tannery-industries #category/b
 
-**Tannery Industries** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Tannery Industries** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Sell | 4 up / 8 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Strong Buy | +5 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 4 up / 1 down |
+| Six-family score | Buy | +3 |
 
-RSI 52 | SuperTrend up
+RSI 88 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 77.27
-- Nearest resistance: 83.80 (+6.1% away)
-- Nearest support: 77.27 (2.2% away)
+- Nearest resistance: 117.00 (+11.7% away)
+- Nearest support: 77.27 (26.2% away)
 - 52-week range: 51.10 to 117.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend up
 
 ## Track record
 
-44/156 resolved predictions reached their target
+61/175 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # UNIQUEHRL
 
-#posture/buy #sector/travel-leisure #category/a
+#posture/sell #sector/travel-leisure #category/a
 
-**Travel & Leisure** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Travel & Leisure** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 4 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Buy | +2 |
 
-RSI 60 | SuperTrend up
+RSI 49 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 38.83
-- Nearest resistance: 41.83 (+4.8% away)
-- Nearest support: 38.83 (2.7% away)
-- 52-week range: 32.80 to 49.40
+- Nearest resistance: 38.83 (+1.4% away)
+- Nearest support: 36.87 (3.7% away)
+- 52-week range: 35.10 to 49.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 60 | SuperTrend up
 
 ## Track record
 
-19/156 resolved predictions reached their target
+23/175 resolved predictions reached their target
 <!-- vectora:end -->

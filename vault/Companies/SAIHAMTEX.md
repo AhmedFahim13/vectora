@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SAIHAMTEX
 
-#posture/strong-buy #sector/textile #category/b
+#posture/strong-sell #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Sell | -3 |
 
-RSI 59 | SuperTrend up
+RSI 35 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 51.97
-- Nearest resistance: 59.50 (+4.8% away)
-- Nearest support: 51.97 (8.5% away)
-- 52-week range: 12.30 to 59.50
+- Nearest resistance: 51.97 (+23.1% away)
+- Nearest support: 40.40 (4.3% away)
+- 52-week range: 13.50 to 63.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 59 | SuperTrend up
 
 ## Track record
 
-142/156 resolved predictions reached their target
+161/175 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SOUTHEASTB
 
-#posture/hold #sector/bank #category/a
+#posture/strong-buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 6 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Hold | +1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 12 up / 0 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Buy | +2 |
 
-RSI 47 | SuperTrend up
+RSI 57 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 11.90
-- Nearest resistance: 11.90 (+1.7% away)
-- Nearest support: 11.50 (1.7% away)
-- 52-week range: 6.90 to 12.90
+- Nearest resistance: 12.30 (+3.4% away)
+- Nearest support: 11.50 (3.4% away)
+- 52-week range: 7.30 to 12.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 47 | SuperTrend up
 
 ## Track record
 
-53/156 resolved predictions reached their target
+53/175 resolved predictions reached their target
 <!-- vectora:end -->

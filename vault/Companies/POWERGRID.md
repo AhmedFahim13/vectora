@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # POWERGRID
 
-#posture/hold #sector/fuel-power #category/z #risk/thin-float
+#posture/sell #sector/fuel-power #category/z #risk/thin-float
 
-**Fuel & Power** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Fuel & Power** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Sell | 5 up / 8 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 47 | SuperTrend down
+RSI 38 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 37.10
-- Nearest resistance: 37.10 (+2.2% away)
-- Nearest support: 35.00 (3.6% away)
+- Nearest resistance: 37.10 (+6.9% away)
+- Nearest support: 34.40 (0.9% away)
 - 52-week range: 25.60 to 42.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 47 | SuperTrend down
 
 ## Track record
 
-19/156 resolved predictions reached their target
+19/175 resolved predictions reached their target
 <!-- vectora:end -->

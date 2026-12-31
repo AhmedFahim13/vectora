@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # WALTONHIL
 
-#posture/strong-sell #sector/engineering #category/a
+#posture/sell #sector/engineering #category/a
 
-**Engineering** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Engineering** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 3 up / 10 down |
+| Oscillators | Sell | 0 up / 3 down |
 | Six-family score | Strong Sell | -7 |
 
-RSI 31 | SuperTrend down
+RSI 35 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 324.17
-- Nearest resistance: 324.17 (+2.8% away)
-- Nearest support: 314.90 (0.2% away)
-- 52-week range: 314.90 to 528.00
+- Nearest resistance: 324.17 (+5.0% away)
+- Nearest support: 303.00 (1.8% away)
+- 52-week range: 303.00 to 528.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 31 | SuperTrend down
 
 ## Track record
 
-1/156 resolved predictions reached their target
+1/175 resolved predictions reached their target
 <!-- vectora:end -->

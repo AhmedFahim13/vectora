@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NURANI
 
-#posture/sell #sector/textile #category/z
+#posture/buy #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Buy | 2 up / 0 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Buy | 1 up / 0 down |
 | Six-family score | Sell | -2 |
 
-RSI 47 | SuperTrend down
+RSI 53 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 2.63
 - Nearest resistance: 2.63 (+1.3% away)
-- Nearest support: 2.50 (3.8% away)
+- Nearest support: 2.47 (5.1% away)
 - 52-week range: 1.10 to 4.60
 
 ## Fundamentals

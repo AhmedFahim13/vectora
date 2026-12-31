@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BANKASIA
 
-#posture/buy #sector/bank #category/a
+#posture/strong-buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 12 up / 1 down |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
 | Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Buy | +3 |
+| Six-family score | Buy | +4 |
 
-RSI 59 | SuperTrend up
+RSI 63 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 18.73
-- Nearest resistance: 19.90 (+5.3% away)
-- Nearest support: 18.73 (0.9% away)
-- 52-week range: 14.80 to 20.40
+- Nearest resistance: 19.80 (+3.7% away)
+- Nearest support: 18.73 (1.9% away)
+- 52-week range: 15.70 to 20.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 59 | SuperTrend up
 
 ## Track record
 
-38/156 resolved predictions reached their target
+48/175 resolved predictions reached their target
 <!-- vectora:end -->

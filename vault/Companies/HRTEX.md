@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # HRTEX
 
-#posture/buy #sector/textile #category/z
+#posture/sell #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 12 up / 1 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 4 up / 9 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Hold | +0 |
 
-RSI 62 | SuperTrend up
+RSI 48 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 17.90
-- Nearest resistance: 20.40 (+4.1% away)
-- Nearest support: 17.90 (8.7% away)
+- Nearest resistance: 20.50 (+14.5% away)
+- Nearest support: 16.80 (6.1% away)
 - 52-week range: 12.40 to 34.10
 
 ## Fundamentals

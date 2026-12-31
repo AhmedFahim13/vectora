@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AOL
 
-#posture/hold #sector/fuel-power #category/z
+#posture/sell #sector/fuel-power #category/z
 
-**Fuel & Power** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Fuel & Power** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Sell | -2 |
 
-RSI 53 | SuperTrend down
+RSI 46 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 15.37
-- Nearest resistance: 15.37 (+1.8% away)
-- Nearest support: 13.73 (9.1% away)
+- Nearest resistance: 15.37 (+7.5% away)
+- Nearest support: 13.73 (4.0% away)
 - 52-week range: 12.50 to 19.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 53 | SuperTrend down
 
 ## Track record
 
-45/156 resolved predictions reached their target
+52/175 resolved predictions reached their target
 <!-- vectora:end -->

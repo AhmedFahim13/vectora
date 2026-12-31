@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MERCINS
 
-#posture/buy #sector/insurance #category/a
+#posture/sell #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Sell | -5 |
 
-RSI 52 | SuperTrend down
+RSI 42 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 42.63
-- Nearest resistance: 44.50 (+3.0% away)
-- Nearest support: 42.63 (1.3% away)
-- 52-week range: 21.90 to 55.70
+- Nearest resistance: 42.63 (+3.7% away)
+- Nearest support: 40.60 (1.2% away)
+- 52-week range: 22.40 to 55.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend down
 
 ## Track record
 
-64/156 resolved predictions reached their target
+72/175 resolved predictions reached their target
 <!-- vectora:end -->

@@ -3,7 +3,7 @@
 
 #posture/sell #sector/miscellaneous #category/z
 
-**Miscellaneous** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Miscellaneous** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 

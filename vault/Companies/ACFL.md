@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ACFL
 
-#posture/buy #sector/textile #category/a
+#posture/sell #sector/textile #category/a
 
-**Textile** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 4 up / 9 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Sell | -5 |
 
-RSI 52 | SuperTrend up
+RSI 42 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 26.23
-- Nearest resistance: 28.70 (+9.1% away)
-- Nearest support: 26.23 (0.3% away)
-- 52-week range: 14.50 to 28.70
+- Nearest resistance: 26.23 (+9.3% away)
+- Nearest support: 23.97 (0.1% away)
+- 52-week range: 15.50 to 28.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend up
 
 ## Track record
 
-49/156 resolved predictions reached their target
+56/175 resolved predictions reached their target
 <!-- vectora:end -->

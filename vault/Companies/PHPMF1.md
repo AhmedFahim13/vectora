@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PHPMF1
 
-#posture/buy #sector/mutual-funds #category/a
+#posture/strong-sell #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 7 up / 5 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Sell | -4 |
 
-RSI 52 | SuperTrend down
+RSI 44 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 3.27
-- Nearest resistance: 3.43 (+4.0% away)
-- Nearest support: 3.27 (1.0% away)
+- Nearest resistance: 3.27 (+2.1% away)
+- Nearest support: 3.10 (3.1% away)
 - 52-week range: 2.10 to 4.40
 
 ## Fundamentals

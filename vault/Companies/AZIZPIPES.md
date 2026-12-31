@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AZIZPIPES
 
-#posture/sell #sector/engineering #category/z
+#posture/strong-sell #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Engineering** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 8 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -8 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 40 | SuperTrend down
+RSI 33 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 99.17
-- Nearest resistance: 99.17 (+7.9% away)
-- Nearest support: 91.00 (1.0% away)
+- Nearest resistance: 99.00 (+17.6% away)
+- Nearest support: 82.97 (1.5% away)
 - 52-week range: 35.80 to 107.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 40 | SuperTrend down
 
 ## Track record
 
-80/156 resolved predictions reached their target
+82/175 resolved predictions reached their target
 <!-- vectora:end -->

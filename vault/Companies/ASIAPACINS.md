@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ASIAPACINS
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Buy | +3 |
 
-RSI 78 | SuperTrend up
+RSI 58 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 44.30
-- Nearest resistance: -
-- Nearest support: 44.30 (24.9% away)
-- 52-week range: 27.70 to 56.80
+- Nearest resistance: 61.40 (+12.2% away)
+- Nearest support: 44.50 (18.6% away)
+- 52-week range: 27.70 to 61.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 78 | SuperTrend up
 
 ## Track record
 
-32/156 resolved predictions reached their target
+50/175 resolved predictions reached their target
 <!-- vectora:end -->

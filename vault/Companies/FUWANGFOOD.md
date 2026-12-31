@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FUWANGFOOD
 
-#posture/hold #sector/food-allied #category/z
+#posture/strong-sell #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Strong Sell | 0 up / 4 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 48 | SuperTrend down
+RSI 32 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 8.27
-- Nearest resistance: 8.27 (+0.8% away)
-- Nearest support: 8.03 (2.0% away)
-- 52-week range: 7.80 to 16.80
+- Nearest resistance: 8.27 (+10.2% away)
+- Nearest support: 7.40 (1.3% away)
+- 52-week range: 7.40 to 16.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 48 | SuperTrend down
 
 ## Track record
 
-6/156 resolved predictions reached their target
+6/175 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # KPPL
 
-#posture/strong-buy #sector/paper-printing #category/z
+#posture/buy #sector/paper-printing #category/z
 
-**Paper & Printing** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Paper & Printing** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Strong Buy | +8 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 65 | SuperTrend up
+RSI 54 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 11.43
-- Nearest resistance: 15.80 (+9.0% away)
-- Nearest support: 11.43 (21.1% away)
+- Nearest resistance: 14.17 (+2.7% away)
+- Nearest support: 11.43 (17.1% away)
 - 52-week range: 7.90 to 21.40
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 65 | SuperTrend up
 
 ## Track record
 
-30/148 resolved predictions reached their target
+43/167 resolved predictions reached their target
 <!-- vectora:end -->

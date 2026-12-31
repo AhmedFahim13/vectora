@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ASIATICLAB
 
-#posture/strong-buy #sector/pharmaceuticals-chemicals #category/a
+#posture/buy #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 1 down |
-| Six-family score | Strong Buy | +6 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 67 | SuperTrend up
+RSI 53 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 109.77
-- Nearest resistance: 139.43 (+2.1% away)
-- Nearest support: 109.77 (19.6% away)
-- 52-week range: 36.60 to 144.80
+- Nearest resistance: 129.77 (+3.6% away)
+- Nearest support: 109.77 (12.4% away)
+- 52-week range: 41.00 to 144.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 67 | SuperTrend up
 
 ## Track record
 
-48/156 resolved predictions reached their target
+64/175 resolved predictions reached their target
 <!-- vectora:end -->

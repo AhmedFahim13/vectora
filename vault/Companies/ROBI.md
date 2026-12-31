@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ROBI
 
-#posture/strong-buy #sector/telecommunication #category/a #risk/thin-float
+#posture/buy #sector/telecommunication #category/a #risk/thin-float
 
-**Telecommunication** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Telecommunication** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Telecommunication|Telecommunication]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Telecommunication|Telecommunication]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Strong Buy | +8 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 2 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 63 | SuperTrend up
+RSI 55 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 29.87
-- Nearest resistance: 31.57 (+0.2% away)
-- Nearest support: 29.87 (5.2% away)
-- 52-week range: 24.10 to 33.90
+- Nearest resistance: 31.57 (+1.8% away)
+- Nearest support: 30.20 (2.6% away)
+- 52-week range: 24.90 to 33.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 63 | SuperTrend up
 
 ## Track record
 
-5/156 resolved predictions reached their target
+5/175 resolved predictions reached their target
 <!-- vectora:end -->

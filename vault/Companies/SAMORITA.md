@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/services-real-estate #category/b
 
-**Services & Real Estate** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Services & Real Estate** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Services & Real Estate|Services & Real Estate]]
 
@@ -12,18 +12,18 @@ Sector view: [[Sectors/Services & Real Estate|Services & Real Estate]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +3 |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 78 | SuperTrend up
+RSI 65 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 93.30
-- Nearest resistance: 120.00 (+2.3% away)
-- Nearest support: 93.30 (20.5% away)
-- 52-week range: 55.30 to 120.00
+- Nearest resistance: 123.30 (+3.7% away)
+- Nearest support: 93.30 (21.5% away)
+- 52-week range: 57.70 to 135.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 78 | SuperTrend up
 
 ## Track record
 
-78/156 resolved predictions reached their target
+97/175 resolved predictions reached their target
 <!-- vectora:end -->

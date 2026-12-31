@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/insurance #category/b
 
-**Insurance** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -14,16 +14,16 @@ Sector view: [[Sectors/Insurance|Insurance]]
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
 | Oscillators | Buy | 3 up / 1 down |
-| Six-family score | Strong Buy | +5 |
+| Six-family score | Buy | +4 |
 
 RSI 74 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 32.00
-- Nearest resistance: 39.50 (+2.3% away)
-- Nearest support: 32.00 (17.1% away)
-- 52-week range: 19.40 to 39.50
+- Nearest resistance: 45.50 (+2.5% away)
+- Nearest support: 32.00 (27.9% away)
+- 52-week range: 19.40 to 45.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 74 | SuperTrend up
 
 ## Track record
 
-45/156 resolved predictions reached their target
+64/175 resolved predictions reached their target
 <!-- vectora:end -->

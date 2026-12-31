@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # HAMI
 
-#posture/sell #sector/miscellaneous #category/z
+#posture/strong-sell #sector/miscellaneous #category/z
 
-**Miscellaneous** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Miscellaneous** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 9 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Sell | -4 |
 
-RSI 50 | SuperTrend up
+RSI 44 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 137.30
-- Nearest resistance: 149.60 (+6.9% away)
-- Nearest support: 137.30 (1.9% away)
+- Nearest resistance: 137.30 (+3.2% away)
+- Nearest support: 129.00 (3.1% away)
 - 52-week range: 92.30 to 175.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 50 | SuperTrend up
 
 ## Track record
 
-25/156 resolved predictions reached their target
+28/175 resolved predictions reached their target
 <!-- vectora:end -->

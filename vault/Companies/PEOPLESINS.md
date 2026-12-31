@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PEOPLESINS
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 5 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 62 | SuperTrend up
+RSI 52 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 60.13
-- Nearest resistance: 66.03 (+1.6% away)
-- Nearest support: 60.13 (7.5% away)
-- 52-week range: 25.60 to 70.50
+- Nearest resistance: 63.27 (+0.9% away)
+- Nearest support: 60.13 (4.1% away)
+- 52-week range: 27.90 to 70.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 62 | SuperTrend up
 
 ## Track record
 
-57/156 resolved predictions reached their target
+60/175 resolved predictions reached their target
 <!-- vectora:end -->

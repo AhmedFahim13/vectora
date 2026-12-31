@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # YPL
 
-#posture/strong-sell #sector/engineering #category/z
+#posture/buy #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Engineering** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
-| Six-family score | Strong Sell | -6 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 37 | SuperTrend down
+RSI 53 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 19.40
-- Nearest resistance: 19.40 (+10.2% away)
-- Nearest support: 17.20 (2.3% away)
-- 52-week range: 12.20 to 27.20
+- Nearest resistance: 19.40 (+3.7% away)
+- Nearest support: 17.20 (8.0% away)
+- 52-week range: 12.60 to 27.20
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 37 | SuperTrend down
 
 ## Track record
 
-44/156 resolved predictions reached their target
+52/175 resolved predictions reached their target
 <!-- vectora:end -->

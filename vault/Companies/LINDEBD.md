@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # LINDEBD
 
-#posture/buy #sector/fuel-power #category/a
+#posture/strong-sell #sector/fuel-power #category/a
 
-**Fuel & Power** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Fuel & Power** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 7 up / 5 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 55 | SuperTrend up
+RSI 46 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 620.77
-- Nearest resistance: 650.00 (+2.5% away)
-- Nearest support: 620.77 (2.1% away)
+- Nearest resistance: 632.53 (+1.0% away)
+- Nearest support: 620.77 (0.8% away)
 - 52-week range: 609.00 to 1040.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 55 | SuperTrend up
 
 ## Track record
 
-0/156 resolved predictions reached their target
+0/175 resolved predictions reached their target
 <!-- vectora:end -->

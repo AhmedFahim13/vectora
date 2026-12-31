@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # CONFIDCEM
 
-#posture/strong-buy #sector/cement #category/a
+#posture/buy #sector/cement #category/a
 
-**Cement** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Cement** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Cement|Cement]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Cement|Cement]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 63 | SuperTrend up
+RSI 53 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 60.17
-- Nearest resistance: 66.73 (+1.6% away)
-- Nearest support: 60.17 (8.4% away)
+- Nearest resistance: 66.73 (+5.3% away)
+- Nearest support: 61.00 (3.8% away)
 - 52-week range: 44.00 to 74.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 63 | SuperTrend up
 
 ## Track record
 
-37/156 resolved predictions reached their target
+44/175 resolved predictions reached their target
 <!-- vectora:end -->

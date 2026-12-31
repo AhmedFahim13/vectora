@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MIDASFIN
 
-#posture/strong-sell #sector/financial-institutions #category/z
+#posture/sell #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -9 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 43 | SuperTrend down
+RSI 50 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 4.57
-- Nearest resistance: 4.57 (+3.8% away)
-- Nearest support: 4.30 (2.3% away)
+- Nearest resistance: 4.83 (+5.1% away)
+- Nearest support: 4.57 (0.7% away)
 - 52-week range: 3.70 to 8.60
 
 ## Fundamentals

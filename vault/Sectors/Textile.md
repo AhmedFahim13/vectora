@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Textile
 
-#sector-note #phase/leading
+#sector-note #phase/weakening
 
-Phase: **Leading** | as of [[Journal/2026-12-15|2026-12-15]]
+Phase: **Weakening** | as of [[Journal/2026-12-30|2026-12-30]]
 
 | measure | value |
 |---|---|
-| 21-day return | +11.77% |
-| vs market, 21 days | +6.08% |
-| momentum | +3.50% |
-| 63-day return | +16.79% |
+| 21-day return | +4.18% |
+| vs market, 21 days | +0.87% |
+| momentum | -7.20% |
+| 63-day return | +10.51% |
 | constituents | 58 |
 
 ## Members, strongest first
 
-[[RAHIMTEXT]] · [[SHARPIND]] · [[AL-HAJTEX]] · [[ALLTEX]] · [[ARGONDENIM]] · [[PRIMETEX]] · [[MLDYEING]] · [[MITHUNKNIT]] · [[ENVOYTEX]] · [[ESQUIRENIT]] · [[MHSML]] · [[SQUARETEXT]] · [[SAIHAMCOT]] · [[SHEPHERD]] · [[TUNGHAI]] · [[QUEENSOUTH]] · [[APEXSPINN]] · [[TOSRIFA]] · [[MONNOFABR]] · [[DSSL]] · [[MALEKSPIN]] · [[SIMTEX]] · [[HWAWELLTEX]] · [[HRTEX]] · [[STYLECRAFT]] · [[DELTASPINN]] · [[REGENTTEX]] · [[SAFKOSPINN]] · [[SAIHAMTEX]] · [[KTL]] · [[MATINSPINN]] · [[ANLIMAYARN]] · [[DULAMIACOT]] · [[DSHGARME]] · [[TAMIJTEX]] · [[SHASHADNIM]] · [[SONARGAON]] · [[VFSTDL]] · [[ZAHINTEX]] · [[FEKDIL]] · [[ACFL]] · [[DACCADYE]] · [[RINGSHINE]] · [[NURANI]] · [[ALIF]] · [[MAKSONSPIN]] · [[HFL]] · [[METROSPIN]] · [[TALLUSPIN]] · [[PTL]] · [[AIL]] · [[ZAHEENSPIN]] · [[NEWLINE]] · [[PDL]] · [[GENNEXT]] · [[FAMILYTEX]] · [[ETL]] · [[CNATEX]]
+[[SHASHADNIM]] · [[SHARPIND]] · [[DELTASPINN]] · [[MATINSPINN]] · [[KTL]] · [[RAHIMTEXT]] · [[ENVOYTEX]] · [[PRIMETEX]] · [[ALLTEX]] · [[HWAWELLTEX]] · [[APEXSPINN]] · [[ESQUIRENIT]] · [[MITHUNKNIT]] · [[SHEPHERD]] · [[AL-HAJTEX]] · [[DSHGARME]] · [[SQUARETEXT]] · [[MALEKSPIN]] · [[TUNGHAI]] · [[SONARGAON]] · [[STYLECRAFT]] · [[MHSML]] · [[MLDYEING]] · [[SIMTEX]] · [[SAIHAMCOT]] · [[SAFKOSPINN]] · [[REGENTTEX]] · [[QUEENSOUTH]] · [[TOSRIFA]] · [[MONNOFABR]] · [[ZAHINTEX]] · [[HRTEX]] · [[CNATEX]] · [[DACCADYE]] · [[DSSL]] · [[FAMILYTEX]] · [[NURANI]] · [[PTL]] · [[TAMIJTEX]] · [[ARGONDENIM]] · [[SAIHAMTEX]] · [[VFSTDL]] · [[AIL]] · [[METROSPIN]] · [[ACFL]] · [[RINGSHINE]] · [[ANLIMAYARN]] · [[MAKSONSPIN]] · [[ZAHEENSPIN]] · [[ETL]] · [[DULAMIACOT]] · [[PDL]] · [[GENNEXT]] · [[NEWLINE]] · [[ALIF]] · [[FEKDIL]] · [[TALLUSPIN]] · [[HFL]]
 <!-- vectora:end -->

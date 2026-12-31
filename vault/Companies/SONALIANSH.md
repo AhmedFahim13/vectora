@@ -3,7 +3,7 @@
 
 #posture/sell #sector/jute #category/a
 
-**Jute** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Jute** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Jute|Jute]]
 
@@ -12,18 +12,18 @@ Sector view: [[Sectors/Jute|Jute]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Moving averages | Strong Sell | 1 up / 12 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Sell | -2 |
 
-RSI 45 | SuperTrend down
+RSI 46 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 194.03
-- Nearest resistance: 194.03 (+2.9% away)
-- Nearest support: 183.50 (2.7% away)
-- 52-week range: 160.20 to 259.70
+- Nearest resistance: 194.03 (+4.0% away)
+- Nearest support: 183.07 (1.8% away)
+- 52-week range: 168.80 to 259.70
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 45 | SuperTrend down
 
 ## Track record
 
-65/156 resolved predictions reached their target
+65/175 resolved predictions reached their target
 <!-- vectora:end -->

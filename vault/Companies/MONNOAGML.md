@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MONNOAGML
 
-#posture/sell #sector/engineering #category/b
+#posture/hold #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Engineering** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
+| Summary (26 indicators) | **Hold** | |
 | Moving averages | Sell | 4 up / 9 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Sell | -4 |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Buy | +3 |
 
-RSI 43 | SuperTrend down
+RSI 52 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 255.97
-- Nearest resistance: 255.97 (+1.1% away)
-- Nearest support: 250.00 (1.3% away)
-- 52-week range: 248.50 to 424.90
+- Nearest resistance: 263.43 (+1.3% away)
+- Nearest support: 255.97 (1.6% away)
+- 52-week range: 248.10 to 424.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 43 | SuperTrend down
 
 ## Track record
 
-2/156 resolved predictions reached their target
+7/175 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BDTHAI
 
-#posture/strong-sell #sector/engineering #category/b
+#posture/hold #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Engineering** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 42 | SuperTrend down
+RSI 52 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 11.23
-- Nearest resistance: 11.23 (+4.0% away)
-- Nearest support: 10.50 (2.8% away)
+- Nearest resistance: 11.23 (+2.1% away)
+- Nearest support: 10.50 (4.5% away)
 - 52-week range: 8.40 to 20.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 42 | SuperTrend down
 
 ## Track record
 
-34/156 resolved predictions reached their target
+34/175 resolved predictions reached their target
 <!-- vectora:end -->

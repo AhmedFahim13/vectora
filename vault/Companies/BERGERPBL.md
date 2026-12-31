@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/miscellaneous #category/a #risk/thin-float
 
-**Miscellaneous** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Miscellaneous** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -13,17 +13,17 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Strong Buy | +6 |
+| Oscillators | Buy | 3 up / 2 down |
+| Six-family score | Buy | +3 |
 
-RSI 70 | SuperTrend up
+RSI 63 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 1462.00
-- Nearest resistance: 1530.00 (+0.7% away)
-- Nearest support: 1462.00 (3.8% away)
-- 52-week range: 1350.00 to 1794.30
+- Nearest resistance: 1530.00 (+1.0% away)
+- Nearest support: 1462.00 (3.5% away)
+- 52-week range: 1350.00 to 1610.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 70 | SuperTrend up
 
 ## Track record
 
-4/156 resolved predictions reached their target
+4/175 resolved predictions reached their target
 <!-- vectora:end -->

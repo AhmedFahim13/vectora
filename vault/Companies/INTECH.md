@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # INTECH
 
-#posture/hold #sector/it-sector #category/z
+#posture/sell #sector/it-sector #category/z
 
-**IT Sector** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**IT Sector** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Sell | -5 |
 
-RSI 54 | SuperTrend up
+RSI 45 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 22.13
-- Nearest resistance: 24.77 (+2.8% away)
-- Nearest support: 22.13 (8.2% away)
-- 52-week range: 17.10 to 47.40
+- Nearest resistance: 24.77 (+8.2% away)
+- Nearest support: 22.30 (2.6% away)
+- 52-week range: 18.00 to 47.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 54 | SuperTrend up
 
 ## Track record
 
-46/156 resolved predictions reached their target
+54/175 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DBH1STMF
 
-#posture/hold #sector/mutual-funds #category/a
+#posture/strong-sell #sector/mutual-funds #category/a
 
-**Mutual Funds** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Mutual Funds** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Mutual Funds|Mutual Funds]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Strong Sell | 3 up / 10 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 1 up / 11 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Sell | -2 |
 
-RSI 51 | SuperTrend down
+RSI 49 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 5.00
 - Nearest resistance: 5.20 (+2.0% away)
 - Nearest support: 5.00 (2.0% away)
-- 52-week range: 4.20 to 7.70
+- 52-week range: 4.80 to 7.70
 
 ## Fundamentals
 

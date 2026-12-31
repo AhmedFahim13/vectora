@@ -3,7 +3,7 @@
 
 #posture/hold #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -12,7 +12,7 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Hold** | |
-| Moving averages | Buy | 7 up / 4 down |
+| Moving averages | Hold | 6 up / 5 down |
 | Oscillators | Sell | 1 up / 3 down |
 | Six-family score | Buy | +3 |
 

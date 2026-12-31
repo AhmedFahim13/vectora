@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ONEBANKPLC
 
-#posture/strong-buy #sector/bank #category/z
+#posture/buy #sector/bank #category/z
 
-**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,12 +11,12 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Strong Buy | 4 up / 0 down |
-| Six-family score | Strong Buy | +6 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 82 | SuperTrend up
+RSI 59 | SuperTrend up
 
 ## Levels
 
@@ -34,5 +34,5 @@ RSI 82 | SuperTrend up
 
 ## Track record
 
-13/156 resolved predictions reached their target
+31/175 resolved predictions reached their target
 <!-- vectora:end -->

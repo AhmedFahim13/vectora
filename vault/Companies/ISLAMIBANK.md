@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ISLAMIBANK
 
-#posture/sell #sector/bank #category/z #risk/thin-float
+#posture/buy #sector/bank #category/z #risk/thin-float
 
-**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 8 up / 4 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Buy | +2 |
 
-RSI 47 | SuperTrend up
+RSI 61 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 24.87
-- Nearest resistance: 24.87 (+2.3% away)
-- Nearest support: 24.10 (0.8% away)
+- Nearest resistance: 30.63 (+20.1% away)
+- Nearest support: 24.87 (2.5% away)
 - 52-week range: 19.10 to 49.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 47 | SuperTrend up
 
 ## Track record
 
-29/156 resolved predictions reached their target
+37/175 resolved predictions reached their target
 <!-- vectora:end -->

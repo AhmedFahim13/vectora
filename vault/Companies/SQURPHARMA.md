@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SQURPHARMA
 
-#posture/sell #sector/pharmaceuticals-chemicals #category/a
+#posture/strong-buy #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Sell | 4 up / 9 down |
-| Oscillators | Hold | 1 up / 1 down |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Buy | 2 up / 0 down |
 | Six-family score | Buy | +3 |
 
-RSI 47 | SuperTrend up
+RSI 63 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 212.33
-- Nearest resistance: 212.33 (+0.1% away)
-- Nearest support: 208.20 (1.9% away)
+- Nearest resistance: 216.47 (+0.5% away)
+- Nearest support: 212.33 (1.4% away)
 - 52-week range: 198.00 to 234.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 47 | SuperTrend up
 
 ## Track record
 
-0/156 resolved predictions reached their target
+0/175 resolved predictions reached their target
 <!-- vectora:end -->

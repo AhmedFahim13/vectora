@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # LRBDL
 
-#posture/buy #sector/fuel-power #category/z
+#posture/strong-buy #sector/fuel-power #category/z
 
-**Fuel & Power** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Fuel & Power** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 2 down |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
 | Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +8 |
+| Six-family score | Strong Buy | +7 |
 
-RSI 59 | SuperTrend up
+RSI 67 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 11.67
-- Nearest resistance: 13.40 (+5.5% away)
-- Nearest support: 11.67 (8.1% away)
+- Nearest resistance: 14.43 (+1.6% away)
+- Nearest support: 11.90 (16.2% away)
 - 52-week range: 9.00 to 16.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 59 | SuperTrend up
 
 ## Track record
 
-24/156 resolved predictions reached their target
+42/175 resolved predictions reached their target
 <!-- vectora:end -->

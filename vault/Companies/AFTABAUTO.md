@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AFTABAUTO
 
-#posture/strong-sell #sector/engineering #category/z
+#posture/buy #sector/engineering #category/z
 
-**Engineering** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Engineering** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 1 up / 11 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Hold | +0 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 43 | SuperTrend up
+RSI 55 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 26.03
-- Nearest resistance: 27.97 (+7.2% away)
-- Nearest support: 26.03 (0.3% away)
+- Nearest resistance: 27.97 (+3.2% away)
+- Nearest support: 26.03 (3.9% away)
 - 52-week range: 23.80 to 40.30
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 43 | SuperTrend up
 
 ## Track record
 
-32/156 resolved predictions reached their target
+33/175 resolved predictions reached their target
 <!-- vectora:end -->

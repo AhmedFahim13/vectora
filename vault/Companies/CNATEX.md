@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # CNATEX
 
-#posture/strong-sell #sector/textile #category/z
+#posture/hold #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 3 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | +0 |
 
-RSI 40 | SuperTrend down
+RSI 56 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 2.40
-- Nearest resistance: 2.40 (+4.3% away)
-- Nearest support: 2.20 (4.3% away)
+- Nearest resistance: 2.50 (+4.2% away)
+- Nearest support: 2.20 (8.3% away)
 - 52-week range: 1.70 to 3.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 40 | SuperTrend down
 
 ## Track record
 
-45/156 resolved predictions reached their target
+45/175 resolved predictions reached their target
 <!-- vectora:end -->

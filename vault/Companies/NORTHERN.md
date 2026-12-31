@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NORTHERN
 
-#posture/strong-sell #sector/jute #category/z
+#posture/sell #sector/jute #category/z
 
-**Jute** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Jute** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Jute|Jute]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Jute|Jute]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Sell | -3 |
 
-RSI 39 | SuperTrend down
+RSI 40 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 93.50
-- Nearest resistance: 93.50 (+7.7% away)
-- Nearest support: 85.50 (1.5% away)
+- Nearest resistance: 93.50 (+10.9% away)
+- Nearest support: 81.00 (3.9% away)
 - 52-week range: 75.10 to 136.10
 
 ## Fundamentals

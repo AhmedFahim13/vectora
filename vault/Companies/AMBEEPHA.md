@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AMBEEPHA
 
-#posture/sell #sector/pharmaceuticals-chemicals #category/a
+#posture/buy #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 3 down |
+| Oscillators | Buy | 3 up / 1 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 39 | SuperTrend down
+RSI 61 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 706.60
-- Nearest resistance: 706.60 (+2.6% away)
-- Nearest support: 681.00 (1.2% away)
+- Nearest resistance: 754.20 (+2.8% away)
+- Nearest support: 706.60 (3.7% away)
 - 52-week range: 681.00 to 929.00
 
 ## Fundamentals

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NAVANAPHAR
 
-#posture/strong-buy #sector/pharmaceuticals-chemicals #category/a
+#posture/buy #sector/pharmaceuticals-chemicals #category/a
 
-**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Pharmaceuticals & Chemicals** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Pharmaceuticals & Chemicals|Pharmaceuticals & Chemicals]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 11 up / 1 down |
-| Oscillators | Buy | 3 up / 1 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Buy | 1 up / 0 down |
 | Six-family score | Buy | +2 |
 
-RSI 53 | SuperTrend up
+RSI 49 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 60.00
-- Nearest resistance: 63.40 (+2.6% away)
-- Nearest support: 60.00 (2.9% away)
+- Nearest resistance: 63.40 (+5.0% away)
+- Nearest support: 60.00 (0.7% away)
 - 52-week range: 45.50 to 77.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 53 | SuperTrend up
 
 ## Track record
 
-23/156 resolved predictions reached their target
+26/175 resolved predictions reached their target
 <!-- vectora:end -->

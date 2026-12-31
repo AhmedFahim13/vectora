@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # CVOPRL
 
-#posture/hold #sector/fuel-power #category/a
+#posture/sell #sector/fuel-power #category/a
 
-**Fuel & Power** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Fuel & Power** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Sell | -2 |
 
-RSI 53 | SuperTrend down
+RSI 46 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 136.80
-- Nearest resistance: 142.00 (+3.3% away)
-- Nearest support: 136.80 (0.4% away)
-- 52-week range: 119.50 to 216.80
+- Nearest resistance: 136.80 (+2.6% away)
+- Nearest support: 126.50 (5.1% away)
+- 52-week range: 126.30 to 216.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 53 | SuperTrend down
 
 ## Track record
 
-16/156 resolved predictions reached their target
+19/175 resolved predictions reached their target
 <!-- vectora:end -->

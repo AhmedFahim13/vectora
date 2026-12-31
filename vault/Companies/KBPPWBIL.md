@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # KBPPWBIL
 
-#posture/sell #sector/miscellaneous #category/a
+#posture/strong-sell #sector/miscellaneous #category/a
 
-**Miscellaneous** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Miscellaneous** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Miscellaneous|Miscellaneous]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
+| Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -2 |
+| Oscillators | Sell | 2 up / 3 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 46 | SuperTrend down
+RSI 34 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 31.13
-- Nearest resistance: 31.13 (+1.7% away)
-- Nearest support: 29.40 (3.9% away)
-- 52-week range: 28.10 to 165.20
+- Nearest resistance: 31.13 (+10.4% away)
+- Nearest support: 27.77 (1.5% away)
+- 52-week range: 27.30 to 165.20
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend down
 
 ## Track record
 
-45/156 resolved predictions reached their target
+48/175 resolved predictions reached their target
 <!-- vectora:end -->

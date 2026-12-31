@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DHAKABANK
 
-#posture/buy #sector/bank #category/a
+#posture/strong-buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 3 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +4 |
 
-RSI 54 | SuperTrend up
+RSI 59 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 11.37
-- Nearest resistance: 11.93 (+2.9% away)
-- Nearest support: 11.37 (2.0% away)
-- 52-week range: 10.00 to 13.50
+- Nearest resistance: 11.93 (+2.0% away)
+- Nearest support: 11.37 (2.8% away)
+- 52-week range: 10.20 to 13.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 54 | SuperTrend up
 
 ## Track record
 
-5/156 resolved predictions reached their target
+5/175 resolved predictions reached their target
 <!-- vectora:end -->

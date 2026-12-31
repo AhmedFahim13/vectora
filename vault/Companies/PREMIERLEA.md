@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PREMIERLEA
 
-#posture/strong-sell #sector/financial-institutions #category/z
+#posture/buy #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 1 up / 12 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Sell | -2 |
 
-RSI 37 | SuperTrend down
+RSI 58 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 1.77
-- Nearest resistance: 1.77 (+10.4% away)
-- Nearest support: 1.53 (4.2% away)
+- Nearest resistance: 1.93 (+7.4% away)
+- Nearest support: 1.77 (1.9% away)
 - 52-week range: 0.30 to 3.30
 
 ## Fundamentals

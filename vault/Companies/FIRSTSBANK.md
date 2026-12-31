@@ -3,7 +3,7 @@
 
 #posture/sell #sector/bank #category/z
 
-**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -21,9 +21,9 @@ RSI 33 | SuperTrend down
 ## Levels
 
 - Monthly pivot: 1.90
-- Nearest resistance: 4.80 (+152.6% away)
+- Nearest resistance: 4.70 (+147.4% away)
 - Nearest support: 1.90 (0.0% away)
-- 52-week range: 1.80 to 4.80
+- 52-week range: 1.80 to 4.70
 
 ## Fundamentals
 

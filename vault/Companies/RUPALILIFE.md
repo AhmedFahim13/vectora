@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RUPALILIFE
 
-#posture/buy #sector/insurance #category/a
+#posture/sell #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 10 up / 3 down |
-| Oscillators | Buy | 3 up / 2 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 4 up / 8 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 64 | SuperTrend up
+RSI 52 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 74.37
-- Nearest resistance: 80.07 (+1.6% away)
-- Nearest support: 74.37 (5.6% away)
+- Nearest resistance: 77.43 (+1.2% away)
+- Nearest support: 74.37 (2.8% away)
 - 52-week range: 65.90 to 132.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 64 | SuperTrend up
 
 ## Track record
 
-15/156 resolved predictions reached their target
+21/175 resolved predictions reached their target
 <!-- vectora:end -->

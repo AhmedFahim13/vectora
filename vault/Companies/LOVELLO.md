@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # LOVELLO
 
-#posture/buy #sector/food-allied #category/a
+#posture/strong-sell #sector/food-allied #category/a
 
-**Food & Allied** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Food & Allied** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Hold | 6 up / 5 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Hold | +0 |
 
-RSI 54 | SuperTrend up
+RSI 47 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 46.43
-- Nearest resistance: 51.43 (+5.2% away)
-- Nearest support: 46.43 (5.0% away)
-- 52-week range: 42.20 to 110.30
+- Nearest resistance: 48.37 (+3.6% away)
+- Nearest support: 46.43 (0.6% away)
+- 52-week range: 42.20 to 108.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 54 | SuperTrend up
 
 ## Track record
 
-35/156 resolved predictions reached their target
+46/175 resolved predictions reached their target
 <!-- vectora:end -->

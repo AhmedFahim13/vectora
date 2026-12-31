@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DESCO
 
-#posture/buy #sector/fuel-power #category/z
+#posture/strong-buy #sector/fuel-power #category/z
 
-**Fuel & Power** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Fuel & Power** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 52 | SuperTrend down
+RSI 63 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 24.63
-- Nearest resistance: 24.63 (+0.5% away)
-- Nearest support: 23.80 (2.9% away)
+- Nearest resistance: 27.27 (+5.7% away)
+- Nearest support: 24.63 (4.5% away)
 - 52-week range: 18.10 to 27.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 52 | SuperTrend down
 
 ## Track record
 
-62/156 resolved predictions reached their target
+70/175 resolved predictions reached their target
 <!-- vectora:end -->

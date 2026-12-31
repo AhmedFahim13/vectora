@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SONALIPAPR
 
-#posture/strong-sell #sector/paper-printing #category/a
+#posture/sell #sector/paper-printing #category/a
 
-**Paper & Printing** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Paper & Printing** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Paper & Printing|Paper & Printing]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
+| Summary (26 indicators) | **Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Sell | -5 |
 
-RSI 32 | SuperTrend down
+RSI 38 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 203.93
-- Nearest resistance: 203.93 (+8.2% away)
-- Nearest support: 188.20 (0.1% away)
-- 52-week range: 135.80 to 314.90
+- Nearest resistance: 203.00 (+8.7% away)
+- Nearest support: 186.03 (0.4% away)
+- 52-week range: 144.80 to 314.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 32 | SuperTrend down
 
 ## Track record
 
-8/156 resolved predictions reached their target
+9/175 resolved predictions reached their target
 <!-- vectora:end -->

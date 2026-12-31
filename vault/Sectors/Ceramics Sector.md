@@ -3,17 +3,17 @@
 
 #sector-note #phase/lagging
 
-Phase: **Lagging** | as of [[Journal/2026-12-15|2026-12-15]]
+Phase: **Lagging** | as of [[Journal/2026-12-30|2026-12-30]]
 
 | measure | value |
 |---|---|
-| 21-day return | +0.71% |
-| vs market, 21 days | -4.98% |
-| momentum | -8.98% |
-| 63-day return | +5.83% |
+| 21-day return | -3.78% |
+| vs market, 21 days | -7.09% |
+| momentum | -15.80% |
+| 63-day return | -1.87% |
 | constituents | 5 |
 
 ## Members, strongest first
 
-[[SPCERAMICS]] · [[FUWANGCER]] · [[RAKCERAMIC]] · [[MONNOCERA]] · [[STANCERAM]]
+[[RAKCERAMIC]] · [[SPCERAMICS]] · [[MONNOCERA]] · [[STANCERAM]] · [[FUWANGCER]]
 <!-- vectora:end -->

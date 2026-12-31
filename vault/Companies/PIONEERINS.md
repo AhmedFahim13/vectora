@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # PIONEERINS
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 12 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 3 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Strong Buy | +5 |
 
-RSI 61 | SuperTrend up
+RSI 53 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 62.27
-- Nearest resistance: 66.20 (+0.8% away)
-- Nearest support: 62.27 (5.2% away)
-- 52-week range: 36.90 to 75.90
+- Nearest resistance: 65.43 (+1.3% away)
+- Nearest support: 62.27 (3.6% away)
+- 52-week range: 39.80 to 75.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 61 | SuperTrend up
 
 ## Track record
 
-34/156 resolved predictions reached their target
+39/175 resolved predictions reached their target
 <!-- vectora:end -->

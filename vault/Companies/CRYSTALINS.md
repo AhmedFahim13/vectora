@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # CRYSTALINS
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +9 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 64 | SuperTrend up
+RSI 55 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 66.37
-- Nearest resistance: 72.70 (+1.7% away)
-- Nearest support: 66.37 (7.2% away)
-- 52-week range: 40.20 to 82.90
+- Nearest resistance: 74.87 (+3.4% away)
+- Nearest support: 66.37 (8.3% away)
+- 52-week range: 40.90 to 82.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 64 | SuperTrend up
 
 ## Track record
 
-59/156 resolved predictions reached their target
+78/175 resolved predictions reached their target
 <!-- vectora:end -->

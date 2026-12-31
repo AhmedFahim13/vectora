@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MONNOFABR
 
-#posture/buy #sector/textile #category/b
+#posture/sell #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 4 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Strong Buy | +5 |
+| Summary (26 indicators) | **Sell** | |
+| Moving averages | Sell | 5 up / 7 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 55 | SuperTrend up
+RSI 50 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 17.97
-- Nearest resistance: 19.70 (+5.3% away)
-- Nearest support: 17.97 (3.9% away)
-- 52-week range: 12.80 to 25.40
+- Nearest resistance: 19.70 (+8.8% away)
+- Nearest support: 17.97 (0.7% away)
+- 52-week range: 13.60 to 25.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 55 | SuperTrend up
 
 ## Track record
 
-50/156 resolved predictions reached their target
+62/175 resolved predictions reached their target
 <!-- vectora:end -->

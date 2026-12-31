@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ICICL
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/hold #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Strong Buy | +5 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Sell | -2 |
 
-RSI 67 | SuperTrend up
+RSI 48 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 38.03
-- Nearest resistance: 41.70 (+1.5% away)
-- Nearest support: 38.03 (7.5% away)
-- 52-week range: 19.30 to 41.70
+- Nearest resistance: 39.57 (+2.2% away)
+- Nearest support: 38.03 (1.7% away)
+- 52-week range: 20.00 to 43.80
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 67 | SuperTrend up
 
 ## Track record
 
-78/156 resolved predictions reached their target
+89/175 resolved predictions reached their target
 <!-- vectora:end -->

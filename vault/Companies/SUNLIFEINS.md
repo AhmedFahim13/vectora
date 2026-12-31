@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SUNLIFEINS
 
-#posture/buy #sector/insurance #category/b
+#posture/hold #sector/insurance #category/b
 
-**Insurance** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
+| Summary (26 indicators) | **Hold** | |
 | Moving averages | Hold | 6 up / 7 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +4 |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Hold | +1 |
 
-RSI 56 | SuperTrend up
+RSI 50 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 47.37
-- Nearest resistance: 49.73 (+2.3% away)
-- Nearest support: 47.37 (2.5% away)
+- Nearest resistance: 47.37 (+0.4% away)
+- Nearest support: 43.40 (8.1% away)
 - 52-week range: 40.20 to 81.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 56 | SuperTrend up
 
 ## Track record
 
-52/156 resolved predictions reached their target
+57/175 resolved predictions reached their target
 <!-- vectora:end -->

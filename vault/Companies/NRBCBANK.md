@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NRBCBANK
 
-#posture/strong-sell #sector/bank #category/z
+#posture/buy #sector/bank #category/z
 
-**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Strong Sell | 0 up / 4 down |
-| Six-family score | Strong Sell | -7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 4 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | -1 |
 
-RSI 40 | SuperTrend down
+RSI 50 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 9.17
-- Nearest resistance: 9.17 (+6.6% away)
-- Nearest support: 8.30 (3.5% away)
+- Nearest resistance: 9.17 (+5.4% away)
+- Nearest support: 8.63 (0.8% away)
 - 52-week range: 4.90 to 11.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 40 | SuperTrend down
 
 ## Track record
 
-31/138 resolved predictions reached their target
+31/142 resolved predictions reached their target
 <!-- vectora:end -->

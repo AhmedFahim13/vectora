@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # EGEN
 
-#posture/strong-buy #sector/it-sector #category/b
+#posture/buy #sector/it-sector #category/b
 
-**IT Sector** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**IT Sector** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Buy | +2 |
 
-RSI 60 | SuperTrend up
+RSI 53 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 21.73
-- Nearest resistance: 24.20 (+3.0% away)
-- Nearest support: 22.20 (5.5% away)
+- Nearest resistance: 24.20 (+5.7% away)
+- Nearest support: 21.90 (4.4% away)
 - 52-week range: 16.50 to 33.00
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 60 | SuperTrend up
 
 ## Track record
 
-38/156 resolved predictions reached their target
+44/175 resolved predictions reached their target
 <!-- vectora:end -->

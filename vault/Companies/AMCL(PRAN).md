@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AMCL(PRAN)
 
-#posture/buy #sector/food-allied #category/a
+#posture/hold #sector/food-allied #category/a
 
-**Food & Allied** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Food & Allied** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 9 up / 3 down |
-| Oscillators | Buy | 1 up / 0 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Sell | 4 up / 8 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Hold | +1 |
 
-RSI 61 | SuperTrend down
+RSI 50 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 204.57
-- Nearest resistance: 216.07 (+1.7% away)
-- Nearest support: 204.57 (3.7% away)
+- Nearest resistance: 209.63 (+0.8% away)
+- Nearest support: 204.57 (1.7% away)
 - 52-week range: 194.90 to 255.50
 
 ## Fundamentals

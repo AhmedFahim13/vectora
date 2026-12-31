@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NAHEEACP
 
-#posture/buy #sector/engineering #category/b
+#posture/strong-buy #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Engineering** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 12 up / 0 down |
-| Oscillators | Hold | 2 up / 2 down |
-| Six-family score | Hold | -1 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 2 down |
+| Six-family score | Buy | +4 |
 
-RSI 55 | SuperTrend down
+RSI 72 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 35.77
-- Nearest resistance: 38.10 (+3.8% away)
-- Nearest support: 35.77 (2.5% away)
-- 52-week range: 13.90 to 42.00
+- Nearest resistance: 44.90 (+1.4% away)
+- Nearest support: 35.77 (19.3% away)
+- 52-week range: 13.90 to 44.90
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 55 | SuperTrend down
 
 ## Track record
 
-78/156 resolved predictions reached their target
+90/175 resolved predictions reached their target
 <!-- vectora:end -->

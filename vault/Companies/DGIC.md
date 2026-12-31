@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DGIC
 
-#posture/sell #sector/insurance #category/b
+#posture/strong-sell #sector/insurance #category/b
 
-**Insurance** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Hold | 6 up / 6 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 46 | SuperTrend down
+RSI 38 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 45.20
-- Nearest resistance: 45.20 (+7.6% away)
-- Nearest support: 40.70 (3.1% away)
+- Nearest resistance: 45.20 (+20.2% away)
+- Nearest support: 36.80 (2.1% away)
 - 52-week range: 16.90 to 49.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 46 | SuperTrend down
 
 ## Track record
 
-102/156 resolved predictions reached their target
+103/175 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DSSL
 
-#posture/sell #sector/textile #category/b
+#posture/strong-sell #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 1 up / 11 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Strong Buy | +5 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Hold | -1 |
 
-RSI 49 | SuperTrend up
+RSI 42 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 9.70
-- Nearest resistance: 10.60 (+7.1% away)
-- Nearest support: 9.70 (2.0% away)
+- Nearest resistance: 9.70 (+3.2% away)
+- Nearest support: 9.10 (3.2% away)
 - 52-week range: 6.90 to 14.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 49 | SuperTrend up
 
 ## Track record
 
-42/156 resolved predictions reached their target
+42/175 resolved predictions reached their target
 <!-- vectora:end -->

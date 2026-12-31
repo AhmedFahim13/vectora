@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AGNISYSL
 
-#posture/strong-buy #sector/it-sector #category/b
+#posture/strong-sell #sector/it-sector #category/b
 
-**IT Sector** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**IT Sector** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 1 down |
-| Six-family score | Strong Buy | +7 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 2 up / 11 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Sell | -4 |
 
-RSI 61 | SuperTrend up
+RSI 46 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 27.63
-- Nearest resistance: 29.77 (+0.6% away)
-- Nearest support: 27.63 (6.6% away)
+- Nearest resistance: 27.63 (+0.1% away)
+- Nearest support: 26.20 (5.1% away)
 - 52-week range: 18.10 to 35.90
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 61 | SuperTrend up
 
 ## Track record
 
-39/156 resolved predictions reached their target
+39/175 resolved predictions reached their target
 <!-- vectora:end -->

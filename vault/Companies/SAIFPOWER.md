@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SAIFPOWER
 
-#posture/sell #sector/services-real-estate #category/z
+#posture/strong-sell #sector/services-real-estate #category/z
 
-**Services & Real Estate** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Services & Real Estate** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Services & Real Estate|Services & Real Estate]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Services & Real Estate|Services & Real Estate]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Sell** | |
-| Moving averages | Strong Sell | 2 up / 10 down |
-| Oscillators | Sell | 1 up / 3 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Strong Sell | -8 |
 
-RSI 48 | SuperTrend up
+RSI 39 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 7.30
-- Nearest resistance: 7.30 (+9.0% away)
-- Nearest support: 6.60 (1.5% away)
+- Nearest resistance: 7.30 (+17.7% away)
+- Nearest support: 6.10 (1.6% away)
 - 52-week range: 3.80 to 11.10
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 48 | SuperTrend up
 
 ## Track record
 
-55/156 resolved predictions reached their target
+65/175 resolved predictions reached their target
 <!-- vectora:end -->

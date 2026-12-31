@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # KARNAPHULI
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 10 up / 3 down |
 | Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Hold | +1 |
+| Six-family score | Strong Buy | +5 |
 
-RSI 63 | SuperTrend down
+RSI 54 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 53.60
-- Nearest resistance: 57.00 (+1.1% away)
-- Nearest support: 53.60 (5.0% away)
-- 52-week range: 24.80 to 61.00
+- Nearest resistance: 62.50 (+7.0% away)
+- Nearest support: 53.60 (8.2% away)
+- 52-week range: 24.80 to 64.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 63 | SuperTrend down
 
 ## Track record
 
-60/156 resolved predictions reached their target
+79/175 resolved predictions reached their target
 <!-- vectora:end -->

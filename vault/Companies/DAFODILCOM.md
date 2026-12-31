@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DAFODILCOM
 
-#posture/strong-buy #sector/it-sector #category/b
+#posture/hold #sector/it-sector #category/b
 
-**IT Sector** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**IT Sector** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/IT Sector|IT Sector]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/IT Sector|IT Sector]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 2 down |
-| Six-family score | Strong Buy | +5 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Sell | 0 up / 1 down |
+| Six-family score | Hold | +1 |
 
-RSI 73 | SuperTrend up
+RSI 50 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 156.37
-- Nearest resistance: 206.40 (+3.1% away)
-- Nearest support: 156.37 (21.9% away)
+- Nearest resistance: 206.40 (+15.6% away)
+- Nearest support: 156.37 (12.4% away)
 - 52-week range: 29.20 to 206.40
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 73 | SuperTrend up
 
 ## Track record
 
-29/156 resolved predictions reached their target
+44/175 resolved predictions reached their target
 <!-- vectora:end -->

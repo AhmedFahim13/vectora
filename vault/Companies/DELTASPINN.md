@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # DELTASPINN
 
-#posture/buy #sector/textile #category/z
+#posture/strong-buy #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 2 up / 0 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 2 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 55 | SuperTrend up
+RSI 69 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 7.03
-- Nearest resistance: 7.57 (+3.7% away)
-- Nearest support: 7.03 (3.7% away)
-- 52-week range: 3.50 to 8.20
+- Nearest resistance: 8.33 (+1.6% away)
+- Nearest support: 7.03 (14.2% away)
+- 52-week range: 3.50 to 8.40
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 55 | SuperTrend up
 
 ## Track record
 
-43/156 resolved predictions reached their target
+54/175 resolved predictions reached their target
 <!-- vectora:end -->

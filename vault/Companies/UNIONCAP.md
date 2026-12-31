@@ -3,7 +3,7 @@
 
 #posture/buy #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -12,17 +12,17 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Buy** | |
-| Moving averages | Strong Buy | 12 up / 1 down |
-| Oscillators | Sell | 1 up / 2 down |
-| Six-family score | Hold | +1 |
+| Moving averages | Strong Buy | 9 up / 2 down |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Sell | -2 |
 
-RSI 54 | SuperTrend up
+RSI 50 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 5.23
-- Nearest resistance: 5.23 (+4.7% away)
-- Nearest support: 4.67 (6.7% away)
+- Nearest resistance: 5.20 (+6.1% away)
+- Nearest support: 4.67 (4.8% away)
 - 52-week range: 2.50 to 5.80
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 54 | SuperTrend up
 
 ## Track record
 
-7/74 resolved predictions reached their target
+11/79 resolved predictions reached their target
 <!-- vectora:end -->

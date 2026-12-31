@@ -3,7 +3,7 @@
 
 #posture/sell #sector/food-allied #category/z
 
-**Food & Allied** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Food & Allied** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Food & Allied|Food & Allied]]
 
@@ -13,17 +13,17 @@ Sector view: [[Sectors/Food & Allied|Food & Allied]]
 |---|---|---|
 | Summary (26 indicators) | **Sell** | |
 | Moving averages | Strong Sell | 2 up / 11 down |
-| Oscillators | Sell | 2 up / 3 down |
-| Six-family score | Sell | -5 |
+| Oscillators | Sell | 0 up / 2 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 40 | SuperTrend up
+RSI 36 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 298.63
-- Nearest resistance: 298.63 (+6.7% away)
-- Nearest support: 275.40 (1.6% away)
-- 52-week range: 110.10 to 362.60
+- Nearest resistance: 298.63 (+10.7% away)
+- Nearest support: 265.00 (1.8% away)
+- 52-week range: 115.00 to 362.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 40 | SuperTrend up
 
 ## Track record
 
-51/156 resolved predictions reached their target
+52/175 resolved predictions reached their target
 <!-- vectora:end -->

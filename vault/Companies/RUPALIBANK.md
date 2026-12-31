@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # RUPALIBANK
 
-#posture/strong-sell #sector/bank #category/z #risk/thin-float
+#posture/hold #sector/bank #category/z #risk/thin-float
 
-**Bank** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Sell** | |
-| Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Sell | -4 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 6 up / 7 down |
+| Oscillators | Buy | 1 up / 0 down |
+| Six-family score | Hold | -1 |
 
-RSI 44 | SuperTrend down
+RSI 53 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 16.00
-- Nearest resistance: 16.00 (+2.6% away)
-- Nearest support: 15.30 (1.9% away)
-- 52-week range: 15.00 to 25.90
+- Nearest resistance: 16.00 (+1.9% away)
+- Nearest support: 15.10 (3.8% away)
+- 52-week range: 14.70 to 25.90
 
 ## Fundamentals
 

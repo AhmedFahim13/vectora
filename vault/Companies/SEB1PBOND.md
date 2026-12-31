@@ -3,7 +3,7 @@
 
 #posture/sell #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -21,7 +21,7 @@ RSI 0 | SuperTrend down
 ## Levels
 
 - Monthly pivot: 4380.00
-- Nearest resistance: 4600.00 (+5.0% away)
+- Nearest resistance: 5000.00 (+14.2% away)
 - Nearest support: none below price
 - 52-week range: 4380.00 to 5000.00
 

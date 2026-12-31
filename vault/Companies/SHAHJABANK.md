@@ -3,7 +3,7 @@
 
 #posture/buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -12,11 +12,11 @@ Sector view: [[Sectors/Bank|Bank]]
 | gauge | verdict | detail |
 |---|---|---|
 | Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 5 down |
-| Oscillators | Hold | 2 up / 2 down |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Hold | 1 up / 1 down |
 | Six-family score | Buy | +2 |
 
-RSI 53 | SuperTrend up
+RSI 55 | SuperTrend up
 
 ## Levels
 
@@ -34,5 +34,5 @@ RSI 53 | SuperTrend up
 
 ## Track record
 
-5/156 resolved predictions reached their target
+5/175 resolved predictions reached their target
 <!-- vectora:end -->

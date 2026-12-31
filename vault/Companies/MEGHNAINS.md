@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # MEGHNAINS
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 2 down |
-| Six-family score | Strong Buy | +6 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Buy | 9 up / 4 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 75 | SuperTrend up
+RSI 55 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 30.93
-- Nearest resistance: 38.30 (+3.8% away)
-- Nearest support: 30.93 (16.2% away)
-- 52-week range: 20.80 to 45.60
+- Nearest resistance: 35.17 (+1.1% away)
+- Nearest support: 30.93 (11.1% away)
+- 52-week range: 21.70 to 45.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 75 | SuperTrend up
 
 ## Track record
 
-31/156 resolved predictions reached their target
+46/175 resolved predictions reached their target
 <!-- vectora:end -->

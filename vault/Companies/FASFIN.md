@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # FASFIN
 
-#posture/buy #sector/financial-institutions #category/z
+#posture/hold #sector/financial-institutions #category/z
 
-**Financial Institutions** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Financial Institutions** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
@@ -11,8 +11,8 @@ Sector view: [[Sectors/Financial Institutions|Financial Institutions]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 7 up / 2 down |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Buy | 6 up / 3 down |
 | Oscillators | Sell | 1 up / 2 down |
 | Six-family score | Sell | -2 |
 

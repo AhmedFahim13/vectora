@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # AIBLPBOND
 
-#posture/strong-buy #sector/corporate-bond #category/a
+#posture/buy #sector/corporate-bond #category/a
 
-**Corporate Bond** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Corporate Bond** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
@@ -11,10 +11,10 @@ Sector view: [[Sectors/Corporate Bond|Corporate Bond]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
+| Summary (26 indicators) | **Buy** | |
 | Moving averages | Strong Buy | 10 up / 0 down |
-| Oscillators | Buy | 3 up / 1 down |
-| Six-family score | Strong Buy | +5 |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Buy | +4 |
 
 RSI 62 | SuperTrend up
 

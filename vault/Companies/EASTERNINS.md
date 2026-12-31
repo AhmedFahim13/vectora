@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # EASTERNINS
 
-#posture/strong-buy #sector/insurance #category/a
+#posture/buy #sector/insurance #category/a
 
-**Insurance** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Insurance** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Insurance|Insurance]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Insurance|Insurance]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 11 up / 2 down |
+| Oscillators | Buy | 2 up / 0 down |
+| Six-family score | Strong Buy | +6 |
 
-RSI 77 | SuperTrend up
+RSI 58 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 54.87
-- Nearest resistance: 69.30 (+3.3% away)
-- Nearest support: 54.87 (18.2% away)
-- 52-week range: 38.80 to 69.30
+- Nearest resistance: 72.50 (+12.1% away)
+- Nearest support: 54.87 (15.2% away)
+- 52-week range: 40.10 to 72.50
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 77 | SuperTrend up
 
 ## Track record
 
-42/156 resolved predictions reached their target
+60/175 resolved predictions reached their target
 <!-- vectora:end -->

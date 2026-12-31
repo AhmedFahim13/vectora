@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # LHB
 
-#posture/buy #sector/cement #category/a
+#posture/hold #sector/cement #category/a
 
-**Cement** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Cement** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Cement|Cement]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Cement|Cement]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 4 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Buy | +4 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Sell | 5 up / 7 down |
+| Oscillators | Buy | 2 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 64 | SuperTrend up
+RSI 51 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 48.73
-- Nearest resistance: 51.73 (+2.0% away)
-- Nearest support: 48.73 (3.9% away)
+- Nearest resistance: 50.67 (+2.6% away)
+- Nearest support: 48.73 (1.3% away)
 - 52-week range: 45.00 to 62.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 64 | SuperTrend up
 
 ## Track record
 
-6/156 resolved predictions reached their target
+6/175 resolved predictions reached their target
 <!-- vectora:end -->

@@ -3,7 +3,7 @@
 
 #posture/buy #sector/cement #category/z
 
-**Cement** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Cement** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Cement|Cement]]
 
@@ -13,16 +13,16 @@ Sector view: [[Sectors/Cement|Cement]]
 |---|---|---|
 | Summary (26 indicators) | **Buy** | |
 | Moving averages | Strong Buy | 11 up / 2 down |
-| Oscillators | Buy | 3 up / 2 down |
-| Six-family score | Strong Buy | +6 |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +4 |
 
-RSI 66 | SuperTrend up
+RSI 61 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 27.93
-- Nearest resistance: 30.90 (+0.7% away)
-- Nearest support: 27.93 (9.0% away)
+- Nearest resistance: 31.00 (+2.6% away)
+- Nearest support: 27.93 (7.5% away)
 - 52-week range: 25.60 to 58.00
 
 ## Fundamentals

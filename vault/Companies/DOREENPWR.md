@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/fuel-power #category/a
 
-**Fuel & Power** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Fuel & Power** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 
@@ -13,17 +13,17 @@ Sector view: [[Sectors/Fuel & Power|Fuel & Power]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Hold | +0 |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Hold | -1 |
 
-RSI 65 | SuperTrend down
+RSI 62 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 38.77
-- Nearest resistance: 45.60 (+4.1% away)
-- Nearest support: 38.77 (11.5% away)
-- 52-week range: 22.30 to 45.60
+- Nearest resistance: 45.30 (+3.9% away)
+- Nearest support: 38.77 (11.1% away)
+- 52-week range: 24.20 to 45.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 65 | SuperTrend down
 
 ## Track record
 
-67/156 resolved predictions reached their target
+83/175 resolved predictions reached their target
 <!-- vectora:end -->

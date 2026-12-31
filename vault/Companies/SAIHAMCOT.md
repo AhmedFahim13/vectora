@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # SAIHAMCOT
 
-#posture/strong-buy #sector/textile #category/b
+#posture/hold #sector/textile #category/b
 
-**Textile** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Strong Buy | +7 |
+| Summary (26 indicators) | **Hold** | |
+| Moving averages | Hold | 7 up / 6 down |
+| Oscillators | Sell | 1 up / 2 down |
+| Six-family score | Hold | +1 |
 
-RSI 58 | SuperTrend up
+RSI 50 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 24.37
-- Nearest resistance: 27.63 (+6.7% away)
-- Nearest support: 24.37 (5.9% away)
-- 52-week range: 12.50 to 28.30
+- Nearest resistance: 27.63 (+12.8% away)
+- Nearest support: 24.37 (0.5% away)
+- 52-week range: 13.10 to 28.30
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 58 | SuperTrend up
 
 ## Track record
 
-90/156 resolved predictions reached their target
+106/175 resolved predictions reached their target
 <!-- vectora:end -->

@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # NCCBANK
 
-#posture/buy #sector/bank #category/a
+#posture/strong-buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Bank|Bank]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 9 up / 4 down |
-| Oscillators | Hold | 2 up / 2 down |
-| Six-family score | Buy | +3 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 57 | SuperTrend up
+RSI 65 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 15.63
-- Nearest resistance: 16.60 (+4.4% away)
-- Nearest support: 15.63 (1.7% away)
-- 52-week range: 9.80 to 16.60
+- Nearest resistance: 16.60 (+2.5% away)
+- Nearest support: 15.63 (3.5% away)
+- 52-week range: 10.00 to 16.60
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 57 | SuperTrend up
 
 ## Track record
 
-30/156 resolved predictions reached their target
+31/175 resolved predictions reached their target
 <!-- vectora:end -->

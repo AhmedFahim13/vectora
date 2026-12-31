@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # BDAUTOCA
 
-#posture/hold #sector/engineering #category/b
+#posture/strong-buy #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Engineering** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,19 +11,19 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Hold** | |
-| Moving averages | Hold | 7 up / 6 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Buy | +2 |
+| Summary (26 indicators) | **Strong Buy** | |
+| Moving averages | Strong Buy | 13 up / 0 down |
+| Oscillators | Buy | 3 up / 0 down |
+| Six-family score | Strong Buy | +7 |
 
-RSI 50 | SuperTrend up
+RSI 61 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 208.87
-- Nearest resistance: 208.87 (+1.7% away)
-- Nearest support: 186.00 (9.4% away)
-- 52-week range: 90.10 to 238.00
+- Nearest resistance: 236.70 (+4.5% away)
+- Nearest support: 208.87 (7.7% away)
+- 52-week range: 94.00 to 238.00
 
 ## Fundamentals
 
@@ -34,5 +34,5 @@ RSI 50 | SuperTrend up
 
 ## Track record
 
-75/156 resolved predictions reached their target
+90/175 resolved predictions reached their target
 <!-- vectora:end -->

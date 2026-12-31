@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # ALIF
 
-#posture/buy #sector/textile #category/z
+#posture/strong-sell #sector/textile #category/z
 
-**Textile** | category Z | as of [[Journal/2026-12-15|2026-12-15]]
+**Textile** | category Z | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Textile|Textile]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Textile|Textile]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Buy** | |
-| Moving averages | Buy | 8 up / 4 down |
-| Oscillators | Hold | 1 up / 1 down |
-| Six-family score | Sell | -2 |
+| Summary (26 indicators) | **Strong Sell** | |
+| Moving averages | Strong Sell | 0 up / 13 down |
+| Oscillators | Sell | 1 up / 3 down |
+| Six-family score | Strong Sell | -7 |
 
-RSI 60 | SuperTrend down
+RSI 40 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 4.33
-- Nearest resistance: 4.57 (+1.5% away)
-- Nearest support: 4.33 (3.7% away)
+- Nearest resistance: 4.33 (+5.7% away)
+- Nearest support: 4.07 (0.8% away)
 - 52-week range: 3.20 to 6.50
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 60 | SuperTrend down
 
 ## Track record
 
-16/146 resolved predictions reached their target
+16/156 resolved predictions reached their target
 <!-- vectora:end -->

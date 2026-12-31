@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # IFADAUTOS
 
-#posture/strong-buy #sector/engineering #category/b
+#posture/buy #sector/engineering #category/b
 
-**Engineering** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Engineering** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Engineering|Engineering]]
 
@@ -11,18 +11,18 @@ Sector view: [[Sectors/Engineering|Engineering]]
 
 | gauge | verdict | detail |
 |---|---|---|
-| Summary (26 indicators) | **Strong Buy** | |
-| Moving averages | Strong Buy | 13 up / 0 down |
-| Oscillators | Buy | 3 up / 0 down |
-| Six-family score | Strong Buy | +7 |
+| Summary (26 indicators) | **Buy** | |
+| Moving averages | Strong Buy | 12 up / 1 down |
+| Oscillators | Hold | 1 up / 1 down |
+| Six-family score | Buy | +2 |
 
-RSI 58 | SuperTrend up
+RSI 54 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 22.67
-- Nearest resistance: 24.63 (+1.0% away)
-- Nearest support: 22.67 (7.1% away)
+- Nearest resistance: 24.63 (+3.1% away)
+- Nearest support: 22.67 (5.2% away)
 - 52-week range: 18.40 to 27.60
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 58 | SuperTrend up
 
 ## Track record
 
-33/156 resolved predictions reached their target
+38/175 resolved predictions reached their target
 <!-- vectora:end -->

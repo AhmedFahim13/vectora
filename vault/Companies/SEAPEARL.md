@@ -3,7 +3,7 @@
 
 #posture/strong-sell #sector/travel-leisure #category/b
 
-**Travel & Leisure** | category B | as of [[Journal/2026-12-15|2026-12-15]]
+**Travel & Leisure** | category B | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 
@@ -13,16 +13,16 @@ Sector view: [[Sectors/Travel & Leisure|Travel & Leisure]]
 |---|---|---|
 | Summary (26 indicators) | **Strong Sell** | |
 | Moving averages | Strong Sell | 0 up / 13 down |
-| Oscillators | Sell | 0 up / 2 down |
-| Six-family score | Strong Sell | -7 |
+| Oscillators | Sell | 0 up / 3 down |
+| Six-family score | Sell | -5 |
 
-RSI 41 | SuperTrend down
+RSI 36 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 33.40
-- Nearest resistance: 33.40 (+6.4% away)
-- Nearest support: 31.20 (0.6% away)
+- Nearest resistance: 33.00 (+8.9% away)
+- Nearest support: 29.60 (2.3% away)
 - 52-week range: 29.30 to 61.70
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 41 | SuperTrend down
 
 ## Track record
 
-29/156 resolved predictions reached their target
+29/175 resolved predictions reached their target
 <!-- vectora:end -->

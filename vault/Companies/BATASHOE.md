@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/tannery-industries #category/a
 
-**Tannery Industries** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Tannery Industries** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 
@@ -16,13 +16,13 @@ Sector view: [[Sectors/Tannery Industries|Tannery Industries]]
 | Oscillators | Buy | 3 up / 0 down |
 | Six-family score | Buy | +3 |
 
-RSI 57 | SuperTrend down
+RSI 60 | SuperTrend down
 
 ## Levels
 
 - Monthly pivot: 897.37
-- Nearest resistance: 920.00 (+1.7% away)
-- Nearest support: 897.37 (0.8% away)
+- Nearest resistance: 917.10 (+0.9% away)
+- Nearest support: 897.37 (1.3% away)
 - 52-week range: 780.10 to 933.00
 
 ## Fundamentals

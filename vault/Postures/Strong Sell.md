@@ -1,9 +1,9 @@
 <!-- vectora:begin -->
 # Strong Sell
 
-56 securities | as of [[Journal/2026-12-15|2026-12-15]]
+75 securities | as of [[Journal/2026-12-30|2026-12-30]]
 
 Summary gauge across all 26 indicators. See [[Evidence]] for what this posture has historically been worth.
 
-[[ABBANK]] · [[ACTIVEFINE]] · [[AFTABAUTO]] · [[ALARABANK]] · [[APOLOISPAT]] · [[APSCLBOND]] · [[ARAMITCEM]] · [[BAYLEASING]] · [[BBS]] · [[BDTHAI]] · [[BIFC]] · [[CENTRALPHL]] · [[CNATEX]] · [[DESHBANDHU]] · [[FAMILYTEX]] · [[FORTUNE]] · [[GEMINISEA]] · [[GENNEXT]] · [[GOLDENSON]] · [[IBP]] · [[IFIC]] · [[ISLAMICFIN]] · [[JUTESPINN]] · [[KAY&QUE]] · [[KEYACOSMET]] · [[MARICO]] · [[MBL1STMF]] · [[METROSPIN]] · [[MIDASFIN]] · [[MPETROLEUM]] · [[NEWLINE]] · [[NORTHERN]] · [[NRBCBANK]] · [[NTC]] · [[OAL]] · [[ORIONINFU]] · [[ORIONPHARM]] · [[PDL]] · [[PLFSL]] · [[PREMIERLEA]] · [[PRIMEFIN]] · [[RECKITTBEN]] · [[RUPALIBANK]] · [[SEAPEARL]] · [[SONALIPAPR]] · [[SSSTEEL]] · [[TALLUSPIN]] · [[TB15Y0227]] · [[TB15Y1226]] · [[TB20Y0744]] · [[TB2Y0227]] · [[WALTONHIL]] · [[WMSHIPYARD]] · [[YPL]] · [[ZAHEENSPIN]] · [[ZEALBANGLA]]
+[[1JANATAMF]] · [[1STPRIMFMF]] · [[ABBANK]] · [[ABBLPBOND]] · [[ACI]] · [[ACTIVEFINE]] · [[AGNISYSL]] · [[AIL]] · [[ALIF]] · [[APOLOISPAT]] · [[AZIZPIPES]] · [[BAYLEASING]] · [[BBS]] · [[BEACHHATCH]] · [[BEACONPHAR]] · [[BEXIMCO]] · [[BPML]] · [[BSCPLC]] · [[DBH1STMF]] · [[DGIC]] · [[DSSL]] · [[EBL1STMF]] · [[EMERALDOIL]] · [[EPGL]] · [[FAREASTLIF]] · [[FBFIF]] · [[FORTUNE]] · [[FUWANGCER]] · [[FUWANGFOOD]] · [[GEMINISEA]] · [[GENNEXT]] · [[GHCL]] · [[GOLDENSON]] · [[HAMI]] · [[HEIDELBCEM]] · [[HFL]] · [[IBBL2PBOND]] · [[ICBIBANK]] · [[INDEXAGRO]] · [[JHRML]] · [[JUTESPINN]] · [[KAY&QUE]] · [[KBPPWBIL]] · [[KEYACOSMET]] · [[KPCL]] · [[LINDEBD]] · [[LOVELLO]] · [[MAGURAPLEX]] · [[MARICO]] · [[MONOSPOOL]] · [[NEWLINE]] · [[ORIONPHARM]] · [[PADMALIFE]] · [[PDL]] · [[PF1STMF]] · [[PHOENIXFIN]] · [[PHPMF1]] · [[POPULAR1MF]] · [[PRAGATILIF]] · [[PREMIERBAN]] · [[PREMIERCEM]] · [[RAHIMAFOOD]] · [[RANFOUNDRY]] · [[RELIANCE1]] · [[SAIFPOWER]] · [[SAIHAMTEX]] · [[SEAPEARL]] · [[SHURWID]] · [[SINGERBD]] · [[SONALILIFE]] · [[SSSTEEL]] · [[TALLUSPIN]] · [[TAMIJTEX]] · [[UTTARAFIN]] · [[WMSHIPYARD]]
 <!-- vectora:end -->

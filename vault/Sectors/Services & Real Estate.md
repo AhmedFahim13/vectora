@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Services & Real Estate
 
-#sector-note #phase/leading
+#sector-note #phase/lagging
 
-Phase: **Leading** | as of [[Journal/2026-12-15|2026-12-15]]
+Phase: **Lagging** | as of [[Journal/2026-12-30|2026-12-30]]
 
 | measure | value |
 |---|---|
-| 21-day return | +15.59% |
-| vs market, 21 days | +9.91% |
-| momentum | +10.53% |
-| 63-day return | +11.87% |
+| 21-day return | +1.08% |
+| vs market, 21 days | -2.23% |
+| momentum | -10.44% |
+| 63-day return | +2.48% |
 | constituents | 4 |
 
 ## Members, strongest first
 
-[[EHL]] · [[SAMORITA]] · [[SAIFPOWER]] · [[SAPORTL]]
+[[SAMORITA]] · [[EHL]] · [[SAPORTL]] · [[SAIFPOWER]]
 <!-- vectora:end -->

@@ -1,19 +1,19 @@
 <!-- vectora:begin -->
 # Bank
 
-#sector-note #phase/improving
+#sector-note #phase/lagging
 
-Phase: **Improving** | as of [[Journal/2026-12-15|2026-12-15]]
+Phase: **Lagging** | as of [[Journal/2026-12-30|2026-12-30]]
 
 | measure | value |
 |---|---|
-| 21-day return | +3.52% |
-| vs market, 21 days | -2.16% |
-| momentum | +0.07% |
-| 63-day return | +4.09% |
+| 21-day return | +0.62% |
+| vs market, 21 days | -2.68% |
+| momentum | -3.06% |
+| 63-day return | +5.32% |
 | constituents | 31 |
 
 ## Members, strongest first
 
-[[ONEBANKPLC]] · [[BRACBANK]] · [[PUBALIBANK]] · [[EBL]] · [[NRBBANK]] · [[UTTARABANK]] · [[BANKASIA]] · [[DUTCHBANGL]] · [[PRIMEBANK]] · [[NCCBANK]] · [[JAMUNABANK]] · [[SHAHJABANK]] · [[DHAKABANK]] · [[MERCANBANK]] · [[TRUSTBANK]] · [[CITYBANK]] · [[MIDLANDBNK]] · [[UCB]] · [[SOUTHEASTB]] · [[STANDBANKL]] · [[ISLAMIBANK]] · [[GIB]] · [[FIRSTSBANK]] · [[SBACBANK]] · [[ICBIBANK]] · [[PREMIERBAN]] · [[EXIMBANK]] · [[UNIONBANK]] · [[SIBL]] · [[IFIC]] · [[RUPALIBANK]] · [[NBL]] · [[ABBANK]] · [[NRBCBANK]] · [[MTB]] · [[ALARABANK]]
+[[CITYBANK]] · [[MIDLANDBNK]] · [[NCCBANK]] · [[JAMUNABANK]] · [[ONEBANKPLC]] · [[UCB]] · [[BANKASIA]] · [[DHAKABANK]] · [[STANDBANKL]] · [[IFIC]] · [[PUBALIBANK]] · [[BRACBANK]] · [[DUTCHBANGL]] · [[UTTARABANK]] · [[PRIMEBANK]] · [[EBL]] · [[SOUTHEASTB]] · [[SHAHJABANK]] · [[ISLAMIBANK]] · [[MERCANBANK]] · [[TRUSTBANK]] · [[NBL]] · [[SBACBANK]] · [[GIB]] · [[NRBCBANK]] · [[RUPALIBANK]] · [[FIRSTSBANK]] · [[ALARABANK]] · [[MTB]] · [[EXIMBANK]] · [[SIBL]] · [[UNIONBANK]] · [[ICBIBANK]] · [[PREMIERBAN]] · [[NRBBANK]] · [[ABBANK]]
 <!-- vectora:end -->

@@ -3,7 +3,7 @@
 
 #posture/strong-buy #sector/bank #category/a
 
-**Bank** | category A | as of [[Journal/2026-12-15|2026-12-15]]
+**Bank** | category A | as of [[Journal/2026-12-30|2026-12-30]]
 
 Sector view: [[Sectors/Bank|Bank]]
 
@@ -14,15 +14,15 @@ Sector view: [[Sectors/Bank|Bank]]
 | Summary (26 indicators) | **Strong Buy** | |
 | Moving averages | Strong Buy | 13 up / 0 down |
 | Oscillators | Buy | 2 up / 1 down |
-| Six-family score | Buy | +4 |
+| Six-family score | Buy | +2 |
 
-RSI 62 | SuperTrend up
+RSI 66 | SuperTrend up
 
 ## Levels
 
 - Monthly pivot: 24.40
-- Nearest resistance: 25.70 (+2.4% away)
-- Nearest support: 24.40 (2.8% away)
+- Nearest resistance: 25.70 (+1.2% away)
+- Nearest support: 24.40 (3.9% away)
 - 52-week range: 21.80 to 27.40
 
 ## Fundamentals
@@ -34,5 +34,5 @@ RSI 62 | SuperTrend up
 
 ## Track record
 
-25/156 resolved predictions reached their target
+25/175 resolved predictions reached their target
 <!-- vectora:end -->
